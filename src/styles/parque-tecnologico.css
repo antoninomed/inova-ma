@@ -1,0 +1,1166 @@
+.ptra-page {
+  --ptra-green: #496141;
+}
+.ptra-page [id] {
+  scroll-margin-top: 0;
+}
+.hub-hero.ptra-hero {
+  color: var(--white);
+  background: var(--ink);
+  border-bottom-color: #ffffff1a;
+}
+.ptra-hero .section-label {
+  color: var(--ink);
+  background: var(--yellow);
+}
+.ptra-hero :focus-visible {
+  outline-color: var(--yellow);
+}
+.ptra-hero .hub-hero-copy h1 {
+  font-size: clamp(40px, 4.1vw, 58px);
+}
+.ptra-hero h1 > span {
+  display: block;
+  font-weight: 500;
+}
+.ptra-hero .hub-hero-subtitle {
+  max-width: none;
+  color: var(--yellow);
+  font-size: 22px;
+}
+.ptra-hero .hub-hero-description {
+  color: #d4d4c9;
+  font-size: 14px;
+}
+.ptra-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin-top: 28px;
+}
+.ptra-hero-actions .text-link {
+  color: var(--white);
+  font-size: 13px;
+  gap: 8px;
+}
+.ptra-hero-photo {
+  min-height: 460px;
+}
+.ptra-hero-photo > img {
+  object-position: 42% center;
+}
+.ptra-hero-photo::after {
+  content: "";
+  position: absolute;
+  inset: 45% 0 0;
+  background: linear-gradient(transparent, #161b16b3);
+}
+.ptra-hero-photo > figcaption {
+  z-index: 1;
+  gap: 12px;
+  padding: 0;
+  color: var(--white);
+  background: transparent;
+  border-radius: 0;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.ptra-hero-photo figcaption strong {
+  display: block;
+  font-size: 16px;
+}
+.ptra-photo-mark {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border: 1px solid #ffffff66;
+  border-radius: 50%;
+}
+.ptra-hero-photo figcaption svg {
+  color: var(--yellow);
+}
+.ptra-hero-footnote {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  margin-top: 28px;
+  color: #ccccc2;
+  font-size: 11px;
+}
+.ptra-hero-footnote > span:first-child {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.ptra-trajectory,
+.ptra-project,
+.ptra-goals,
+.ptra-ecosystem {
+  padding-block: 72px;
+}
+.ptra-section-heading {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: end;
+  gap: 64px;
+  margin-bottom: 36px;
+}
+.ptra-section-heading h2 {
+  max-width: 620px;
+  margin-top: 18px;
+  font-size: clamp(30px, 3vw, 40px);
+}
+.ptra-section-heading > p {
+  max-width: 380px;
+  justify-self: end;
+  color: var(--text);
+  font-size: 14px;
+}
+.ptra-timeline {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--white);
+}
+.ptra-timeline-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px 28px;
+  border-bottom: 1px solid var(--border-soft);
+  background: var(--surface);
+}
+.ptra-timeline-toolbar > p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  font-size: 11px;
+  font-weight: 600;
+}
+.ptra-live-dot {
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--ptra-green);
+  box-shadow: 0 0 0 4px #49614112;
+}
+.ptra-toolbar-divider {
+  width: 1px;
+  height: 12px;
+  margin-inline: 4px;
+  background: var(--border);
+}
+.ptra-view-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 13px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--white);
+  color: var(--ink);
+  font-size: 11px;
+  font-weight: 700;
+  transition: background 180ms ease;
+}
+.ptra-view-toggle:hover {
+  background: var(--brand-soft);
+}
+.ptra-year-tabs {
+  position: relative;
+  display: flex;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+  padding: 28px 28px 8px;
+}
+.ptra-year-tab {
+  position: relative;
+  flex: 1 0 110px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 0;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--muted);
+}
+.ptra-year-label {
+  position: relative;
+  z-index: 1;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  font-size: 21px;
+  font-weight: 650;
+  line-height: 1.4;
+  transition:
+    color 180ms,
+    background 180ms;
+}
+.ptra-year-tab.is-active .ptra-year-label {
+  color: var(--ink);
+  background: var(--yellow);
+  font-weight: 800;
+}
+.ptra-year-tab:hover .ptra-year-label {
+  color: var(--ink);
+  background: var(--brand-soft);
+}
+.ptra-year-tab.is-active:hover .ptra-year-label {
+  background: var(--yellow);
+}
+.ptra-year-track {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-block: 16px 12px;
+}
+.ptra-year-track::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--border);
+}
+.ptra-year-tab:first-child .ptra-year-track::before {
+  left: 50%;
+}
+.ptra-year-tab:last-child .ptra-year-track::before {
+  right: 50%;
+}
+.ptra-year-tab.is-past .ptra-year-track::before {
+  background: var(--yellow);
+}
+.ptra-year-dot {
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  border: 4px solid var(--white);
+  border-radius: 50%;
+  background: var(--border);
+  box-shadow: 0 0 0 1px var(--border);
+}
+.ptra-year-tab.is-active .ptra-year-dot {
+  background: var(--yellow);
+  box-shadow:
+    0 0 0 1px var(--yellow),
+    0 0 0 5px #efbd191c;
+}
+.ptra-year-tab.is-past .ptra-year-dot {
+  border-width: 0;
+  color: var(--ink);
+  background: var(--yellow);
+  box-shadow: none;
+}
+.ptra-year-caption {
+  font-size: 10px;
+}
+.ptra-timeline-hint {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  margin: 8px 24px 24px;
+  color: var(--muted);
+  font-size: 11px;
+}
+.ptra-timeline .ptra-period[hidden] {
+  display: none;
+}
+.ptra-timeline-detail {
+  margin: 0 28px;
+}
+.ptra-timeline-detail .ptra-period {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  min-height: 316px;
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  animation: ptra-enter 260ms ease-out;
+}
+.ptra-period-intro {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 30px;
+  background: var(--surface);
+}
+.ptra-period-number {
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+.ptra-period-year {
+  margin-block: 12px 10px;
+  color: var(--ink);
+  font-size: clamp(52px, 5.8vw, 80px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -4px;
+  font-variant-numeric: tabular-nums;
+}
+.ptra-period-intro h3 {
+  max-width: 270px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: -0.4px;
+  text-wrap: balance;
+}
+.ptra-events {
+  align-self: center;
+  margin: 0;
+  padding: 14px 30px;
+  list-style: none;
+}
+.ptra-events > li {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding-block: 18px;
+}
+.ptra-events > li + li {
+  border-top: 1px solid var(--border-soft);
+}
+.ptra-event-index {
+  align-self: flex-start;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--brand-soft);
+  color: var(--ink);
+  font-size: 10px;
+  font-weight: 750;
+}
+.ptra-events p {
+  flex: 1;
+  font-size: 14px;
+  line-height: 1.65;
+}
+.ptra-events > li > svg {
+  flex-shrink: 0;
+  color: #b0b1a5;
+}
+.ptra-timeline-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 28px;
+}
+.ptra-timeline-footer > p {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--muted);
+  font-size: 11px;
+}
+.ptra-timeline-footer strong {
+  color: var(--ink);
+  font-size: 12px;
+}
+.ptra-timeline-controls {
+  display: flex;
+  gap: 8px;
+}
+.ptra-timeline-controls button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  color: var(--ink);
+  background: var(--white);
+  transition: background 180ms;
+}
+.ptra-timeline-controls button:last-child {
+  background: var(--yellow);
+  border-color: var(--yellow);
+}
+.ptra-timeline-controls button:hover:not(:disabled) {
+  background: var(--brand-soft);
+}
+.ptra-timeline-controls button:disabled {
+  cursor: default;
+  opacity: 0.35;
+}
+.ptra-timeline-overview {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  padding: 24px;
+  background: var(--surface);
+}
+.ptra-timeline-overview .ptra-period {
+  min-width: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--white);
+  animation: ptra-enter 260ms ease-out;
+}
+.ptra-timeline-overview .ptra-period-intro {
+  min-height: 184px;
+  justify-content: flex-start;
+  padding: 24px;
+  border-bottom: 1px solid var(--border-soft);
+}
+.ptra-timeline-overview .ptra-period-year {
+  font-size: 42px;
+  letter-spacing: -2px;
+}
+.ptra-timeline-overview .ptra-period-intro h3 {
+  font-size: 15px;
+}
+.ptra-timeline-overview .ptra-events {
+  padding: 4px 20px;
+}
+.ptra-timeline-overview .ptra-events > li {
+  align-items: flex-start;
+  gap: 10px;
+  padding-block: 16px;
+}
+.ptra-timeline-overview .ptra-events p {
+  font-size: 12px;
+}
+.ptra-timeline-overview .ptra-events > li > svg {
+  display: none;
+}
+.ptra-source-note {
+  margin-top: 16px;
+  color: var(--muted);
+  font-size: 10px;
+}
+.ptra-no-script {
+  padding: 20px;
+  font-size: 13px;
+}
+.ptra-no-script a {
+  text-decoration: underline;
+}
+.ptra-project {
+  background: var(--surface);
+  border-block: 1px solid var(--border-soft);
+}
+.ptra-funding-panel {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 56px;
+  align-items: center;
+  padding: 40px;
+  border-radius: var(--radius-lg);
+  background: var(--ink);
+  color: var(--white);
+}
+.ptra-approval {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 11px;
+  border: 1px solid #ffffff26;
+  border-radius: var(--radius-pill);
+  color: #f1e8b7;
+  font-size: 10px;
+  font-weight: 600;
+}
+.ptra-approval svg {
+  color: var(--yellow);
+}
+.ptra-funding-total > .small-label {
+  margin-top: 28px;
+  color: #ccccc2;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+.ptra-total-value {
+  margin-top: 8px;
+  font-size: clamp(25px, 3.2vw, 43px);
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: -1.4px;
+  font-variant-numeric: tabular-nums;
+}
+.ptra-funding-call {
+  margin-top: 12px;
+  color: #bdbeb2;
+  font-size: 11px;
+}
+.ptra-funding-bar {
+  height: 12px;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(to right, var(--yellow) 90%, #838b72 90%);
+}
+.ptra-funding-breakdown dl {
+  display: grid;
+  gap: 22px;
+  margin: 24px 0 0;
+}
+.ptra-funding-breakdown dt {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: #e4e4db;
+  font-size: 12px;
+}
+.ptra-funding-breakdown dt > span:last-child {
+  margin-left: auto;
+  color: #bdbeb2;
+  font-size: 10px;
+}
+.ptra-funding-key {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--yellow);
+}
+.ptra-funding-key-state {
+  background: #838b72;
+}
+.ptra-funding-breakdown dd {
+  margin: 6px 0 0 15px;
+  font-size: 23px;
+  font-weight: 650;
+  line-height: 1.4;
+  letter-spacing: -0.5px;
+}
+.ptra-priorities-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-block: 40px 22px;
+}
+.ptra-priorities-heading h3 {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+.ptra-priorities-heading > span {
+  color: var(--muted);
+  font-size: 11px;
+}
+.ptra-priorities {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.ptra-priority {
+  position: relative;
+  padding: 28px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--white);
+}
+.ptra-priority-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: var(--brand-soft);
+}
+.ptra-priority-number {
+  position: absolute;
+  top: 31px;
+  right: 26px;
+  color: #b6b6ab;
+  font-size: 12px;
+  font-weight: 600;
+}
+.ptra-priority h3 {
+  margin-top: 24px;
+  font-size: 20px;
+  letter-spacing: -0.6px;
+}
+.ptra-priority p {
+  margin-top: 12px;
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.8;
+}
+.ptra-goals-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.ptra-goal {
+  min-width: 0;
+  padding: 32px 26px;
+}
+.ptra-goal + .ptra-goal {
+  border-left: 1px solid var(--border);
+}
+.ptra-goal-value {
+  display: block;
+  width: fit-content;
+  font-size: clamp(42px, 4.4vw, 60px);
+  font-weight: 650;
+  line-height: 1.2;
+  letter-spacing: -2.5px;
+  box-shadow: inset 0 -9px var(--brand-soft);
+}
+.ptra-goal h3 {
+  margin-top: 22px;
+  font-size: 17px;
+  letter-spacing: -0.4px;
+}
+.ptra-goal p {
+  margin-top: 12px;
+  color: var(--text);
+  font-size: 12px;
+  line-height: 1.8;
+}
+.ptra-goals-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  color: var(--muted);
+  font-size: 11px;
+}
+.ptra-goals-note svg {
+  flex-shrink: 0;
+}
+.ptra-ecosystem {
+  background: var(--surface);
+  border-block: 1px solid var(--border-soft);
+}
+.ptra-ecosystem-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: center;
+  gap: 64px;
+}
+.ptra-ecosystem-copy h2 {
+  margin-top: 18px;
+  font-size: clamp(30px, 3vw, 40px);
+}
+.ptra-ecosystem-copy > p:not(.section-label) {
+  margin-top: 22px;
+  color: var(--text);
+  font-size: 14px;
+}
+.ptra-partners {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 24px 0 18px;
+  padding: 0;
+  list-style: none;
+}
+.ptra-partners li > span,
+.ptra-partners li > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 7px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--white);
+  font-size: 11px;
+  font-weight: 600;
+}
+.ptra-partners li > a {
+  background: var(--brand-soft);
+  border-color: #e8d89f;
+}
+.ptra-partners li > a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.ptra-ecosystem-copy > .text-link {
+  font-size: 13px;
+  gap: 10px;
+}
+.ptra-map {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--white);
+}
+.ptra-map-image {
+  position: relative;
+  height: 350px;
+}
+.ptra-map-image > img {
+  object-fit: cover;
+  object-position: 43% center;
+}
+.ptra-map figcaption {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 20px;
+  font-size: 12px;
+  font-weight: 650;
+}
+.ptra-map figcaption > svg {
+  flex-shrink: 0;
+}
+.ptra-map figcaption small {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 450;
+}
+.ptra-map figcaption > a {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  margin-left: auto;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+}
+.ptra-map figcaption > a:hover {
+  background: var(--brand-soft);
+}
+.ptra-document {
+  padding-block: 48px 24px;
+}
+.ptra-document-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  padding: 32px;
+  border-radius: var(--radius-lg);
+  color: var(--white);
+  background: var(--ink);
+}
+.ptra-document-panel > div {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.ptra-document-panel > div > svg {
+  flex-shrink: 0;
+  color: var(--yellow);
+}
+.ptra-document-panel h2 {
+  font-size: 22px;
+  letter-spacing: -0.6px;
+}
+.ptra-document-panel p {
+  margin-top: 8px;
+  color: #ccccc2;
+  font-size: 11px;
+}
+.ptra-document-panel > a {
+  flex-shrink: 0;
+  font-size: 12px;
+  gap: 12px;
+}
+.ptra-page-source {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 16px;
+}
+.ptra-page-source > img {
+  width: 150px;
+  height: auto;
+}
+.ptra-official-signature { display: grid; place-items: center; flex-shrink: 0; padding: 12px 16px; border-radius: var(--radius-sm); background: var(--brand-navy); }
+.ptra-official-signature > img { width: 126px; height: auto; }
+.ptra-page-source > p {
+  color: var(--muted);
+  font-size: 10px;
+  text-align: right;
+}
+@keyframes ptra-enter {
+  from {
+    opacity: 0.3;
+    transform: translateY(7px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media (max-width: 1100px) {
+  .ptra-section-heading,
+  .ptra-ecosystem-grid {
+    gap: 32px;
+  }
+  .ptra-funding-panel {
+    gap: 32px;
+    padding: 32px;
+  }
+  .ptra-priority {
+    padding: 24px;
+  }
+  .ptra-events {
+    padding-inline: 22px;
+  }
+  .ptra-goal {
+    padding: 28px 20px;
+  }
+}
+@media (max-width: 960px) {
+  .ptra-hero .hub-hero-grid {
+    gap: 28px;
+  }
+  .ptra-hero .hub-hero-copy h1 {
+    font-size: 40px;
+  }
+  .ptra-hero-actions {
+    gap: 10px 16px;
+  }
+  .ptra-hero-actions .button {
+    font-size: 12px;
+    padding-inline: 18px;
+    gap: 12px;
+  }
+  .ptra-section-heading {
+    gap: 24px;
+  }
+  .ptra-section-heading > p {
+    font-size: 13px;
+  }
+  .ptra-timeline-overview {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ptra-timeline-detail .ptra-period {
+    grid-template-columns: 0.75fr 1.25fr;
+    min-height: 350px;
+  }
+  .ptra-period-intro {
+    padding: 24px;
+  }
+  .ptra-events > li {
+    gap: 12px;
+  }
+  .ptra-funding-panel {
+    gap: 24px;
+  }
+  .ptra-total-value {
+    font-size: 30px;
+  }
+  .ptra-funding-breakdown dd {
+    font-size: 21px;
+  }
+  .ptra-funding-breakdown dt > span:last-child {
+    margin-left: 15px;
+  }
+  .ptra-priorities {
+    gap: 14px;
+  }
+  .ptra-priority {
+    padding: 22px;
+  }
+  .ptra-priority h3 {
+    font-size: 18px;
+  }
+  .ptra-priority p {
+    font-size: 12px;
+  }
+  .ptra-goals-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ptra-goal:nth-child(3) {
+    border-left: 0;
+  }
+  .ptra-goal:nth-child(n + 3) {
+    border-top: 1px solid var(--border);
+  }
+  .ptra-ecosystem-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ptra-ecosystem-copy {
+    max-width: 650px;
+  }
+  .ptra-map-image {
+    height: auto;
+    aspect-ratio: 2 / 1;
+  }
+  .ptra-document-panel {
+    padding: 28px;
+  }
+  .ptra-document-panel h2 {
+    font-size: 20px;
+  }
+}
+@media (max-width: 760px) {
+  .ptra-hero .hub-hero-copy h1 {
+    font-size: clamp(38px, 9vw, 48px);
+  }
+  .ptra-hero .hub-hero-subtitle {
+    font-size: 20px;
+  }
+  .ptra-hero-photo {
+    min-height: 0;
+  }
+  .ptra-hero-footnote {
+    gap: 8px 20px;
+    margin-top: 22px;
+    font-size: 10px;
+  }
+  .ptra-trajectory,
+  .ptra-project,
+  .ptra-goals,
+  .ptra-ecosystem {
+    padding-block: 48px;
+  }
+  .ptra-section-heading {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    margin-bottom: 28px;
+  }
+  .ptra-section-heading > p {
+    max-width: 500px;
+    justify-self: start;
+  }
+  .ptra-section-heading h2 {
+    max-width: 500px;
+  }
+  .ptra-timeline-toolbar {
+    padding: 14px 18px;
+  }
+  .ptra-timeline-toolbar > p {
+    font-size: 10px;
+    gap: 8px;
+  }
+  .ptra-toolbar-divider {
+    margin-inline: 0;
+  }
+  .ptra-year-tabs {
+    padding: 16px 10px 8px;
+  }
+  .ptra-year-tab {
+    flex-basis: 88px;
+  }
+  .ptra-year-label {
+    font-size: 19px;
+    padding-inline: 12px;
+  }
+  .ptra-timeline-hint {
+    font-size: 10px;
+  }
+  .ptra-timeline-detail {
+    margin-inline: 18px;
+  }
+  .ptra-timeline-detail .ptra-period {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+  }
+  .ptra-period-intro {
+    padding: 22px;
+  }
+  .ptra-timeline-detail .ptra-period-intro {
+    min-height: 195px;
+  }
+  .ptra-period-year {
+    margin-block: 8px;
+    font-size: 56px;
+    letter-spacing: -3px;
+  }
+  .ptra-period-intro h3 {
+    max-width: none;
+    font-size: 16px;
+  }
+  .ptra-events {
+    padding: 6px 20px;
+    min-height: 215px;
+  }
+  .ptra-events > li {
+    padding-block: 16px;
+  }
+  .ptra-events p {
+    font-size: 13px;
+  }
+  .ptra-events > li > svg {
+    display: none;
+  }
+  .ptra-timeline-footer {
+    padding: 16px 18px;
+  }
+  .ptra-timeline-footer > p {
+    gap: 10px;
+    font-size: 10px;
+  }
+  .ptra-timeline-overview {
+    padding: 18px;
+    gap: 14px;
+  }
+  .ptra-timeline-overview .ptra-period-intro {
+    padding: 20px;
+    min-height: 184px;
+  }
+  .ptra-timeline-overview .ptra-events {
+    padding-inline: 16px;
+    min-height: 0;
+  }
+  .ptra-funding-panel {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+    padding: 28px 24px;
+  }
+  .ptra-funding-total > .small-label {
+    margin-top: 24px;
+  }
+  .ptra-total-value {
+    font-size: clamp(27px, 7.4vw, 40px);
+  }
+  .ptra-funding-breakdown {
+    padding-top: 28px;
+    border-top: 1px solid #ffffff26;
+  }
+  .ptra-funding-breakdown dt > span:last-child {
+    margin-left: auto;
+  }
+  .ptra-priorities-heading {
+    margin-top: 32px;
+  }
+  .ptra-priorities {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  .ptra-priority {
+    padding: 24px;
+  }
+  .ptra-priority h3 {
+    margin-top: 20px;
+    font-size: 20px;
+  }
+  .ptra-priority p {
+    font-size: 13px;
+  }
+  .ptra-goal {
+    padding: 26px 20px;
+  }
+  .ptra-goal-value {
+    font-size: 44px;
+  }
+  .ptra-goal h3 {
+    font-size: 16px;
+  }
+  .ptra-goals-note {
+    align-items: flex-start;
+    font-size: 10px;
+  }
+  .ptra-goals-note > svg {
+    margin-top: 2px;
+  }
+  .ptra-map-image {
+    aspect-ratio: 1.2;
+  }
+  .ptra-map figcaption {
+    padding: 14px;
+    font-size: 11px;
+  }
+  .ptra-map figcaption small {
+    font-size: 9px;
+  }
+  .ptra-document {
+    padding-block: 32px 20px;
+  }
+  .ptra-document-panel {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 28px 24px;
+  }
+  .ptra-document-panel > div {
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .ptra-document-panel h2 {
+    font-size: 22px;
+  }
+  .ptra-document-panel p {
+    font-size: 10px;
+  }
+  .ptra-document-panel > a {
+    width: 100%;
+  }
+  .ptra-page-source {
+    gap: 16px;
+  }
+  .ptra-page-source > img {
+    width: 110px;
+  }
+  .ptra-official-signature { padding: 10px 12px; }
+  .ptra-official-signature > img { width: 100px; }
+  .ptra-page-source > p {
+    max-width: 190px;
+    font-size: 9px;
+  }
+}
+@media (max-width: 520px) {
+  .ptra-timeline-toolbar {
+    align-items: flex-start;
+  }
+  .ptra-timeline-toolbar > p {
+    flex-wrap: wrap;
+  }
+  .ptra-timeline-overview {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ptra-timeline-overview .ptra-period-intro {
+    min-height: 0;
+  }
+  .ptra-timeline-overview .ptra-period-intro h3 {
+    font-size: 16px;
+  }
+  .ptra-timeline-overview .ptra-events p {
+    font-size: 13px;
+  }
+  .ptra-goals-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ptra-goal + .ptra-goal {
+    border-left: 0;
+    border-top: 1px solid var(--border);
+  }
+  .ptra-goal {
+    padding: 26px;
+  }
+  .ptra-goal-value {
+    font-size: 52px;
+  }
+  .ptra-goal h3 {
+    margin-top: 18px;
+    font-size: 18px;
+  }
+  .ptra-goal p {
+    max-width: 320px;
+    font-size: 13px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ptra-period {
+    animation: none !important;
+  }
+}

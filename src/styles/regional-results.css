@@ -1,0 +1,41 @@
+.regional-panorama { display: grid; grid-template-columns: 1.1fr 1fr; gap: 24px; }
+.regional-eyebrow { display: block; font-size: 10px; font-weight: 750; line-height: 1.6; letter-spacing: 1.2px; }
+.regional-overview { padding: 34px; border-radius: var(--radius-lg); background: var(--ink); color: var(--white); }
+.regional-overview > .regional-eyebrow { color: #d0d0c8; }
+.regional-overview > h3 { margin-top: 18px; font-size: clamp(26px, 2.7vw, 34px); line-height: 1.25; letter-spacing: -1px; }
+.regional-overview > p { margin-top: 18px; color: #d0d0c8; font-size: 13px; line-height: 1.9; }
+.regional-overview > dl { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 28px; }
+.regional-overview > dl > div { display: flex; flex-direction: column; gap: 10px; }
+.regional-overview dt { color: #d0d0c8; font-size: 12px; line-height: 1.6; }
+.regional-overview dd { order: -1; margin: 0; color: var(--yellow); font-size: clamp(42px, 4vw, 54px); font-weight: 800; line-height: 1.1; letter-spacing: -2px; font-variant-numeric: tabular-nums; }
+.regional-cities { margin-top: 28px; padding-top: 22px; border-top: 1px solid #ffffff33; }
+.regional-cities h4 { display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 650; }
+.regional-cities ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; padding: 0; list-style: none; }
+.regional-cities li { padding: 6px 10px; border: 1px solid #ffffff33; border-radius: var(--radius-pill); color: #ecece6; font-size: 11px; line-height: 1.5; }
+.regional-partners { padding: 30px; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--white); }
+.regional-partners > h3 { font-size: 20px; letter-spacing: -.6px; }
+.regional-partners > p { margin-top: 12px; color: var(--text); font-size: 13px; line-height: 1.8; }
+.regional-partners > div { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 22px; }
+.regional-partner-card { display: block; min-width: 0; padding: 18px; border: 1px solid var(--border); border-radius: 13px; background: var(--surface); }
+.regional-partner-card:hover { border-color: var(--brand); background: var(--brand-soft); }
+.regional-partner-card h4 { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; min-height: 34px; font-size: 12px; line-height: 1.5; }
+.regional-partner-card h4 > svg { flex-shrink: 0; }
+.regional-partner-card > strong { display: block; margin-top: 15px; font-size: 30px; font-weight: 800; line-height: 1.1; letter-spacing: -1px; }
+.regional-partner-card > strong > span { display: block; margin-top: 8px; color: var(--text); font-size: 11px; font-weight: 500; letter-spacing: 0; line-height: 1.6; }
+.regional-partner-card > p { margin-top: 8px; color: var(--text); font-size: 11px; line-height: 1.6; }
+.regional-axis-contribution { display: flex; align-items: center; justify-content: space-between; gap: 32px; padding: 28px 30px; margin-block: 28px; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--white); }
+.regional-axis-contribution .regional-eyebrow { color: var(--muted); }
+.regional-axis-contribution h3 { margin-top: 12px; font-size: 22px; letter-spacing: -.6px; }
+.regional-axis-contribution p { margin-top: 12px; color: var(--text); font-size: 12px; line-height: 1.8; }
+.regional-axis-contribution > dl { display: flex; flex-shrink: 0; gap: 30px; }
+.regional-axis-contribution > dl > div { display: flex; flex-direction: column; gap: 10px; }
+.regional-axis-contribution dt { color: var(--text); font-size: 11px; }
+.regional-axis-contribution dd { order: -1; margin: 0; font-size: 34px; font-weight: 800; line-height: 1.1; letter-spacing: -1px; }
+@media (max-width: 960px) { .regional-overview, .regional-partners { padding: 26px; } .regional-partners > div { gap: 10px; } .regional-partner-card { padding: 14px; } .regional-axis-contribution { gap: 24px; } .regional-axis-contribution > dl { gap: 22px; } }
+@media (max-width: 760px) {
+  .regional-panorama { grid-template-columns: 1fr; }
+  .regional-overview, .regional-partners { padding: 24px; }
+  .regional-axis-contribution { align-items: flex-start; flex-direction: column; padding: 24px; gap: 24px; }
+  .regional-axis-contribution > dl { flex-wrap: wrap; }
+}
+@media (max-width: 380px) { .regional-overview, .regional-partners { padding: 20px; } .regional-partners > div { grid-template-columns: 1fr; } .regional-partner-card h4 { min-height: 0; } }

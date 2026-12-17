@@ -1,0 +1,11 @@
+{
+  "production": {
+    "id": "bac1a407-5a65-4fe3-a174-d0a003dd1ded",
+    "site": {
+      "main": "https://wqqmq0-headless-tpoeiajjwaq-inovamaranhao-140d.wix-site-host.com"
+    },
+    "dashboard": {
+      "main": "https://manage.wix.com/dashboard/e278fa17-a20f-4f66-9ee5-b2e48b595673?apps-override=bac1a407-5a65-4fe3-a174-d0a003dd1ded"
+    }
+  }
+}

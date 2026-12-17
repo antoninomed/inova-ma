@@ -1,0 +1,59 @@
+.tocantina-territory { display: grid; grid-template-columns: minmax(120px, 1fr) 1.2fr; align-items: center; gap: 24px; padding: 32px; background: var(--surface-map); border-radius: var(--radius-lg); }
+.tocantina-map { position: relative; width: 100%; max-width: 220px; margin-inline: auto; }
+.tocantina-map img { display: block; width: 100%; height: auto; }
+.tocantina-map-dot { position: absolute; width: 10px; height: 10px; border: 2px solid var(--white); border-radius: 50%; background: var(--yellow); box-shadow: 0 0 0 4px #efbd1940; transform: translate(-50%, -50%); }
+.tocantina-territory h2 { margin-top: 12px; font-size: 25px; line-height: 1.25; letter-spacing: -.7px; }
+.tocantina-territory ul { display: grid; gap: 12px; margin-top: 24px; padding: 0; list-style: none; }
+.tocantina-territory li { display: flex; align-items: center; gap: 8px; font-size: 12px; line-height: 1.6; }
+.tocantina-territory li svg { flex-shrink: 0; }
+.tocantina-actions, .tocantina-connections { padding-block: 60px; }
+.tocantina-action-list { display: grid; gap: 12px; margin-top: 30px; }
+.tocantina-action { border: 1px solid var(--border); border-radius: var(--radius-md); }
+.tocantina-action summary { display: grid; grid-template-columns: 135px minmax(0, 1fr) 130px 20px; align-items: center; gap: 24px; padding: 24px; list-style: none; cursor: pointer; }
+.tocantina-action summary::-webkit-details-marker { display: none; }
+.tocantina-action summary:hover { background: var(--surface); border-radius: inherit; }
+.tocantina-action-date { font-size: 12px; line-height: 1.8; color: var(--text); }
+.tocantina-action-heading { display: grid; gap: 8px; }
+.tocantina-action-heading > span { font-size: 11px; color: var(--muted); line-height: 1.7; }
+.tocantina-action-heading strong { font-size: 15px; line-height: 1.65; }
+.tocantina-action-quantity { font-size: 11px; color: var(--text); line-height: 1.6; text-align: right; }
+.tocantina-action-quantity strong { color: var(--ink); font-size: 18px; font-variant-numeric: tabular-nums; }
+.tocantina-action-toggle { position: relative; width: 20px; height: 20px; }
+.tocantina-action-toggle::before, .tocantina-action-toggle::after { content: ""; position: absolute; inset: 9px 3px; background: var(--ink); height: 2px; }
+.tocantina-action-toggle::after { transform: rotate(90deg); }
+.tocantina-action[open] .tocantina-action-toggle::after { transform: none; }
+.tocantina-action-body { margin-inline: 24px; padding-block: 24px; border-top: 1px solid var(--border-soft); }
+.tocantina-action-body dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 32px; }
+.tocantina-action-body dt { font-size: 11px; font-weight: 750; }
+.tocantina-action-body dd { margin: 6px 0 0; font-size: 13px; color: var(--text); line-height: 1.8; }
+.tocantina-action-body .text-link { margin-top: 24px; font-size: 12px; }
+.tocantina-connections { background: var(--surface); }
+.tocantina-connections .regional-panorama { margin-top: 30px; }
+@media (max-width: 1100px) {
+  .tocantina-territory { padding: 24px; gap: 16px; }
+  .tocantina-action summary { grid-template-columns: 115px minmax(0, 1fr) 110px 20px; gap: 16px; }
+}
+@media (max-width: 760px) {
+  .tocantina-actions, .tocantina-connections { padding-block: 44px; }
+  .tocantina-territory { padding: 24px; }
+  .tocantina-territory h2 { font-size: 22px; }
+  .tocantina-action summary { grid-template-columns: minmax(0, 1fr) 20px; gap: 14px; padding: 20px; }
+  .tocantina-action-date, .tocantina-action-heading, .tocantina-action-quantity { grid-column: 1; }
+  .tocantina-action-quantity { text-align: left; }
+  .tocantina-action-toggle { grid-column: 2; grid-row: 1 / 4; }
+  .tocantina-action-body { margin-inline: 20px; }
+  .tocantina-action-body dl { grid-template-columns: 1fr; }
+}
+.tocantina-hero-media { display: grid; gap: 20px; min-width: 0; }
+.data-axis-hero .tocantina-hero-photo { min-height: 0; aspect-ratio: 16 / 10; }
+.tocantina-hero-media .tocantina-territory { grid-template-columns: 90px minmax(0, 1fr); padding: 24px; }
+.tocantina-hero-media .tocantina-territory h2 { font-size: 22px; }
+.tocantina-hero-media .tocantina-territory ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 16px; margin-top: 16px; }
+.tocantina-action-photo { max-width: 640px; margin-top: 24px; }
+.tocantina-action-photo img { display: block; width: 100%; height: auto; border-radius: var(--radius-sm); }
+.tocantina-action-photo figcaption { margin-top: 10px; color: var(--text); font-size: 12px; line-height: 1.7; }
+@media (max-width: 600px) {
+  .tocantina-hero-media .tocantina-territory { grid-template-columns: 60px minmax(0, 1fr); gap: 16px; padding: 20px; }
+  .tocantina-hero-media .tocantina-territory ul { grid-template-columns: 1fr; }
+  .tocantina-hero-media .tocantina-territory h2 { font-size: 20px; }
+}

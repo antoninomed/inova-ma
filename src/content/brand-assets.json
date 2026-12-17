@@ -1,0 +1,98 @@
+{
+  "inova": {
+    "src": "/brand/official/inova.png",
+    "width": 171,
+    "height": 58,
+    "alt": "Inova Maranhão"
+  },
+  "parque": {
+    "src": "/brand/official/parque.png",
+    "width": 126,
+    "height": 62,
+    "alt": "Parque Tecnológico Renato Archer"
+  },
+  "social": {
+    "src": "/brand/official/social.png",
+    "width": 150,
+    "height": 56,
+    "alt": "Eixo Inova Social"
+  },
+  "estacoes": {
+    "src": "/brand/official/estacoes.png",
+    "width": 167,
+    "height": 52,
+    "alt": "Estação Tech"
+  },
+  "trilhas": {
+    "src": "/brand/official/trilhas.png",
+    "width": 113,
+    "height": 52,
+    "alt": "Trilhas Inova Maranhão"
+  },
+  "educacao": {
+    "src": "/brand/official/educacao.png",
+    "width": 130,
+    "height": 63,
+    "alt": "Eixo Educação"
+  },
+  "pism": {
+    "src": "/brand/official/pism.png",
+    "width": 110,
+    "height": 51,
+    "alt": "PISM — Programa de Incubação de Startups Inova Maranhão"
+  },
+  "ia": {
+    "src": "/brand/official/ia.png",
+    "width": 168,
+    "height": 42,
+    "alt": "Eixo IA"
+  },
+  "universidades": {
+    "src": "/brand/official/universidades.png",
+    "width": 153,
+    "height": 63,
+    "alt": "Eixo Universidades"
+  },
+  "ecossistema": {
+    "src": "/brand/official/ecossistema.png",
+    "width": 100,
+    "height": 59,
+    "alt": "Eixo Ecossistema"
+  },
+  "startups": {
+    "src": "/brand/official/startups.png",
+    "width": 180,
+    "height": 51,
+    "alt": "Eixo Startup"
+  },
+  "socialIcon": {
+    "src": "/brand/official/social-icon.png",
+    "width": 40,
+    "height": 56,
+    "alt": "Ícone do eixo Inova Social"
+  },
+  "educacaoIcon": {
+    "src": "/brand/official/educacao-icon.png",
+    "width": 39,
+    "height": 63,
+    "alt": "Ícone do eixo Educação"
+  },
+  "iaIcon": {
+    "src": "/brand/official/ia-icon.png",
+    "width": 33,
+    "height": 42,
+    "alt": "Ícone do eixo IA"
+  },
+  "universidadesIcon": {
+    "src": "/brand/official/universidades-icon.png",
+    "width": 50,
+    "height": 63,
+    "alt": "Ícone do eixo Universidades"
+  },
+  "startupsIcon": {
+    "src": "/brand/official/startups-icon.png",
+    "width": 35,
+    "height": 40,
+    "alt": "Ícone do eixo Startup"
+  }
+}

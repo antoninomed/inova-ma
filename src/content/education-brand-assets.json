@@ -1,0 +1,20 @@
+{
+  "educacaoCatalogo": {
+    "src": "/brand/official/educacao-catalogo.png",
+    "width": 295,
+    "height": 144,
+    "alt": "Eixo Educação"
+  },
+  "inovaGalera": {
+    "src": "/brand/official/inova-galera.png",
+    "width": 327,
+    "height": 148,
+    "alt": "Inova, Galera!"
+  },
+  "maratoninhaMaker": {
+    "src": "/brand/official/maratoninha-maker.png",
+    "width": 336,
+    "height": 153,
+    "alt": "Maratoninha Maker"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "locomotiva": {
+    "src": "/brand/official/locomotiva.png",
+    "width": 558,
+    "height": 266,
+    "alt": "Locomotiva Hub"
+  },
+  "secti": {
+    "src": "/brand/official/secti-institucional.png",
+    "width": 729,
+    "height": 143,
+    "alt": "Governo do Maranhão — SECTI"
+  },
+  "finep": {
+    "src": "/brand/official/finep.png",
+    "width": 205,
+    "height": 95,
+    "alt": "Finep — Inovação e Pesquisa"
+  },
+  "fapema": {
+    "src": "/brand/official/fapema.png",
+    "width": 489,
+    "height": 181,
+    "alt": "FAPEMA — Fundação de Amparo à Pesquisa e ao Desenvolvimento Científico e Tecnológico do Maranhão"
+  }
+}

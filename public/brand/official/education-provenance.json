@@ -1,0 +1,39 @@
+{
+  "source": "/documents/catalogo-secti-eixo-educacao-2023-2026.pdf",
+  "logoImageReferences": {
+    "educacaoCatalogo": 24,
+    "inovaGalera": 59,
+    "maratoninhaMaker": 62
+  },
+  "photoImageReferences": {
+    "maratoninha-acervo": 27,
+    "inova-galera": 60,
+    "maratoninha-oficina": 63,
+    "formacao-educadores": 75
+  },
+  "operations": [
+    "Embedded images extracted with original transparency masks",
+    "Empty logo margins trimmed",
+    "Original photographs encoded as WebP"
+  ],
+  "assets": {
+    "educacaoCatalogo": {
+      "src": "/brand/official/educacao-catalogo.png",
+      "width": 295,
+      "height": 144,
+      "alt": "Eixo Educação"
+    },
+    "inovaGalera": {
+      "src": "/brand/official/inova-galera.png",
+      "width": 327,
+      "height": 148,
+      "alt": "Inova, Galera!"
+    },
+    "maratoninhaMaker": {
+      "src": "/brand/official/maratoninha-maker.png",
+      "width": 336,
+      "height": 153,
+      "alt": "Maratoninha Maker"
+    }
+  }
+}

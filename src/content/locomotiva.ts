@@ -1,0 +1,120 @@
+// Resultados, conquistas, marca e horário: AÇÕES SECTI - Dez 2026 (1).pdf.
+// Endereço, contato e capacidades: página institucional, consultada em 14/12/2026.
+export const locomotivaHub = {
+  sourceUrl: "https://www.inova.ma.gov.br/locomotivahub",
+  reportUrl: "/documents/acoes-secti-locomotiva-dez-2026.pdf",
+  bookingUrl: "https://locomotiva.inova.ma.gov.br/Login",
+  email: "locomotivahub@gmail.com",
+  address: "Parque 15 de Novembro, 253 — Centro, São Luís – MA",
+  addressComplement: "Antiga RFFSA · CEP 65010-520",
+  directionsUrl:
+    "https://www.google.com/maps/search/?api=1&query=Locomotiva+Hub+Parque+15+de+Novembro+253+S%C3%A3o+Lu%C3%ADs+MA",
+  hours: "Segunda a sexta, das 8h às 17h",
+  about: [
+    "Uma iniciativa do Governo do Maranhão, gerenciada pela SECTI e integrada ao Parque Tecnológico, que conecta a comunidade acadêmica e negócios de base científica.",
+    "Com coworking, auditório multiuso e ambientes maker, recebe startups, pesquisadores, reuniões, treinamentos, workshops, eventos e visitas técnicas.",
+  ],
+  impact: {
+    period: "2023–2026",
+    people: 16200,
+    actionsMinimum: 630,
+    annual: [
+      { year: "2023", people: 2200, actions: 90 },
+      { year: "2024", people: 3400, actions: 150 },
+      { year: "2025", people: 5600, actions: 200 },
+      { year: "2026", people: 5000, actions: 190 },
+    ],
+    highlights: [
+      { id: "robotics", value: 50, label: "Oficinas de robótica" },
+      { id: "printing", value: 30, label: "Oficinas de impressão 3D" },
+      { id: "visits", value: 40, label: "Visitas técnicas" },
+      { id: "immersions", value: 20, label: "Imersões" },
+    ],
+  },
+  achievements: [
+    {
+      id: "reference",
+      title: "Referência regional",
+      description: "Polo de coworking, inovação e formação.",
+    },
+    {
+      id: "connections",
+      title: "Conexões estratégicas",
+      description: "Parcerias públicas e privadas.",
+    },
+    {
+      id: "entrepreneurship",
+      title: "Empreendedorismo",
+      description: "Residência de startups e pequenos negócios.",
+    },
+    {
+      id: "inclusion",
+      title: "Inclusão",
+      description: "Oficinas de letramento digital e capacitações.",
+    },
+    {
+      id: "award",
+      title: "Prêmio Souluises",
+      description: "Reconhecimento em ambiente de inovação.",
+    },
+  ],
+  amenities: [
+    { id: "wifi", label: "Wi-Fi" },
+    { id: "bathroom", label: "Banheiro" },
+    { id: "fridge", label: "Frigobar" },
+    { id: "water", label: "Bebedouro" },
+  ],
+  spaces: [
+    {
+      id: "multiuso",
+      category: "Sala de reunião",
+      title: "Espaço Multiuso",
+      capacity: "16 pessoas",
+      capacityType: "people",
+      description:
+        "Wi-Fi, TV e cabo HDMI, quadro branco, pufes e cadeiras de praia.",
+      image: "/images/locomotiva/espaco-multiuso.webp",
+      alt: "Espaço multiuso da Locomotiva HUB, com assentos e área de convivência",
+    },
+    {
+      id: "circle",
+      category: "Coworking",
+      title: "Mesa Circle",
+      capacity: "12 pessoas",
+      capacityType: "people",
+      description: "Wi-Fi e cadeiras.",
+      image: "/images/locomotiva/mesa-circle.webp",
+      alt: "Mesa circular de coworking com cadeiras ao redor, na Locomotiva HUB",
+    },
+    {
+      id: "square",
+      category: "Coworking",
+      title: "Mesa Square",
+      capacity: "10 pessoas",
+      capacityType: "people",
+      description: "Wi-Fi e cadeiras.",
+      image: "/images/locomotiva/mesa-square.webp",
+      alt: "Mesa de coworking em formato quadrado com cadeiras, na Locomotiva HUB",
+    },
+    {
+      id: "impressao-3d",
+      category: "Maker",
+      title: "Sala de impressão 3D",
+      capacity: "2 impressoras 3D",
+      capacityType: "equipment",
+      description: "Protótipos, aulas de eletrônica e capacitação.",
+      image: "/images/locomotiva/impressao-3d.webp",
+      alt: "Impressoras 3D no espaço maker da Locomotiva HUB",
+    },
+    {
+      id: "laboratorio-maker",
+      category: "Maker",
+      title: "Laboratório Maker",
+      capacity: "10 pessoas",
+      capacityType: "people",
+      description: "Protótipos, aulas de eletrônica e capacitação.",
+      image: "/images/locomotiva/laboratorio-maker.webp",
+      alt: "Bancada com ferramentas e equipamentos no laboratório maker da Locomotiva HUB",
+    },
+  ],
+} as const;

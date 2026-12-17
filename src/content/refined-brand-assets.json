@@ -1,0 +1,122 @@
+{
+  "inova": {
+    "src": "/brand/refined/inova.png",
+    "width": 684,
+    "height": 232,
+    "alt": "Inova Maranhão"
+  },
+  "parque": {
+    "src": "/brand/refined/parque.png",
+    "width": 1200,
+    "height": 378,
+    "alt": "Parque Tecnológico Renato Archer"
+  },
+  "social": {
+    "src": "/brand/refined/social.png",
+    "width": 1471,
+    "height": 546,
+    "alt": "Eixo Inova Social"
+  },
+  "estacoes": {
+    "src": "/brand/refined/estacoes.png",
+    "width": 1200,
+    "height": 372,
+    "alt": "Estação Tech"
+  },
+  "trilhas": {
+    "src": "/brand/refined/trilhas.png",
+    "width": 452,
+    "height": 208,
+    "alt": "Trilhas Inova Maranhão"
+  },
+  "educacao": {
+    "src": "/brand/refined/educacao.png",
+    "width": 1172,
+    "height": 572,
+    "alt": "Eixo Educação"
+  },
+  "ia": {
+    "src": "/brand/refined/ia.png",
+    "width": 672,
+    "height": 168,
+    "alt": "Eixo IA"
+  },
+  "universidades": {
+    "src": "/brand/refined/universidades.png",
+    "width": 612,
+    "height": 252,
+    "alt": "Eixo Universidades"
+  },
+  "startups": {
+    "src": "/brand/refined/startups.png",
+    "width": 720,
+    "height": 204,
+    "alt": "Eixo Startup"
+  },
+  "ecossistema": {
+    "src": "/brand/refined/ecossistema.png",
+    "width": 400,
+    "height": 236,
+    "alt": "Eixo Ecossistema"
+  },
+  "pism": {
+    "src": "/brand/refined/pism.png",
+    "width": 436,
+    "height": 204,
+    "alt": "PISM — Programa de Incubação de Startups Inova Maranhão"
+  },
+  "locomotiva": {
+    "src": "/brand/refined/locomotiva.png",
+    "width": 1200,
+    "height": 571,
+    "alt": "Locomotiva Hub"
+  },
+  "educacaoCatalogo": {
+    "src": "/brand/refined/educacaoCatalogo.png",
+    "width": 1172,
+    "height": 572,
+    "alt": "Eixo Educação"
+  },
+  "inovaGalera": {
+    "src": "/brand/refined/inovaGalera.png",
+    "width": 1200,
+    "height": 546,
+    "alt": "Inova, Galera!"
+  },
+  "maratoninhaMaker": {
+    "src": "/brand/refined/maratoninhaMaker.png",
+    "width": 1200,
+    "height": 546,
+    "alt": "Maratoninha Maker"
+  },
+  "socialIcon": {
+    "src": "/brand/refined/socialIcon.png",
+    "width": 1200,
+    "height": 1752,
+    "alt": "Ícone do eixo Inova Social"
+  },
+  "educacaoIcon": {
+    "src": "/brand/refined/educacaoIcon.png",
+    "width": 344,
+    "height": 572,
+    "alt": "Ícone do eixo Educação"
+  },
+  "iaIcon": {
+    "src": "/brand/refined/iaIcon.png",
+    "width": 132,
+    "height": 168,
+    "alt": "Ícone do eixo IA"
+  },
+  "universidadesIcon": {
+    "src": "/brand/refined/universidadesIcon.png",
+    "width": 200,
+    "height": 252,
+    "alt": "Ícone do eixo Universidades"
+  },
+  "startupsIcon": {
+    "src": "/brand/refined/startupsIcon.png",
+    "width": 140,
+    "height": 160,
+    "alt": "Ícone do eixo Startup"
+  }
+}

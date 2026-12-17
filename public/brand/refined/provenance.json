@@ -1,0 +1,174 @@
+[
+  {
+    "key": "inova",
+    "source": "public/brand/official/inova.png",
+    "originalWidth": 171,
+    "originalHeight": 58,
+    "outputWidth": 684,
+    "outputHeight": 232
+  },
+  {
+    "key": "parque",
+    "source": "public/images/parque/marca-ptra.png",
+    "originalWidth": 780,
+    "originalHeight": 246,
+    "outputWidth": 1200,
+    "outputHeight": 378
+  },
+  {
+    "key": "social",
+    "source": "public/brand/official/social-documento.png",
+    "originalWidth": 1471,
+    "originalHeight": 546,
+    "outputWidth": 1471,
+    "outputHeight": 546
+  },
+  {
+    "key": "estacoes",
+    "source": "public/brand/official/estacoes-pdf.png",
+    "originalWidth": 862,
+    "originalHeight": 267,
+    "outputWidth": 1200,
+    "outputHeight": 372
+  },
+  {
+    "key": "trilhas",
+    "source": "public/brand/official/trilhas.png",
+    "originalWidth": 113,
+    "originalHeight": 52,
+    "outputWidth": 452,
+    "outputHeight": 208
+  },
+  {
+    "key": "educacao",
+    "source": "public/brand/official/educacao-catalogo.png",
+    "originalWidth": 293,
+    "originalHeight": 143,
+    "outputWidth": 1172,
+    "outputHeight": 572
+  },
+  {
+    "key": "ia",
+    "source": "public/brand/official/ia.png",
+    "originalWidth": 168,
+    "originalHeight": 42,
+    "outputWidth": 672,
+    "outputHeight": 168
+  },
+  {
+    "key": "universidades",
+    "source": "public/brand/official/universidades.png",
+    "originalWidth": 153,
+    "originalHeight": 63,
+    "outputWidth": 612,
+    "outputHeight": 252
+  },
+  {
+    "key": "startups",
+    "source": "public/brand/official/startups.png",
+    "originalWidth": 180,
+    "originalHeight": 51,
+    "outputWidth": 720,
+    "outputHeight": 204
+  },
+  {
+    "key": "ecossistema",
+    "source": "public/brand/official/ecossistema.png",
+    "originalWidth": 100,
+    "originalHeight": 59,
+    "outputWidth": 400,
+    "outputHeight": 236
+  },
+  {
+    "key": "pism",
+    "source": "public/brand/official/pism.png",
+    "originalWidth": 109,
+    "originalHeight": 51,
+    "outputWidth": 436,
+    "outputHeight": 204
+  },
+  {
+    "key": "locomotiva",
+    "source": "public/brand/official/locomotiva.png",
+    "originalWidth": 557,
+    "originalHeight": 265,
+    "outputWidth": 1200,
+    "outputHeight": 571
+  },
+  {
+    "key": "educacaoCatalogo",
+    "source": "public/brand/official/educacao-catalogo.png",
+    "originalWidth": 293,
+    "originalHeight": 143,
+    "outputWidth": 1172,
+    "outputHeight": 572
+  },
+  {
+    "key": "inovaGalera",
+    "source": "public/brand/official/inova-galera.png",
+    "originalWidth": 325,
+    "originalHeight": 148,
+    "outputWidth": 1200,
+    "outputHeight": 546
+  },
+  {
+    "key": "maratoninhaMaker",
+    "source": "public/brand/official/maratoninha-maker.png",
+    "originalWidth": 336,
+    "originalHeight": 153,
+    "outputWidth": 1200,
+    "outputHeight": 546
+  },
+  {
+    "key": "socialIcon",
+    "source": "public/brand/official/social-documento.png",
+    "extract": {
+      "left": 0,
+      "top": 0,
+      "width": 400,
+      "height": 546
+    },
+    "originalWidth": 374,
+    "originalHeight": 546,
+    "outputWidth": 1200,
+    "outputHeight": 1752
+  },
+  {
+    "key": "educacaoIcon",
+    "source": "public/brand/official/educacao-catalogo.png",
+    "extract": {
+      "left": 0,
+      "top": 0,
+      "width": 93,
+      "height": 144
+    },
+    "originalWidth": 86,
+    "originalHeight": 143,
+    "outputWidth": 344,
+    "outputHeight": 572
+  },
+  {
+    "key": "iaIcon",
+    "source": "public/brand/official/ia-icon.png",
+    "originalWidth": 33,
+    "originalHeight": 42,
+    "outputWidth": 132,
+    "outputHeight": 168
+  },
+  {
+    "key": "universidadesIcon",
+    "source": "public/brand/official/universidades-icon.png",
+    "originalWidth": 50,
+    "originalHeight": 63,
+    "outputWidth": 200,
+    "outputHeight": 252
+  },
+  {
+    "key": "startupsIcon",
+    "source": "public/brand/official/startups-icon.png",
+    "originalWidth": 35,
+    "originalHeight": 40,
+    "outputWidth": 140,
+    "outputHeight": 160
+  }
+]

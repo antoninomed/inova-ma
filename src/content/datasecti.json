@@ -1,0 +1,3849 @@
+{
+  "period": "2023–2026",
+  "axes": {
+    "educacao": {
+      "actions": 212,
+      "directImpacts": 5067,
+      "municipalities": 16,
+      "unreportedQuantities": 4,
+      "annual": [
+        {
+          "year": "2023",
+          "actions": 38,
+          "directImpacts": 600
+        },
+        {
+          "year": "2024",
+          "actions": 56,
+          "directImpacts": 1454
+        },
+        {
+          "year": "2025",
+          "actions": 86,
+          "directImpacts": 2064
+        },
+        {
+          "year": "2026",
+          "actions": 32,
+          "directImpacts": 949
+        }
+      ],
+      "types": [
+        {
+          "label": "Oficina",
+          "value": 203
+        },
+        {
+          "label": "Minicurso",
+          "value": 6
+        },
+        {
+          "label": "Hackathon",
+          "value": 2
+        },
+        {
+          "label": "Ideathon",
+          "value": 1
+        }
+      ],
+      "cities": [
+        {
+          "name": "São Luís",
+          "actions": 148
+        },
+        {
+          "name": "São José de Ribamar",
+          "actions": 14
+        },
+        {
+          "name": "Imperatriz",
+          "actions": 12
+        },
+        {
+          "name": "Santa Luzia",
+          "actions": 10
+        },
+        {
+          "name": "Balsas",
+          "actions": 6
+        },
+        {
+          "name": "Gonçalves Dias",
+          "actions": 4
+        },
+        {
+          "name": "Estreito",
+          "actions": 3
+        },
+        {
+          "name": "Santa Rita",
+          "actions": 3
+        },
+        {
+          "name": "Itapecuru Mirim",
+          "actions": 3
+        },
+        {
+          "name": "Cururupu",
+          "actions": 3
+        },
+        {
+          "name": "Presidente Dutra",
+          "actions": 2
+        },
+        {
+          "name": "Colinas",
+          "actions": 2
+        },
+        {
+          "name": "Santa Luzia do Paruá",
+          "actions": 2
+        },
+        {
+          "name": "Esperantinópolis",
+          "actions": 1
+        },
+        {
+          "name": "Paço do Lumiar",
+          "actions": 1
+        },
+        {
+          "name": "Primeira Cruz",
+          "actions": 1
+        }
+      ]
+    },
+    "inteligencia-artificial": {
+      "actions": 21,
+      "directImpacts": 866,
+      "municipalities": 9,
+      "unreportedQuantities": 0,
+      "annual": [
+        {
+          "year": "2023",
+          "actions": 0,
+          "directImpacts": 0
+        },
+        {
+          "year": "2024",
+          "actions": 0,
+          "directImpacts": 0
+        },
+        {
+          "year": "2025",
+          "actions": 14,
+          "directImpacts": 529
+        },
+        {
+          "year": "2026",
+          "actions": 7,
+          "directImpacts": 337
+        }
+      ],
+      "types": [
+        {
+          "label": "Oficina",
+          "value": 14
+        },
+        {
+          "label": "Palestra",
+          "value": 6
+        },
+        {
+          "label": "Ideathon",
+          "value": 1
+        }
+      ],
+      "cities": [
+        {
+          "name": "São Luís",
+          "actions": 13
+        },
+        {
+          "name": "São João dos Patos",
+          "actions": 1
+        },
+        {
+          "name": "Campestre do Maranhão",
+          "actions": 1
+        },
+        {
+          "name": "Porto Franco",
+          "actions": 1
+        },
+        {
+          "name": "Açailândia",
+          "actions": 1
+        },
+        {
+          "name": "Santa Luzia",
+          "actions": 1
+        },
+        {
+          "name": "Cururupu",
+          "actions": 1
+        },
+        {
+          "name": "Santa Rita",
+          "actions": 1
+        },
+        {
+          "name": "Paço do Lumiar",
+          "actions": 1
+        }
+      ]
+    },
+    "universidades": {
+      "actions": 46,
+      "directImpacts": 5661,
+      "municipalities": 59,
+      "unreportedQuantities": 0,
+      "annual": [
+        {
+          "year": "2023",
+          "actions": 8,
+          "directImpacts": 700
+        },
+        {
+          "year": "2024",
+          "actions": 1,
+          "directImpacts": 402
+        },
+        {
+          "year": "2025",
+          "actions": 21,
+          "directImpacts": 1029
+        },
+        {
+          "year": "2026",
+          "actions": 16,
+          "directImpacts": 3530
+        }
+      ],
+      "types": [
+        {
+          "label": "Divulgação",
+          "value": 22
+        },
+        {
+          "label": "Mentoria",
+          "value": 15
+        },
+        {
+          "label": "Reunião",
+          "value": 3
+        },
+        {
+          "label": "Oficina",
+          "value": 2
+        },
+        {
+          "label": "Palestra",
+          "value": 2
+        },
+        {
+          "label": "Minicurso",
+          "value": 1
+        },
+        {
+          "label": "Mentorias, oficinas e encontros",
+          "value": 1
+        }
+      ],
+      "cities": [
+        {
+          "name": "São Luís",
+          "actions": 24
+        },
+        {
+          "name": "Pinheiro",
+          "actions": 21
+        },
+        {
+          "name": "Caxias",
+          "actions": 20
+        },
+        {
+          "name": "Codó",
+          "actions": 17
+        },
+        {
+          "name": "Timon",
+          "actions": 17
+        },
+        {
+          "name": "Bacabal",
+          "actions": 16
+        },
+        {
+          "name": "Balsas",
+          "actions": 16
+        },
+        {
+          "name": "Barra do Corda",
+          "actions": 16
+        },
+        {
+          "name": "Brejo",
+          "actions": 16
+        },
+        {
+          "name": "Chapadinha",
+          "actions": 16
+        },
+        {
+          "name": "Coelho Neto",
+          "actions": 16
+        },
+        {
+          "name": "Imperatriz",
+          "actions": 16
+        },
+        {
+          "name": "Palmeirândia",
+          "actions": 16
+        },
+        {
+          "name": "Paço do Lumiar",
+          "actions": 16
+        },
+        {
+          "name": "Rosário",
+          "actions": 16
+        },
+        {
+          "name": "Santa Inês",
+          "actions": 16
+        },
+        {
+          "name": "São José de Ribamar",
+          "actions": 16
+        },
+        {
+          "name": "Itapecuru Mirim",
+          "actions": 9
+        },
+        {
+          "name": "Viana",
+          "actions": 9
+        },
+        {
+          "name": "Vitória do Mearim",
+          "actions": 9
+        },
+        {
+          "name": "Açailândia",
+          "actions": 9
+        },
+        {
+          "name": "Bacabeira",
+          "actions": 8
+        },
+        {
+          "name": "Barão de Grajaú",
+          "actions": 8
+        },
+        {
+          "name": "Carutapera",
+          "actions": 8
+        },
+        {
+          "name": "Davinópolis",
+          "actions": 8
+        },
+        {
+          "name": "Grajaú",
+          "actions": 8
+        },
+        {
+          "name": "Poção de Pedras",
+          "actions": 8
+        },
+        {
+          "name": "Santa Quitéria do Maranhão",
+          "actions": 8
+        },
+        {
+          "name": "Santana do Maranhão",
+          "actions": 8
+        },
+        {
+          "name": "Tuntum",
+          "actions": 8
+        },
+        {
+          "name": "Tutóia",
+          "actions": 8
+        },
+        {
+          "name": "Anapurus",
+          "actions": 8
+        },
+        {
+          "name": "Araioses",
+          "actions": 8
+        },
+        {
+          "name": "Carolina",
+          "actions": 8
+        },
+        {
+          "name": "Dom Pedro",
+          "actions": 8
+        },
+        {
+          "name": "Governador Archer",
+          "actions": 8
+        },
+        {
+          "name": "Guimarães",
+          "actions": 8
+        },
+        {
+          "name": "Humberto de Campos",
+          "actions": 8
+        },
+        {
+          "name": "João Lisboa",
+          "actions": 8
+        },
+        {
+          "name": "Matinha",
+          "actions": 8
+        },
+        {
+          "name": "Morros",
+          "actions": 8
+        },
+        {
+          "name": "Pirapemas",
+          "actions": 8
+        },
+        {
+          "name": "Presidente Dutra",
+          "actions": 8
+        },
+        {
+          "name": "Primeira Cruz",
+          "actions": 8
+        },
+        {
+          "name": "Raposa",
+          "actions": 8
+        },
+        {
+          "name": "Riachão",
+          "actions": 8
+        },
+        {
+          "name": "Senador La Rocque",
+          "actions": 8
+        },
+        {
+          "name": "São Domingos do Azeitão",
+          "actions": 8
+        },
+        {
+          "name": "São Domingos do Maranhão",
+          "actions": 8
+        },
+        {
+          "name": "São Francisco do Maranhão",
+          "actions": 8
+        },
+        {
+          "name": "São José dos Basílios",
+          "actions": 8
+        },
+        {
+          "name": "São João dos Patos",
+          "actions": 8
+        },
+        {
+          "name": "São Raimundo das Mangabeiras",
+          "actions": 8
+        },
+        {
+          "name": "Nina Rodrigues",
+          "actions": 1
+        },
+        {
+          "name": "Santa Rita",
+          "actions": 1
+        },
+        {
+          "name": "Coroatá",
+          "actions": 1
+        },
+        {
+          "name": "Peri Mirim",
+          "actions": 1
+        },
+        {
+          "name": "Santa Helena",
+          "actions": 1
+        },
+        {
+          "name": "Arari",
+          "actions": 1
+        }
+      ]
+    },
+    "social": {
+      "actions": 206,
+      "directImpacts": 10491,
+      "municipalities": 35,
+      "unreportedQuantities": 2,
+      "annual": [
+        {
+          "year": "2023",
+          "actions": 15,
+          "directImpacts": 1311
+        },
+        {
+          "year": "2024",
+          "actions": 14,
+          "directImpacts": 462
+        },
+        {
+          "year": "2025",
+          "actions": 47,
+          "directImpacts": 1952
+        },
+        {
+          "year": "2026",
+          "actions": 130,
+          "directImpacts": 6766
+        }
+      ],
+      "types": [
+        {
+          "label": "Oficina",
+          "value": 71
+        },
+        {
+          "label": "Reunião",
+          "value": 28
+        },
+        {
+          "label": "Curso",
+          "value": 25
+        },
+        {
+          "label": "Evento",
+          "value": 25
+        },
+        {
+          "label": "Participação",
+          "value": 14
+        },
+        {
+          "label": "Roda de conversa",
+          "value": 13
+        },
+        {
+          "label": "Inauguração Estação TECH",
+          "value": 6
+        },
+        {
+          "label": "Visita Técnica",
+          "value": 6
+        },
+        {
+          "label": "Palestra",
+          "value": 5
+        },
+        {
+          "label": "Capacitação",
+          "value": 3
+        },
+        {
+          "label": "Apresentação",
+          "value": 3
+        },
+        {
+          "label": "Montagem de Equipamentos ET",
+          "value": 2
+        },
+        {
+          "label": "Seminário",
+          "value": 2
+        },
+        {
+          "label": "Ideathon",
+          "value": 1
+        },
+        {
+          "label": "Imersão",
+          "value": 1
+        },
+        {
+          "label": "Divulgação",
+          "value": 1
+        }
+      ],
+      "cities": [
+        {
+          "name": "São Luís",
+          "actions": 117
+        },
+        {
+          "name": "Cururupu",
+          "actions": 10
+        },
+        {
+          "name": "Nova Olinda do Maranhão",
+          "actions": 5
+        },
+        {
+          "name": "Santa Rita",
+          "actions": 4
+        },
+        {
+          "name": "São João Batista",
+          "actions": 4
+        },
+        {
+          "name": "Imperatriz",
+          "actions": 4
+        },
+        {
+          "name": "Codó",
+          "actions": 3
+        },
+        {
+          "name": "São Vicente Ferrer",
+          "actions": 3
+        },
+        {
+          "name": "Paço do Lumiar",
+          "actions": 3
+        },
+        {
+          "name": "Cidelândia",
+          "actions": 3
+        },
+        {
+          "name": "Nina Rodrigues",
+          "actions": 3
+        },
+        {
+          "name": "Santa Luzia do Paruá",
+          "actions": 3
+        },
+        {
+          "name": "Lajeado Novo",
+          "actions": 2
+        },
+        {
+          "name": "Caxias",
+          "actions": 2
+        },
+        {
+          "name": "Miranda do Norte",
+          "actions": 2
+        },
+        {
+          "name": "Bacabeira",
+          "actions": 2
+        },
+        {
+          "name": "Bom Jesus das Selvas",
+          "actions": 2
+        },
+        {
+          "name": "Mirador",
+          "actions": 2
+        },
+        {
+          "name": "Poção de Pedras",
+          "actions": 1
+        },
+        {
+          "name": "Alto Parnaíba",
+          "actions": 1
+        },
+        {
+          "name": "Belágua",
+          "actions": 1
+        },
+        {
+          "name": "Joselândia",
+          "actions": 1
+        },
+        {
+          "name": "Tufilândia",
+          "actions": 1
+        },
+        {
+          "name": "Urbano Santos",
+          "actions": 1
+        },
+        {
+          "name": "Timon",
+          "actions": 1
+        },
+        {
+          "name": "São José de Ribamar",
+          "actions": 1
+        },
+        {
+          "name": "Balsas",
+          "actions": 1
+        },
+        {
+          "name": "Alcântara",
+          "actions": 1
+        },
+        {
+          "name": "Carutapera",
+          "actions": 1
+        },
+        {
+          "name": "Ribamar Fiquene",
+          "actions": 1
+        },
+        {
+          "name": "Arari",
+          "actions": 1
+        },
+        {
+          "name": "Sítio Novo",
+          "actions": 1
+        },
+        {
+          "name": "Governador Luiz Rocha",
+          "actions": 1
+        },
+        {
+          "name": "Bequimão",
+          "actions": 1
+        },
+        {
+          "name": "Primeira Cruz",
+          "actions": 1
+        }
+      ]
+    },
+    "startups": {
+      "actions": 185,
+      "directImpacts": 34082,
+      "municipalities": 209,
+      "unreportedQuantities": 0,
+      "annual": [
+        {
+          "year": "2023",
+          "actions": 3,
+          "directImpacts": 130
+        },
+        {
+          "year": "2024",
+          "actions": 36,
+          "directImpacts": 17167
+        },
+        {
+          "year": "2025",
+          "actions": 99,
+          "directImpacts": 11813
+        },
+        {
+          "year": "2026",
+          "actions": 47,
+          "directImpacts": 4972
+        }
+      ],
+      "types": [
+        {
+          "label": "Divulgação",
+          "value": 44
+        },
+        {
+          "label": "Oficina",
+          "value": 40
+        },
+        {
+          "label": "Minicurso",
+          "value": 39
+        },
+        {
+          "label": "Oficina/Aula",
+          "value": 29
+        },
+        {
+          "label": "Evento",
+          "value": 16
+        },
+        {
+          "label": "Palestra",
+          "value": 15
+        },
+        {
+          "label": "Imersão",
+          "value": 1
+        },
+        {
+          "label": "Roda de Conversa",
+          "value": 1
+        }
+      ],
+      "cities": [
+        {
+          "name": "São Luís",
+          "actions": 148
+        },
+        {
+          "name": "Caxias",
+          "actions": 40
+        },
+        {
+          "name": "Pinheiro",
+          "actions": 39
+        },
+        {
+          "name": "Vitória do Mearim",
+          "actions": 37
+        },
+        {
+          "name": "Timon",
+          "actions": 36
+        },
+        {
+          "name": "Itapecuru Mirim",
+          "actions": 35
+        },
+        {
+          "name": "Santa Rita",
+          "actions": 35
+        },
+        {
+          "name": "Coroatá",
+          "actions": 35
+        },
+        {
+          "name": "Codó",
+          "actions": 35
+        },
+        {
+          "name": "Viana",
+          "actions": 35
+        },
+        {
+          "name": "Arari",
+          "actions": 35
+        },
+        {
+          "name": "Colinas",
+          "actions": 35
+        },
+        {
+          "name": "Anapurus",
+          "actions": 35
+        },
+        {
+          "name": "Araguanã",
+          "actions": 35
+        },
+        {
+          "name": "Açailândia",
+          "actions": 35
+        },
+        {
+          "name": "Coelho Neto",
+          "actions": 35
+        },
+        {
+          "name": "Imperatriz",
+          "actions": 35
+        },
+        {
+          "name": "Nova Olinda do Maranhão",
+          "actions": 35
+        },
+        {
+          "name": "Paço do Lumiar",
+          "actions": 35
+        },
+        {
+          "name": "Santa Luzia",
+          "actions": 35
+        },
+        {
+          "name": "Santa Luzia do Paruá",
+          "actions": 35
+        },
+        {
+          "name": "São José de Ribamar",
+          "actions": 35
+        },
+        {
+          "name": "São Mateus do Maranhão",
+          "actions": 35
+        },
+        {
+          "name": "Zé Doca",
+          "actions": 35
+        },
+        {
+          "name": "Aldeias Altas",
+          "actions": 34
+        },
+        {
+          "name": "Alto Alegre do Pindaré",
+          "actions": 34
+        },
+        {
+          "name": "Amarante do Maranhão",
+          "actions": 34
+        },
+        {
+          "name": "Anajatuba",
+          "actions": 34
+        },
+        {
+          "name": "Apicum-Açu",
+          "actions": 34
+        },
+        {
+          "name": "Arame",
+          "actions": 34
+        },
+        {
+          "name": "Axixá",
+          "actions": 34
+        },
+        {
+          "name": "Bacabal",
+          "actions": 34
+        },
+        {
+          "name": "Bacabeira",
+          "actions": 34
+        },
+        {
+          "name": "Balsas",
+          "actions": 34
+        },
+        {
+          "name": "Barra do Corda",
+          "actions": 34
+        },
+        {
+          "name": "Barreirinhas",
+          "actions": 34
+        },
+        {
+          "name": "Barão de Grajaú",
+          "actions": 34
+        },
+        {
+          "name": "Bom Jardim",
+          "actions": 34
+        },
+        {
+          "name": "Brejo",
+          "actions": 34
+        },
+        {
+          "name": "Buriti",
+          "actions": 34
+        },
+        {
+          "name": "Buriti Bravo",
+          "actions": 34
+        },
+        {
+          "name": "Buriticupu",
+          "actions": 34
+        },
+        {
+          "name": "Campestre do Maranhão",
+          "actions": 34
+        },
+        {
+          "name": "Carutapera",
+          "actions": 34
+        },
+        {
+          "name": "Central do Maranhão",
+          "actions": 34
+        },
+        {
+          "name": "Chapadinha",
+          "actions": 34
+        },
+        {
+          "name": "Cururupu",
+          "actions": 34
+        },
+        {
+          "name": "Estreito",
+          "actions": 34
+        },
+        {
+          "name": "Gonçalves Dias",
+          "actions": 34
+        },
+        {
+          "name": "Governador Archer",
+          "actions": 34
+        },
+        {
+          "name": "Governador Eugênio Barros",
+          "actions": 34
+        },
+        {
+          "name": "Grajaú",
+          "actions": 34
+        },
+        {
+          "name": "Graça Aranha",
+          "actions": 34
+        },
+        {
+          "name": "Humberto de Campos",
+          "actions": 34
+        },
+        {
+          "name": "Icatu",
+          "actions": 34
+        },
+        {
+          "name": "Itinga do Maranhão",
+          "actions": 34
+        },
+        {
+          "name": "João Lisboa",
+          "actions": 34
+        },
+        {
+          "name": "Lago Verde",
+          "actions": 34
+        },
+        {
+          "name": "Lago do Junco",
+          "actions": 34
+        },
+        {
+          "name": "Lago dos Rodrigues",
+          "actions": 34
+        },
+        {
+          "name": "Maracaçumé",
+          "actions": 34
+        },
+        {
+          "name": "Mirador",
+          "actions": 34
+        },
+        {
+          "name": "Miranda do Norte",
+          "actions": 34
+        },
+        {
+          "name": "Montes Altos",
+          "actions": 34
+        },
+        {
+          "name": "Morros",
+          "actions": 34
+        },
+        {
+          "name": "Olho d'Água das Cunhãs",
+          "actions": 34
+        },
+        {
+          "name": "Olinda Nova do Maranhão",
+          "actions": 34
+        },
+        {
+          "name": "Palmeirândia",
+          "actions": 34
+        },
+        {
+          "name": "Paraibano",
+          "actions": 34
+        },
+        {
+          "name": "Parnarama",
+          "actions": 34
+        },
+        {
+          "name": "Pedreiras",
+          "actions": 34
+        },
+        {
+          "name": "Penalva",
+          "actions": 34
+        },
+        {
+          "name": "Pindaré-Mirim",
+          "actions": 34
+        },
+        {
+          "name": "Pio XII",
+          "actions": 34
+        },
+        {
+          "name": "Pirapemas",
+          "actions": 34
+        },
+        {
+          "name": "Porto Franco",
+          "actions": 34
+        },
+        {
+          "name": "Presidente Dutra",
+          "actions": 34
+        },
+        {
+          "name": "Presidente Juscelino",
+          "actions": 34
+        },
+        {
+          "name": "Presidente Médici",
+          "actions": 34
+        },
+        {
+          "name": "Raposa",
+          "actions": 34
+        },
+        {
+          "name": "Ribeirãozinho do Maranhão",
+          "actions": 34
+        },
+        {
+          "name": "Rosário",
+          "actions": 34
+        },
+        {
+          "name": "Santa Filomena do Maranhão",
+          "actions": 34
+        },
+        {
+          "name": "Santa Inês",
+          "actions": 34
+        },
+        {
+          "name": "Santo Antônio dos Lopes",
+          "actions": 34
+        },
+        {
+          "name": "Senador La Rocque",
+          "actions": 34
+        },
+        {
+          "name": "Sucupira do Riachão",
+          "actions": 34
+        },
+        {
+          "name": "São Bernardo",
+          "actions": 34
+        },
+        {
+          "name": "São Domingos do Maranhão",
+          "actions": 34
+        },
+        {
+          "name": "São Francisco do Brejão",
+          "actions": 34
+        },
+        {
+          "name": "São Francisco do Maranhão",
+          "actions": 34
+        },
+        {
+          "name": "São João Batista",
+          "actions": 34
+        },
+        {
+          "name": "São João dos Patos",
+          "actions": 34
+        },
+        {
+          "name": "São Luís Gonzaga do Maranhão",
+          "actions": 34
+        },
+        {
+          "name": "São Raimundo das Mangabeiras",
+          "actions": 34
+        },
+        {
+          "name": "São Roberto",
+          "actions": 34
+        },
+        {
+          "name": "São Vicente Ferrer",
+          "actions": 34
+        },
+        {
+          "name": "Timbiras",
+          "actions": 34
+        },
+        {
+          "name": "Tuntum",
+          "actions": 34
+        },
+        {
+          "name": "Urbano Santos",
+          "actions": 34
+        },
+        {
+          "name": "Vargem Grande",
+          "actions": 34
+        },
+        {
+          "name": "Vitorino Freire",
+          "actions": 34
+        },
+        {
+          "name": "Marajá do Sena",
+          "actions": 33
+        },
+        {
+          "name": "Vila Nova dos Martírios",
+          "actions": 33
+        },
+        {
+          "name": "Nina Rodrigues",
+          "actions": 3
+        },
+        {
+          "name": "Peri Mirim",
+          "actions": 3
+        },
+        {
+          "name": "Santa Helena",
+          "actions": 3
+        },
+        {
+          "name": "Afonso Cunha",
+          "actions": 2
+        },
+        {
+          "name": "Alcântara",
+          "actions": 2
+        },
+        {
+          "name": "Alto Alegre do Maranhão",
+          "actions": 2
+        },
+        {
+          "name": "Amapá do Maranhão",
+          "actions": 2
+        },
+        {
+          "name": "Araioses",
+          "actions": 2
+        },
+        {
+          "name": "Bacuri",
+          "actions": 2
+        },
+        {
+          "name": "Bela Vista do Maranhão",
+          "actions": 2
+        },
+        {
+          "name": "Benedito Leite",
+          "actions": 2
+        },
+        {
+          "name": "Bequimão",
+          "actions": 2
+        },
+        {
+          "name": "Bernardo do Mearim",
+          "actions": 2
+        },
+        {
+          "name": "Bom Lugar",
+          "actions": 2
+        },
+        {
+          "name": "Brejo de Areia",
+          "actions": 2
+        },
+        {
+          "name": "Buritirana",
+          "actions": 2
+        },
+        {
+          "name": "Cachoeira Grande",
+          "actions": 2
+        },
+        {
+          "name": "Cajari",
+          "actions": 2
+        },
+        {
+          "name": "Cantanhede",
+          "actions": 2
+        },
+        {
+          "name": "Capinzal do Norte",
+          "actions": 2
+        },
+        {
+          "name": "Carolina",
+          "actions": 2
+        },
+        {
+          "name": "Cedral",
+          "actions": 2
+        },
+        {
+          "name": "Centro Novo do Maranhão",
+          "actions": 2
+        },
+        {
+          "name": "Cidelândia",
+          "actions": 2
+        },
+        {
+          "name": "Conceição do Lago-Açu",
+          "actions": 2
+        },
+        {
+          "name": "Cândido Mendes",
+          "actions": 2
+        },
+        {
+          "name": "Davinópolis",
+          "actions": 2
+        },
+        {
+          "name": "Dom Pedro",
+          "actions": 2
+        },
+        {
+          "name": "Duque Bacelar",
+          "actions": 2
+        },
+        {
+          "name": "Esperantinópolis",
+          "actions": 2
+        },
+        {
+          "name": "Fernando Falcão",
+          "actions": 2
+        },
+        {
+          "name": "Fortaleza dos Nogueiras",
+          "actions": 2
+        },
+        {
+          "name": "Godofredo Viana",
+          "actions": 2
+        },
+        {
+          "name": "Governador Newton Bello",
+          "actions": 2
+        },
+        {
+          "name": "Governador Nunes Freire",
+          "actions": 2
+        },
+        {
+          "name": "Guimarães",
+          "actions": 2
+        },
+        {
+          "name": "Igarapé Grande",
+          "actions": 2
+        },
+        {
+          "name": "Igarapé do Meio",
+          "actions": 2
+        },
+        {
+          "name": "Jatobá",
+          "actions": 2
+        },
+        {
+          "name": "Joselândia",
+          "actions": 2
+        },
+        {
+          "name": "Lago da Pedra",
+          "actions": 2
+        },
+        {
+          "name": "Lagoa do Mato",
+          "actions": 2
+        },
+        {
+          "name": "Lima Campos",
+          "actions": 2
+        },
+        {
+          "name": "Loreto",
+          "actions": 2
+        },
+        {
+          "name": "Luís Domingues",
+          "actions": 2
+        },
+        {
+          "name": "Magalhães de Almeida",
+          "actions": 2
+        },
+        {
+          "name": "Maranhãozinho",
+          "actions": 2
+        },
+        {
+          "name": "Mata Roma",
+          "actions": 2
+        },
+        {
+          "name": "Matinha",
+          "actions": 2
+        },
+        {
+          "name": "Matões",
+          "actions": 2
+        },
+        {
+          "name": "Matões do Norte",
+          "actions": 2
+        },
+        {
+          "name": "Milagres do Maranhão",
+          "actions": 2
+        },
+        {
+          "name": "Mirinzal",
+          "actions": 2
+        },
+        {
+          "name": "Monção",
+          "actions": 2
+        },
+        {
+          "name": "Nova Colinas",
+          "actions": 2
+        },
+        {
+          "name": "Nova Iorque",
+          "actions": 2
+        },
+        {
+          "name": "Passagem Franca",
+          "actions": 2
+        },
+        {
+          "name": "Pastos Bons",
+          "actions": 2
+        },
+        {
+          "name": "Paulino Neves",
+          "actions": 2
+        },
+        {
+          "name": "Paulo Ramos",
+          "actions": 2
+        },
+        {
+          "name": "Pedro do Rosário",
+          "actions": 2
+        },
+        {
+          "name": "Peritoró",
+          "actions": 2
+        },
+        {
+          "name": "Porto Rico do Maranhão",
+          "actions": 2
+        },
+        {
+          "name": "Presidente Vargas",
+          "actions": 2
+        },
+        {
+          "name": "Riachão",
+          "actions": 2
+        },
+        {
+          "name": "Santa Quitéria do Maranhão",
+          "actions": 2
+        },
+        {
+          "name": "Santo Amaro do Maranhão",
+          "actions": 2
+        },
+        {
+          "name": "Satubinha",
+          "actions": 2
+        },
+        {
+          "name": "Sucupira do Norte",
+          "actions": 2
+        },
+        {
+          "name": "São Benedito do Rio Preto",
+          "actions": 2
+        },
+        {
+          "name": "São Bento",
+          "actions": 2
+        },
+        {
+          "name": "São José dos Basílios",
+          "actions": 2
+        },
+        {
+          "name": "São João do Paraíso",
+          "actions": 2
+        },
+        {
+          "name": "São João do Soter",
+          "actions": 2
+        },
+        {
+          "name": "Sítio Novo",
+          "actions": 2
+        },
+        {
+          "name": "Trizidela do Vale",
+          "actions": 2
+        },
+        {
+          "name": "Turiaçu",
+          "actions": 2
+        },
+        {
+          "name": "Turilândia",
+          "actions": 2
+        },
+        {
+          "name": "Tutóia",
+          "actions": 2
+        },
+        {
+          "name": "Água Doce do Maranhão",
+          "actions": 2
+        },
+        {
+          "name": "Altamira do Maranhão",
+          "actions": 1
+        },
+        {
+          "name": "Belágua",
+          "actions": 1
+        },
+        {
+          "name": "Boa Vista do Gurupi",
+          "actions": 1
+        },
+        {
+          "name": "Bom Jesus das Selvas",
+          "actions": 1
+        },
+        {
+          "name": "Feira Nova do Maranhão",
+          "actions": 1
+        },
+        {
+          "name": "Formosa da Serra Negra",
+          "actions": 1
+        },
+        {
+          "name": "Governador Luiz Rocha",
+          "actions": 1
+        },
+        {
+          "name": "Itaipava do Grajaú",
+          "actions": 1
+        },
+        {
+          "name": "Jenipapo dos Vieiras",
+          "actions": 1
+        },
+        {
+          "name": "Lajeado Novo",
+          "actions": 1
+        },
+        {
+          "name": "Poção de Pedras",
+          "actions": 1
+        },
+        {
+          "name": "Presidente Sarney",
+          "actions": 1
+        },
+        {
+          "name": "Primeira Cruz",
+          "actions": 1
+        },
+        {
+          "name": "Sambaíba",
+          "actions": 1
+        },
+        {
+          "name": "Serrano do Maranhão",
+          "actions": 1
+        },
+        {
+          "name": "São João do Carú",
+          "actions": 1
+        },
+        {
+          "name": "São Pedro da Água Branca",
+          "actions": 1
+        },
+        {
+          "name": "São Raimundo do Doca Bezerra",
+          "actions": 1
+        },
+        {
+          "name": "Alto Parnaíba",
+          "actions": 1
+        },
+        {
+          "name": "Cajapió",
+          "actions": 1
+        },
+        {
+          "name": "Fortuna",
+          "actions": 1
+        },
+        {
+          "name": "Lagoa Grande do Maranhão",
+          "actions": 1
+        },
+        {
+          "name": "Santana do Maranhão",
+          "actions": 1
+        },
+        {
+          "name": "São Pedro dos Crentes",
+          "actions": 1
+        },
+        {
+          "name": "Tufilândia",
+          "actions": 1
+        }
+      ]
+    },
+    "ecossistema": {
+      "actions": 56,
+      "directImpacts": 3043,
+      "municipalities": 7,
+      "unreportedQuantities": 1,
+      "annual": [
+        {
+          "year": "2023",
+          "actions": 6,
+          "directImpacts": 864
+        },
+        {
+          "year": "2024",
+          "actions": 32,
+          "directImpacts": 712
+        },
+        {
+          "year": "2025",
+          "actions": 10,
+          "directImpacts": 1303
+        },
+        {
+          "year": "2026",
+          "actions": 8,
+          "directImpacts": 164
+        }
+      ],
+      "types": [
+        {
+          "label": "Mentoria",
+          "value": 17
+        },
+        {
+          "label": "Roda de Conversa",
+          "value": 13
+        },
+        {
+          "label": "Ideathon",
+          "value": 3
+        },
+        {
+          "label": "Divulgação",
+          "value": 3
+        },
+        {
+          "label": "Hackathon",
+          "value": 3
+        },
+        {
+          "label": "Podcast",
+          "value": 3
+        },
+        {
+          "label": "Imersão",
+          "value": 3
+        },
+        {
+          "label": "Oficina",
+          "value": 3
+        },
+        {
+          "label": "Palestra",
+          "value": 3
+        },
+        {
+          "label": "Evento",
+          "value": 2
+        },
+        {
+          "label": "Talk",
+          "value": 1
+        },
+        {
+          "label": "Reunião",
+          "value": 1
+        },
+        {
+          "label": "Visita Técnica",
+          "value": 1
+        }
+      ],
+      "cities": [
+        {
+          "name": "São Luís",
+          "actions": 42
+        },
+        {
+          "name": "Imperatriz",
+          "actions": 6
+        },
+        {
+          "name": "Timon",
+          "actions": 3
+        },
+        {
+          "name": "Balsas",
+          "actions": 2
+        },
+        {
+          "name": "Presidente Dutra",
+          "actions": 1
+        },
+        {
+          "name": "Açailândia",
+          "actions": 1
+        },
+        {
+          "name": "Barra do Corda",
+          "actions": 1
+        }
+      ]
+    }
+  },
+  "regions": {
+    "imperatriz": {
+      "actions": 22,
+      "directImpacts": 976,
+      "municipalities": 6,
+      "unreportedQuantities": 1,
+      "annual": [
+        {
+          "year": "2023",
+          "actions": 0,
+          "directImpacts": 0
+        },
+        {
+          "year": "2024",
+          "actions": 0,
+          "directImpacts": 0
+        },
+        {
+          "year": "2025",
+          "actions": 0,
+          "directImpacts": 0
+        },
+        {
+          "year": "2026",
+          "actions": 22,
+          "directImpacts": 976
+        }
+      ],
+      "types": [
+        {
+          "label": "Oficina",
+          "value": 10
+        },
+        {
+          "label": "Encontro",
+          "value": 7
+        },
+        {
+          "label": "Imersão",
+          "value": 2
+        },
+        {
+          "label": "Evento",
+          "value": 1
+        },
+        {
+          "label": "Avaliação",
+          "value": 1
+        },
+        {
+          "label": "Palestra",
+          "value": 1
+        }
+      ],
+      "cities": [
+        {
+          "name": "Imperatriz",
+          "actions": 15
+        },
+        {
+          "name": "Estreito",
+          "actions": 2
+        },
+        {
+          "name": "Açailândia",
+          "actions": 1
+        },
+        {
+          "name": "Porto Franco",
+          "actions": 1
+        },
+        {
+          "name": "Campestre do Maranhão",
+          "actions": 1
+        },
+        {
+          "name": "Davinópolis",
+          "actions": 1
+        }
+      ],
+      "label": "Imperatriz e Região Tocantina",
+      "period": "2026",
+      "partners": {
+        "ecossistema": {
+          "actions": 6,
+          "directImpacts": 84,
+          "municipalities": 1,
+          "unreportedQuantities": 0,
+          "annual": [
+            {
+              "year": "2023",
+              "actions": 0,
+              "directImpacts": 0
+            },
+            {
+              "year": "2024",
+              "actions": 0,
+              "directImpacts": 0
+            },
+            {
+              "year": "2025",
+              "actions": 0,
+              "directImpacts": 0
+            },
+            {
+              "year": "2026",
+              "actions": 6,
+              "directImpacts": 84
+            }
+          ],
+          "types": [
+            {
+              "label": "Encontro",
+              "value": 6
+            }
+          ],
+          "cities": [
+            {
+              "name": "Imperatriz",
+              "actions": 6
+            }
+          ]
+        },
+        "inteligencia-artificial": {
+          "actions": 5,
+          "directImpacts": 227,
+          "municipalities": 4,
+          "unreportedQuantities": 0,
+          "annual": [
+            {
+              "year": "2023",
+              "actions": 0,
+              "directImpacts": 0
+            },
+            {
+              "year": "2024",
+              "actions": 0,
+              "directImpacts": 0
+            },
+            {
+              "year": "2025",
+              "actions": 0,
+              "directImpacts": 0
+            },
+            {
+              "year": "2026",
+              "actions": 5,
+              "directImpacts": 227
+            }
+          ],
+          "types": [
+            {
+              "label": "Oficina",
+              "value": 5
+            }
+          ],
+          "cities": [
+            {
+              "name": "Imperatriz",
+              "actions": 2
+            },
+            {
+              "name": "Açailândia",
+              "actions": 1
+            },
+            {
+              "name": "Porto Franco",
+              "actions": 1
+            },
+            {
+              "name": "Campestre do Maranhão",
+              "actions": 1
+            }
+          ]
+        },
+        "educacao": {
+          "actions": 10,
+          "directImpacts": 665,
+          "municipalities": 3,
+          "unreportedQuantities": 0,
+          "annual": [
+            {
+              "year": "2023",
+              "actions": 0,
+              "directImpacts": 0
+            },
+            {
+              "year": "2024",
+              "actions": 0,
+              "directImpacts": 0
+            },
+            {
+              "year": "2025",
+              "actions": 0,
+              "directImpacts": 0
+            },
+            {
+              "year": "2026",
+              "actions": 10,
+              "directImpacts": 665
+            }
+          ],
+          "types": [
+            {
+              "label": "Oficina",
+              "value": 5
+            },
+            {
+              "label": "Imersão",
+              "value": 2
+            },
+            {
+              "label": "Encontro",
+              "value": 1
+            },
+            {
+              "label": "Avaliação",
+              "value": 1
+            },
+            {
+              "label": "Palestra",
+              "value": 1
+            }
+          ],
+          "cities": [
+            {
+              "name": "Imperatriz",
+              "actions": 7
+            },
+            {
+              "name": "Estreito",
+              "actions": 2
+            },
+            {
+              "name": "Davinópolis",
+              "actions": 1
+            }
+          ]
+        },
+        "startups": {
+          "actions": 1,
+          "directImpacts": 0,
+          "municipalities": 0,
+          "unreportedQuantities": 1,
+          "annual": [
+            {
+              "year": "2023",
+              "actions": 0,
+              "directImpacts": 0
+            },
+            {
+              "year": "2024",
+              "actions": 0,
+              "directImpacts": 0
+            },
+            {
+              "year": "2025",
+              "actions": 0,
+              "directImpacts": 0
+            },
+            {
+              "year": "2026",
+              "actions": 1,
+              "directImpacts": 0
+            }
+          ],
+          "types": [
+            {
+              "label": "Evento",
+              "value": 1
+            }
+          ],
+          "cities": []
+        }
+      },
+      "activities": [
+        {
+          "sourceRow": 2,
+          "title": "Reunião do MECA com o Secretário da SECTI",
+          "type": "Encontro",
+          "rawDate": "15/07/2026",
+          "venue": "UNDB - Imperatriz",
+          "municipality": "Imperatriz",
+          "audience": "Ecossistema Local de Inovação",
+          "quantity": 10,
+          "auxiliaryAxes": "Eixo Ecossistema",
+          "modality": "Presencial",
+          "photoUrl": "https://drive.google.com/drive/folders/1-56TaIgDHbx6A-pYpAdZuBC0RTmjpO86?usp=sharing"
+        },
+        {
+          "sourceRow": 3,
+          "title": "Reunião mensal de governança MECA",
+          "type": "Encontro",
+          "rawDate": "09/07/2026",
+          "venue": "ACII - Associação Comercial e Industrial de Imperatriz",
+          "municipality": "Imperatriz",
+          "audience": "Ecossistema Local de Inovação",
+          "quantity": 14,
+          "auxiliaryAxes": "Eixo Ecossistema",
+          "modality": "Presencial",
+          "photoUrl": "https://drive.google.com/drive/folders/1qySuWN-csAwMdqG3tsDCz4Q7lhjFXdrD?usp=sharing"
+        },
+        {
+          "sourceRow": 4,
+          "title": "Reunião mensal de governança MECA",
+          "type": "Encontro",
+          "rawDate": "07/08/2026",
+          "venue": "Senai",
+          "municipality": "Imperatriz",
+          "audience": "Ecossistema Local de Inovação",
+          "quantity": 14,
+          "auxiliaryAxes": "Eixo Ecossistema",
+          "modality": "Presencial",
+          "photoUrl": "https://drive.google.com/drive/folders/1lGGiBWRZrLyN-Wo-UxBrqkyOk3KnP3Av?usp=sharing"
+        },
+        {
+          "sourceRow": 5,
+          "title": "Oficinas de IA para Docentes (Açailândia)",
+          "type": "Oficina",
+          "rawDate": "10/08/2026",
+          "venue": "Rede municipal de ensino",
+          "municipality": "Açailândia",
+          "audience": "Educadores",
+          "quantity": 55,
+          "auxiliaryAxes": "Eixo IA",
+          "modality": "Presencial",
+          "photoUrl": "https://drive.google.com/drive/folders/17cEjDOK1I-vS9V4aKqYACOoBBJNpi5Uk?usp=drive_link"
+        },
+        {
+          "sourceRow": 6,
+          "title": "Oficinas de IA para Docentes (Porto Franco)",
+          "type": "Oficina",
+          "rawDate": "11/08/2026",
+          "venue": "Rede municipal de ensino",
+          "municipality": "Porto Franco",
+          "audience": "Educadores",
+          "quantity": 50,
+          "auxiliaryAxes": "Eixo IA",
+          "modality": "Presencial",
+          "photoUrl": "https://drive.google.com/drive/folders/15QU5DjFXTc9wNq_LI_HnsHtpTGFIvLgl?usp=drive_link"
+        },
+        {
+          "sourceRow": 7,
+          "title": "Oficinas de IA para Docentes (Campestre do Maranhão)",
+          "type": "Oficina",
+          "rawDate": "12/08/2026",
+          "venue": "Rede municipal de ensino",
+          "municipality": "Campestre do Maranhão",
+          "audience": "Educadores",
+          "quantity": 102,
+          "auxiliaryAxes": "Eixo IA",
+          "modality": "Presencial",
+          "photoUrl": "https://drive.google.com/drive/folders/1yR8o0NYf3KmsUcNtPdt2kfHMfRFiyH6v?usp=drive_link"
+        },
+        {
+          "sourceRow": 8,
+          "title": "Oficina \"Conecta Digital: Oficina de ferramentas essenciais\" (Google Docs, Canva, Gmail)",
+          "type": "Oficina",
+          "rawDate": "19/08/2026",
+          "venue": "IEMA Imperatriz",
+          "municipality": "Imperatriz",
+          "audience": "Estudantes",
+          "quantity": 86,
+          "auxiliaryAxes": "Eixo Educação",
+          "modality": "Presencial",
+          "photoUrl": "https://drive.google.com/drive/folders/1txh2e2gW_zUwMxjVPwLGCcqjVcqvPN1y?usp=sharing"
+        },
+        {
+          "sourceRow": 9,
+          "title": "Oficina \"Professor Inovador\" – introdução a ferramentas de IA na educação",
+          "type": "Oficina",
+          "rawDate": "25/08/2026",
+          "venue": "Centro Integrado de Educação de Davinópolis (CIED)",
+          "municipality": "Davinópolis",
+          "audience": "Educadores",
+          "quantity": 17,
+          "auxiliaryAxes": "Eixo Educação",
+          "modality": "Presencial",
+          "photoUrl": "https://drive.google.com/drive/folders/1OVMlwfWqJ9d5q7XqbfhupnyUbfHdulUn?usp=sharing"
+        },
+        {
+          "sourceRow": 10,
+          "title": "Participação do Startup Summit",
+          "type": "Evento",
+          "rawDate": "26/08/2026 a 28/08/2026",
+          "venue": "Centrosul - Centro de Convenções de Florianópolis",
+          "municipality": "Florianópolis",
+          "audience": "Empreendedores",
+          "quantity": null,
+          "auxiliaryAxes": "Eixo Startup",
+          "modality": "Presencial",
+          "photoUrl": "https://drive.google.com/drive/folders/1hyNCt0_jWaikMnMIzHYPuwUAU1959jmh?usp=sharing"
+        },
+        {
+          "sourceRow": 11,
+          "title": "Ideathon de Estreito",
+          "type": "Imersão",
+          "rawDate": "01/09/2026 e 02/09/2026",
+          "venue": "Sala do Empreendedor",
+          "municipality": "Estreito",
+          "audience": "Estudantes",
+          "quantity": 100,
+          "auxiliaryAxes": "Eixo Educação",
+          "modality": "Presencial",
+          "photoUrl": "https://drive.google.com/drive/folders/141WKHgYge8ogu0L7V0CrbfIJ7aBCnwZd?usp=drive_link"
+        },
+        {
+          "sourceRow": 12,
+          "title": "Oficinas de Impressão 3D e Robótica",
+          "type": "Oficina",
+          "rawDate": "03/09/2026",
+          "venue": "Estação Tech",
+          "municipality": "Estreito",
+          "audience": "Educadores",
+          "quantity": 100,
+          "auxiliaryAxes": "Eixo Educação",
+          "modality": "Presencial",
+          "photoUrl": "https://drive.google.com/drive/folders/13ef5u0ObBmf2KROVtPa_QzmlPiYA7yZA?usp=drive_link"
+        },
+        {
+          "sourceRow": 13,
+          "title": "V Café com Inovação – MECA",
+          "type": "Encontro",
+          "rawDate": "10/09/2026",
+          "venue": "Laboratório de Geografia Humana – Prédio II, UEMASUL",
+          "municipality": "Imperatriz",
+          "audience": "Comunidade Acadêmica",
+          "quantity": 18,
+          "auxiliaryAxes": "Eixo Ecossistema",
+          "modality": "Presencial",
+          "photoUrl": "https://drive.google.com/drive/folders/1l65-Tdh-5b5cwn2faDwx1Q7ZJuGJeXb9?usp=sharing"
+        },
+        {
+          "sourceRow": 14,
+          "title": "Hackathon da Saúde de Imperatriz",
+          "type": "Imersão",
+          "rawDate": "11/09/2026 a 13/09/2026",
+          "venue": "Sebrae - Imperatriz",
+          "municipality": "Imperatriz",
+          "audience": "Estudantes",
+          "quantity": 98,
+          "auxiliaryAxes": "Eixo Educação",
+          "modality": "Presencial",
+          "photoUrl": "https://drive.google.com/drive/folders/16wl6-jb1eJSvgTnzs9pQKa22UWjMhoYt?usp=drive_link"
+        },
+        {
+          "sourceRow": 15,
+          "title": "Oficina \"Uso de ferramentas de IA para professores\"",
+          "type": "Oficina",
+          "rawDate": "14/09/2026",
+          "venue": "Escola Adalberto Franklin",
+          "municipality": "Imperatriz",
+          "audience": "Educadores",
+          "quantity": 24,
+          "auxiliaryAxes": "Eixo Educação",
+          "modality": "Presencial",
+          "photoUrl": ""
+        },
+        {
+          "sourceRow": 16,
+          "title": "Visita guiada à Fábrica de Inovação do IFMA",
+          "type": "Encontro",
+          "rawDate": "15/09/2026",
+          "venue": "Fábrica de Inovação – IFMA Campus Imperatriz",
+          "municipality": "Imperatriz",
+          "audience": "Estudantes",
+          "quantity": 40,
+          "auxiliaryAxes": "Eixo Educação",
+          "modality": "Presencial",
+          "photoUrl": ""
+        },
+        {
+          "sourceRow": 17,
+          "title": "Reunião de governança MECA",
+          "type": "Encontro",
+          "rawDate": "18/09/2026",
+          "venue": "IFMA",
+          "municipality": "Imperatriz",
+          "audience": "Ecossistema Local de Inovação",
+          "quantity": 14,
+          "auxiliaryAxes": "Eixo Ecossistema",
+          "modality": "Presencial",
+          "photoUrl": "https://drive.google.com/drive/folders/1SwMyPMIbNnRlzhQ528eC79FhVNeyKUeH?usp=sharing"
+        },
+        {
+          "sourceRow": 18,
+          "title": "Oficina de Pitch – MOSTRACI",
+          "type": "Oficina",
+          "rawDate": "23/09/2026",
+          "venue": "Shopping Imperial",
+          "municipality": "Imperatriz",
+          "audience": "Estudantes",
+          "quantity": 80,
+          "auxiliaryAxes": "Eixo Educação",
+          "modality": "Presencial",
+          "photoUrl": "https://drive.google.com/drive/folders/1NpXUrWd1smI8YxbywNSJtkpZ9gkGN4Qd?usp=sharing"
+        },
+        {
+          "sourceRow": 19,
+          "title": "Avaliação dos trabalhos na MOSTRACI",
+          "type": "Avaliação",
+          "rawDate": "24/09/2026",
+          "venue": "Shopping Imperial",
+          "municipality": "Imperatriz",
+          "audience": "Estudantes",
+          "quantity": 20,
+          "auxiliaryAxes": "Eixo Educação",
+          "modality": "Presencial",
+          "photoUrl": "https://drive.google.com/drive/folders/16OTGFf6U5CJfugoMjdgtonHxWHe2Wvez?usp=sharing"
+        },
+        {
+          "sourceRow": 20,
+          "title": "Palestra \"Tecnologia na EJA\"",
+          "type": "Palestra",
+          "rawDate": "30/09/2026",
+          "venue": "UAB",
+          "municipality": "Imperatriz",
+          "audience": "Educadores",
+          "quantity": 100,
+          "auxiliaryAxes": "Eixo Educação",
+          "modality": "Presencial",
+          "photoUrl": "https://drive.google.com/drive/folders/16OTGFf6U5CJfugoMjdgtonHxWHe2Wvez?usp=sharing"
+        },
+        {
+          "sourceRow": 21,
+          "title": "Oficina de Inteligência Artificial para Saúde",
+          "type": "Oficina",
+          "rawDate": "04, 11 e 25/09/2026",
+          "venue": "UFMA",
+          "municipality": "Imperatriz",
+          "audience": "Comunidade Acadêmica",
+          "quantity": 10,
+          "auxiliaryAxes": "Eixo IA",
+          "modality": "Presencial",
+          "photoUrl": "https://drive.google.com/drive/folders/1tpl5-ik07fYq9FcvYNDyAUxCNs69usff?usp=sharing"
+        },
+        {
+          "sourceRow": 22,
+          "title": "Oficina de Inteligência Artificial para Saúde",
+          "type": "Oficina",
+          "rawDate": "02/10/2026",
+          "venue": "UFMA",
+          "municipality": "Imperatriz",
+          "audience": "Comunidade Acadêmica",
+          "quantity": 10,
+          "auxiliaryAxes": "Eixo IA",
+          "modality": "Presencial",
+          "photoUrl": "https://drive.google.com/drive/folders/1tpl5-ik07fYq9FcvYNDyAUxCNs69usff?usp=sharing"
+        },
+        {
+          "sourceRow": 23,
+          "title": "Reunião de governança MECA",
+          "type": "Encontro",
+          "rawDate": "09/10/2026",
+          "venue": "MECA – Ecossistema Local de Inovação",
+          "municipality": "Imperatriz",
+          "audience": "Ecossistema Local de Inovação",
+          "quantity": 14,
+          "auxiliaryAxes": "Eixo Ecossistema",
+          "modality": "Presencial",
+          "photoUrl": "https://drive.google.com/drive/folders/1oNKRupF3TBCL4NW5c9BP2SJqhPTBHbLU?usp=sharing"
+        }
+      ]
+    }
+  },
+  "overall": {
+    "actions": 748,
+    "directImpacts": 60186,
+    "municipalities": 211,
+    "unreportedQuantities": 8,
+    "annual": [
+      {
+        "year": "2023",
+        "actions": 70,
+        "directImpacts": 3605,
+        "cumulativeActions": 70,
+        "cumulativeImpacts": 3605
+      },
+      {
+        "year": "2024",
+        "actions": 139,
+        "directImpacts": 20197,
+        "cumulativeActions": 209,
+        "cumulativeImpacts": 23802
+      },
+      {
+        "year": "2025",
+        "actions": 277,
+        "directImpacts": 18690,
+        "cumulativeActions": 486,
+        "cumulativeImpacts": 42492
+      },
+      {
+        "year": "2026",
+        "actions": 262,
+        "directImpacts": 17694,
+        "cumulativeActions": 748,
+        "cumulativeImpacts": 60186
+      }
+    ],
+    "types": [
+      {
+        "label": "Oficina",
+        "value": 343
+      },
+      {
+        "label": "Divulgação",
+        "value": 70
+      },
+      {
+        "label": "Minicurso",
+        "value": 46
+      },
+      {
+        "label": "Evento",
+        "value": 44
+      },
+      {
+        "label": "Palestra",
+        "value": 32
+      },
+      {
+        "label": "Mentoria",
+        "value": 32
+      },
+      {
+        "label": "Reunião",
+        "value": 32
+      },
+      {
+        "label": "Oficina/Aula",
+        "value": 29
+      },
+      {
+        "label": "Roda de conversa",
+        "value": 27
+      },
+      {
+        "label": "Curso",
+        "value": 25
+      },
+      {
+        "label": "Participação",
+        "value": 14
+      },
+      {
+        "label": "Visita Técnica",
+        "value": 7
+      },
+      {
+        "label": "Imersão",
+        "value": 7
+      },
+      {
+        "label": "Encontro",
+        "value": 7
+      },
+      {
+        "label": "Ideathon",
+        "value": 6
+      },
+      {
+        "label": "Inauguração Estação TECH",
+        "value": 6
+      },
+      {
+        "label": "Hackathon",
+        "value": 5
+      },
+      {
+        "label": "Capacitação",
+        "value": 3
+      },
+      {
+        "label": "Apresentação",
+        "value": 3
+      },
+      {
+        "label": "Podcast",
+        "value": 3
+      },
+      {
+        "label": "Montagem de Equipamentos ET",
+        "value": 2
+      },
+      {
+        "label": "Seminário",
+        "value": 2
+      },
+      {
+        "label": "Mentorias, oficinas e encontros",
+        "value": 1
+      },
+      {
+        "label": "Talk",
+        "value": 1
+      },
+      {
+        "label": "Avaliação",
+        "value": 1
+      }
+    ],
+    "cities": [
+      {
+        "name": "São Luís",
+        "actions": 492
+      },
+      {
+        "name": "Imperatriz",
+        "actions": 88
+      },
+      {
+        "name": "São José de Ribamar",
+        "actions": 66
+      },
+      {
+        "name": "Caxias",
+        "actions": 62
+      },
+      {
+        "name": "Pinheiro",
+        "actions": 60
+      },
+      {
+        "name": "Balsas",
+        "actions": 59
+      },
+      {
+        "name": "Timon",
+        "actions": 57
+      },
+      {
+        "name": "Paço do Lumiar",
+        "actions": 56
+      },
+      {
+        "name": "Codó",
+        "actions": 55
+      },
+      {
+        "name": "Barra do Corda",
+        "actions": 51
+      },
+      {
+        "name": "Coelho Neto",
+        "actions": 51
+      },
+      {
+        "name": "Bacabal",
+        "actions": 50
+      },
+      {
+        "name": "Brejo",
+        "actions": 50
+      },
+      {
+        "name": "Chapadinha",
+        "actions": 50
+      },
+      {
+        "name": "Palmeirândia",
+        "actions": 50
+      },
+      {
+        "name": "Rosário",
+        "actions": 50
+      },
+      {
+        "name": "Santa Inês",
+        "actions": 50
+      },
+      {
+        "name": "Cururupu",
+        "actions": 48
+      },
+      {
+        "name": "Itapecuru Mirim",
+        "actions": 47
+      },
+      {
+        "name": "Açailândia",
+        "actions": 47
+      },
+      {
+        "name": "Santa Luzia",
+        "actions": 46
+      },
+      {
+        "name": "Vitória do Mearim",
+        "actions": 46
+      },
+      {
+        "name": "Presidente Dutra",
+        "actions": 45
+      },
+      {
+        "name": "Santa Rita",
+        "actions": 44
+      },
+      {
+        "name": "Bacabeira",
+        "actions": 44
+      },
+      {
+        "name": "Viana",
+        "actions": 44
+      },
+      {
+        "name": "São João dos Patos",
+        "actions": 43
+      },
+      {
+        "name": "Carutapera",
+        "actions": 43
+      },
+      {
+        "name": "Anapurus",
+        "actions": 43
+      },
+      {
+        "name": "Barão de Grajaú",
+        "actions": 42
+      },
+      {
+        "name": "Grajaú",
+        "actions": 42
+      },
+      {
+        "name": "Tuntum",
+        "actions": 42
+      },
+      {
+        "name": "Governador Archer",
+        "actions": 42
+      },
+      {
+        "name": "Humberto de Campos",
+        "actions": 42
+      },
+      {
+        "name": "João Lisboa",
+        "actions": 42
+      },
+      {
+        "name": "Morros",
+        "actions": 42
+      },
+      {
+        "name": "Pirapemas",
+        "actions": 42
+      },
+      {
+        "name": "Raposa",
+        "actions": 42
+      },
+      {
+        "name": "Senador La Rocque",
+        "actions": 42
+      },
+      {
+        "name": "São Domingos do Maranhão",
+        "actions": 42
+      },
+      {
+        "name": "São Francisco do Maranhão",
+        "actions": 42
+      },
+      {
+        "name": "São Raimundo das Mangabeiras",
+        "actions": 42
+      },
+      {
+        "name": "Santa Luzia do Paruá",
+        "actions": 40
+      },
+      {
+        "name": "Nova Olinda do Maranhão",
+        "actions": 40
+      },
+      {
+        "name": "Estreito",
+        "actions": 39
+      },
+      {
+        "name": "Gonçalves Dias",
+        "actions": 38
+      },
+      {
+        "name": "São João Batista",
+        "actions": 38
+      },
+      {
+        "name": "Colinas",
+        "actions": 37
+      },
+      {
+        "name": "Arari",
+        "actions": 37
+      },
+      {
+        "name": "São Vicente Ferrer",
+        "actions": 37
+      },
+      {
+        "name": "Campestre do Maranhão",
+        "actions": 36
+      },
+      {
+        "name": "Porto Franco",
+        "actions": 36
+      },
+      {
+        "name": "Coroatá",
+        "actions": 36
+      },
+      {
+        "name": "Miranda do Norte",
+        "actions": 36
+      },
+      {
+        "name": "Mirador",
+        "actions": 36
+      },
+      {
+        "name": "Urbano Santos",
+        "actions": 35
+      },
+      {
+        "name": "Araguanã",
+        "actions": 35
+      },
+      {
+        "name": "São Mateus do Maranhão",
+        "actions": 35
+      },
+      {
+        "name": "Zé Doca",
+        "actions": 35
+      },
+      {
+        "name": "Aldeias Altas",
+        "actions": 34
+      },
+      {
+        "name": "Alto Alegre do Pindaré",
+        "actions": 34
+      },
+      {
+        "name": "Amarante do Maranhão",
+        "actions": 34
+      },
+      {
+        "name": "Anajatuba",
+        "actions": 34
+      },
+      {
+        "name": "Apicum-Açu",
+        "actions": 34
+      },
+      {
+        "name": "Arame",
+        "actions": 34
+      },
+      {
+        "name": "Axixá",
+        "actions": 34
+      },
+      {
+        "name": "Barreirinhas",
+        "actions": 34
+      },
+      {
+        "name": "Bom Jardim",
+        "actions": 34
+      },
+      {
+        "name": "Buriti",
+        "actions": 34
+      },
+      {
+        "name": "Buriti Bravo",
+        "actions": 34
+      },
+      {
+        "name": "Buriticupu",
+        "actions": 34
+      },
+      {
+        "name": "Central do Maranhão",
+        "actions": 34
+      },
+      {
+        "name": "Governador Eugênio Barros",
+        "actions": 34
+      },
+      {
+        "name": "Graça Aranha",
+        "actions": 34
+      },
+      {
+        "name": "Icatu",
+        "actions": 34
+      },
+      {
+        "name": "Itinga do Maranhão",
+        "actions": 34
+      },
+      {
+        "name": "Lago Verde",
+        "actions": 34
+      },
+      {
+        "name": "Lago do Junco",
+        "actions": 34
+      },
+      {
+        "name": "Lago dos Rodrigues",
+        "actions": 34
+      },
+      {
+        "name": "Maracaçumé",
+        "actions": 34
+      },
+      {
+        "name": "Montes Altos",
+        "actions": 34
+      },
+      {
+        "name": "Olho d'Água das Cunhãs",
+        "actions": 34
+      },
+      {
+        "name": "Olinda Nova do Maranhão",
+        "actions": 34
+      },
+      {
+        "name": "Paraibano",
+        "actions": 34
+      },
+      {
+        "name": "Parnarama",
+        "actions": 34
+      },
+      {
+        "name": "Pedreiras",
+        "actions": 34
+      },
+      {
+        "name": "Penalva",
+        "actions": 34
+      },
+      {
+        "name": "Pindaré-Mirim",
+        "actions": 34
+      },
+      {
+        "name": "Pio XII",
+        "actions": 34
+      },
+      {
+        "name": "Presidente Juscelino",
+        "actions": 34
+      },
+      {
+        "name": "Presidente Médici",
+        "actions": 34
+      },
+      {
+        "name": "Ribeirãozinho do Maranhão",
+        "actions": 34
+      },
+      {
+        "name": "Santa Filomena do Maranhão",
+        "actions": 34
+      },
+      {
+        "name": "Santo Antônio dos Lopes",
+        "actions": 34
+      },
+      {
+        "name": "Sucupira do Riachão",
+        "actions": 34
+      },
+      {
+        "name": "São Bernardo",
+        "actions": 34
+      },
+      {
+        "name": "São Francisco do Brejão",
+        "actions": 34
+      },
+      {
+        "name": "São Luís Gonzaga do Maranhão",
+        "actions": 34
+      },
+      {
+        "name": "São Roberto",
+        "actions": 34
+      },
+      {
+        "name": "Timbiras",
+        "actions": 34
+      },
+      {
+        "name": "Vargem Grande",
+        "actions": 34
+      },
+      {
+        "name": "Vitorino Freire",
+        "actions": 34
+      },
+      {
+        "name": "Marajá do Sena",
+        "actions": 33
+      },
+      {
+        "name": "Vila Nova dos Martírios",
+        "actions": 33
+      },
+      {
+        "name": "Primeira Cruz",
+        "actions": 11
+      },
+      {
+        "name": "Davinópolis",
+        "actions": 11
+      },
+      {
+        "name": "Poção de Pedras",
+        "actions": 10
+      },
+      {
+        "name": "Santa Quitéria do Maranhão",
+        "actions": 10
+      },
+      {
+        "name": "Tutóia",
+        "actions": 10
+      },
+      {
+        "name": "Araioses",
+        "actions": 10
+      },
+      {
+        "name": "Carolina",
+        "actions": 10
+      },
+      {
+        "name": "Dom Pedro",
+        "actions": 10
+      },
+      {
+        "name": "Guimarães",
+        "actions": 10
+      },
+      {
+        "name": "Matinha",
+        "actions": 10
+      },
+      {
+        "name": "Riachão",
+        "actions": 10
+      },
+      {
+        "name": "São José dos Basílios",
+        "actions": 10
+      },
+      {
+        "name": "Santana do Maranhão",
+        "actions": 9
+      },
+      {
+        "name": "São Domingos do Azeitão",
+        "actions": 8
+      },
+      {
+        "name": "Nina Rodrigues",
+        "actions": 7
+      },
+      {
+        "name": "Cidelândia",
+        "actions": 5
+      },
+      {
+        "name": "Peri Mirim",
+        "actions": 4
+      },
+      {
+        "name": "Santa Helena",
+        "actions": 4
+      },
+      {
+        "name": "Esperantinópolis",
+        "actions": 3
+      },
+      {
+        "name": "Lajeado Novo",
+        "actions": 3
+      },
+      {
+        "name": "Joselândia",
+        "actions": 3
+      },
+      {
+        "name": "Alcântara",
+        "actions": 3
+      },
+      {
+        "name": "Bom Jesus das Selvas",
+        "actions": 3
+      },
+      {
+        "name": "Sítio Novo",
+        "actions": 3
+      },
+      {
+        "name": "Bequimão",
+        "actions": 3
+      },
+      {
+        "name": "Alto Parnaíba",
+        "actions": 2
+      },
+      {
+        "name": "Belágua",
+        "actions": 2
+      },
+      {
+        "name": "Tufilândia",
+        "actions": 2
+      },
+      {
+        "name": "Governador Luiz Rocha",
+        "actions": 2
+      },
+      {
+        "name": "Afonso Cunha",
+        "actions": 2
+      },
+      {
+        "name": "Alto Alegre do Maranhão",
+        "actions": 2
+      },
+      {
+        "name": "Amapá do Maranhão",
+        "actions": 2
+      },
+      {
+        "name": "Bacuri",
+        "actions": 2
+      },
+      {
+        "name": "Bela Vista do Maranhão",
+        "actions": 2
+      },
+      {
+        "name": "Benedito Leite",
+        "actions": 2
+      },
+      {
+        "name": "Bernardo do Mearim",
+        "actions": 2
+      },
+      {
+        "name": "Bom Lugar",
+        "actions": 2
+      },
+      {
+        "name": "Brejo de Areia",
+        "actions": 2
+      },
+      {
+        "name": "Buritirana",
+        "actions": 2
+      },
+      {
+        "name": "Cachoeira Grande",
+        "actions": 2
+      },
+      {
+        "name": "Cajari",
+        "actions": 2
+      },
+      {
+        "name": "Cantanhede",
+        "actions": 2
+      },
+      {
+        "name": "Capinzal do Norte",
+        "actions": 2
+      },
+      {
+        "name": "Cedral",
+        "actions": 2
+      },
+      {
+        "name": "Centro Novo do Maranhão",
+        "actions": 2
+      },
+      {
+        "name": "Conceição do Lago-Açu",
+        "actions": 2
+      },
+      {
+        "name": "Cândido Mendes",
+        "actions": 2
+      },
+      {
+        "name": "Duque Bacelar",
+        "actions": 2
+      },
+      {
+        "name": "Fernando Falcão",
+        "actions": 2
+      },
+      {
+        "name": "Fortaleza dos Nogueiras",
+        "actions": 2
+      },
+      {
+        "name": "Godofredo Viana",
+        "actions": 2
+      },
+      {
+        "name": "Governador Newton Bello",
+        "actions": 2
+      },
+      {
+        "name": "Governador Nunes Freire",
+        "actions": 2
+      },
+      {
+        "name": "Igarapé Grande",
+        "actions": 2
+      },
+      {
+        "name": "Igarapé do Meio",
+        "actions": 2
+      },
+      {
+        "name": "Jatobá",
+        "actions": 2
+      },
+      {
+        "name": "Lago da Pedra",
+        "actions": 2
+      },
+      {
+        "name": "Lagoa do Mato",
+        "actions": 2
+      },
+      {
+        "name": "Lima Campos",
+        "actions": 2
+      },
+      {
+        "name": "Loreto",
+        "actions": 2
+      },
+      {
+        "name": "Luís Domingues",
+        "actions": 2
+      },
+      {
+        "name": "Magalhães de Almeida",
+        "actions": 2
+      },
+      {
+        "name": "Maranhãozinho",
+        "actions": 2
+      },
+      {
+        "name": "Mata Roma",
+        "actions": 2
+      },
+      {
+        "name": "Matões",
+        "actions": 2
+      },
+      {
+        "name": "Matões do Norte",
+        "actions": 2
+      },
+      {
+        "name": "Milagres do Maranhão",
+        "actions": 2
+      },
+      {
+        "name": "Mirinzal",
+        "actions": 2
+      },
+      {
+        "name": "Monção",
+        "actions": 2
+      },
+      {
+        "name": "Nova Colinas",
+        "actions": 2
+      },
+      {
+        "name": "Nova Iorque",
+        "actions": 2
+      },
+      {
+        "name": "Passagem Franca",
+        "actions": 2
+      },
+      {
+        "name": "Pastos Bons",
+        "actions": 2
+      },
+      {
+        "name": "Paulino Neves",
+        "actions": 2
+      },
+      {
+        "name": "Paulo Ramos",
+        "actions": 2
+      },
+      {
+        "name": "Pedro do Rosário",
+        "actions": 2
+      },
+      {
+        "name": "Peritoró",
+        "actions": 2
+      },
+      {
+        "name": "Porto Rico do Maranhão",
+        "actions": 2
+      },
+      {
+        "name": "Presidente Vargas",
+        "actions": 2
+      },
+      {
+        "name": "Santo Amaro do Maranhão",
+        "actions": 2
+      },
+      {
+        "name": "Satubinha",
+        "actions": 2
+      },
+      {
+        "name": "Sucupira do Norte",
+        "actions": 2
+      },
+      {
+        "name": "São Benedito do Rio Preto",
+        "actions": 2
+      },
+      {
+        "name": "São Bento",
+        "actions": 2
+      },
+      {
+        "name": "São João do Paraíso",
+        "actions": 2
+      },
+      {
+        "name": "São João do Soter",
+        "actions": 2
+      },
+      {
+        "name": "Trizidela do Vale",
+        "actions": 2
+      },
+      {
+        "name": "Turiaçu",
+        "actions": 2
+      },
+      {
+        "name": "Turilândia",
+        "actions": 2
+      },
+      {
+        "name": "Água Doce do Maranhão",
+        "actions": 2
+      },
+      {
+        "name": "Ribamar Fiquene",
+        "actions": 1
+      },
+      {
+        "name": "Altamira do Maranhão",
+        "actions": 1
+      },
+      {
+        "name": "Boa Vista do Gurupi",
+        "actions": 1
+      },
+      {
+        "name": "Feira Nova do Maranhão",
+        "actions": 1
+      },
+      {
+        "name": "Formosa da Serra Negra",
+        "actions": 1
+      },
+      {
+        "name": "Itaipava do Grajaú",
+        "actions": 1
+      },
+      {
+        "name": "Jenipapo dos Vieiras",
+        "actions": 1
+      },
+      {
+        "name": "Presidente Sarney",
+        "actions": 1
+      },
+      {
+        "name": "Sambaíba",
+        "actions": 1
+      },
+      {
+        "name": "Serrano do Maranhão",
+        "actions": 1
+      },
+      {
+        "name": "São João do Carú",
+        "actions": 1
+      },
+      {
+        "name": "São Pedro da Água Branca",
+        "actions": 1
+      },
+      {
+        "name": "São Raimundo do Doca Bezerra",
+        "actions": 1
+      },
+      {
+        "name": "Cajapió",
+        "actions": 1
+      },
+      {
+        "name": "Fortuna",
+        "actions": 1
+      },
+      {
+        "name": "Lagoa Grande do Maranhão",
+        "actions": 1
+      },
+      {
+        "name": "São Pedro dos Crentes",
+        "actions": 1
+      }
+    ],
+    "actionTypes": [
+      {
+        "label": "Oficinas e aulas",
+        "value": 372,
+        "training": true
+      },
+      {
+        "label": "Cursos e capacitações",
+        "value": 74,
+        "training": true
+      },
+      {
+        "label": "Eventos e participações",
+        "value": 74,
+        "training": false
+      },
+      {
+        "label": "Divulgação",
+        "value": 70,
+        "training": false
+      },
+      {
+        "label": "Reuniões e visitas técnicas",
+        "value": 39,
+        "training": false
+      },
+      {
+        "label": "Palestras, apresentações e talks",
+        "value": 36,
+        "training": false
+      },
+      {
+        "label": "Mentorias",
+        "value": 32,
+        "training": false
+      },
+      {
+        "label": "Rodas de conversa e podcasts",
+        "value": 30,
+        "training": false
+      },
+      {
+        "label": "Hackathons e ideathons",
+        "value": 11,
+        "training": false
+      },
+      {
+        "label": "Implantação de Estação Tech",
+        "value": 8,
+        "training": false
+      },
+      {
+        "label": "Mentorias, oficinas e encontros",
+        "value": 1,
+        "training": false
+      },
+      {
+        "label": "Avaliação de projetos",
+        "value": 1,
+        "training": false
+      }
+    ],
+    "trainingActions": 446
+  },
+  "educationGroups": {
+    "robotics": {
+      "actions": 119,
+      "directImpacts": 2771,
+      "municipalities": 11,
+      "unreportedQuantities": 2,
+      "annual": [
+        {
+          "year": "2023",
+          "actions": 27,
+          "directImpacts": 431
+        },
+        {
+          "year": "2024",
+          "actions": 49,
+          "directImpacts": 1261
+        },
+        {
+          "year": "2025",
+          "actions": 27,
+          "directImpacts": 632
+        },
+        {
+          "year": "2026",
+          "actions": 16,
+          "directImpacts": 447
+        }
+      ],
+      "types": [
+        {
+          "label": "Oficina",
+          "value": 119
+        }
+      ],
+      "cities": [
+        {
+          "name": "São Luís",
+          "actions": 93
+        },
+        {
+          "name": "Santa Luzia",
+          "actions": 7
+        },
+        {
+          "name": "Imperatriz",
+          "actions": 7
+        },
+        {
+          "name": "Santa Rita",
+          "actions": 3
+        },
+        {
+          "name": "São José de Ribamar",
+          "actions": 2
+        },
+        {
+          "name": "Balsas",
+          "actions": 2
+        },
+        {
+          "name": "Estreito",
+          "actions": 1
+        },
+        {
+          "name": "Presidente Dutra",
+          "actions": 1
+        },
+        {
+          "name": "Esperantinópolis",
+          "actions": 1
+        },
+        {
+          "name": "Paço do Lumiar",
+          "actions": 1
+        },
+        {
+          "name": "Gonçalves Dias",
+          "actions": 1
+        }
+      ]
+    },
+    "games3d": {
+      "actions": 53,
+      "directImpacts": 1094,
+      "municipalities": 9,
+      "unreportedQuantities": 0,
+      "annual": [
+        {
+          "year": "2023",
+          "actions": 7,
+          "directImpacts": 105
+        },
+        {
+          "year": "2024",
+          "actions": 4,
+          "directImpacts": 53
+        },
+        {
+          "year": "2025",
+          "actions": 31,
+          "directImpacts": 673
+        },
+        {
+          "year": "2026",
+          "actions": 11,
+          "directImpacts": 263
+        }
+      ],
+      "types": [
+        {
+          "label": "Oficina",
+          "value": 47
+        },
+        {
+          "label": "Minicurso",
+          "value": 6
+        }
+      ],
+      "cities": [
+        {
+          "name": "São Luís",
+          "actions": 29
+        },
+        {
+          "name": "São José de Ribamar",
+          "actions": 12
+        },
+        {
+          "name": "Imperatriz",
+          "actions": 4
+        },
+        {
+          "name": "Gonçalves Dias",
+          "actions": 2
+        },
+        {
+          "name": "Cururupu",
+          "actions": 2
+        },
+        {
+          "name": "Estreito",
+          "actions": 1
+        },
+        {
+          "name": "Presidente Dutra",
+          "actions": 1
+        },
+        {
+          "name": "Santa Luzia",
+          "actions": 1
+        },
+        {
+          "name": "Santa Luzia do Paruá",
+          "actions": 1
+        }
+      ]
+    },
+    "inovaGalera": {
+      "actions": 3,
+      "directImpacts": 273,
+      "municipalities": 3,
+      "unreportedQuantities": 0,
+      "annual": [
+        {
+          "year": "2023",
+          "actions": 0,
+          "directImpacts": 0
+        },
+        {
+          "year": "2024",
+          "actions": 1,
+          "directImpacts": 100
+        },
+        {
+          "year": "2025",
+          "actions": 0,
+          "directImpacts": 0
+        },
+        {
+          "year": "2026",
+          "actions": 2,
+          "directImpacts": 173
+        }
+      ],
+      "types": [
+        {
+          "label": "Hackathon",
+          "value": 2
+        },
+        {
+          "label": "Ideathon",
+          "value": 1
+        }
+      ],
+      "cities": [
+        {
+          "name": "Estreito",
+          "actions": 1
+        },
+        {
+          "name": "Santa Luzia",
+          "actions": 1
+        },
+        {
+          "name": "São Luís",
+          "actions": 1
+        }
+      ]
+    },
+    "maratoninha": {
+      "actions": 5,
+      "directImpacts": 92,
+      "municipalities": 1,
+      "unreportedQuantities": 0,
+      "annual": [
+        {
+          "year": "2023",
+          "actions": 5,
+          "directImpacts": 92
+        },
+        {
+          "year": "2024",
+          "actions": 0,
+          "directImpacts": 0
+        },
+        {
+          "year": "2025",
+          "actions": 0,
+          "directImpacts": 0
+        },
+        {
+          "year": "2026",
+          "actions": 0,
+          "directImpacts": 0
+        }
+      ],
+      "types": [
+        {
+          "label": "Oficina",
+          "value": 5
+        }
+      ],
+      "cities": [
+        {
+          "name": "São Luís",
+          "actions": 5
+        }
+      ]
+    }
+  },
+  "projects": {
+    "centelhaUniversities": {
+      "actions": 28,
+      "directImpacts": 2031,
+      "municipalities": 49,
+      "unreportedQuantities": 0,
+      "annual": [
+        {
+          "year": "2023",
+          "actions": 6,
+          "directImpacts": 600
+        },
+        {
+          "year": "2024",
+          "actions": 1,
+          "directImpacts": 402
+        },
+        {
+          "year": "2025",
+          "actions": 21,
+          "directImpacts": 1029
+        },
+        {
+          "year": "2026",
+          "actions": 0,
+          "directImpacts": 0
+        }
+      ],
+      "types": [
+        {
+          "label": "Divulgação",
+          "value": 20
+        },
+        {
+          "label": "Mentoria",
+          "value": 6
+        },
+        {
+          "label": "Palestra",
+          "value": 1
+        },
+        {
+          "label": "Mentorias, oficinas e encontros",
+          "value": 1
+        }
+      ],
+      "cities": [
+        {
+          "name": "Pinheiro",
+          "actions": 13
+        },
+        {
+          "name": "Caxias",
+          "actions": 12
+        },
+        {
+          "name": "Codó",
+          "actions": 9
+        },
+        {
+          "name": "Timon",
+          "actions": 9
+        },
+        {
+          "name": "Anapurus",
+          "actions": 8
+        },
+        {
+          "name": "Araioses",
+          "actions": 8
+        },
+        {
+          "name": "Açailândia",
+          "actions": 8
+        },
+        {
+          "name": "Bacabal",
+          "actions": 8
+        },
+        {
+          "name": "Balsas",
+          "actions": 8
+        },
+        {
+          "name": "Barra do Corda",
+          "actions": 8
+        },
+        {
+          "name": "Brejo",
+          "actions": 8
+        },
+        {
+          "name": "Carolina",
+          "actions": 8
+        },
+        {
+          "name": "Chapadinha",
+          "actions": 8
+        },
+        {
+          "name": "Coelho Neto",
+          "actions": 8
+        },
+        {
+          "name": "Dom Pedro",
+          "actions": 8
+        },
+        {
+          "name": "Governador Archer",
+          "actions": 8
+        },
+        {
+          "name": "Guimarães",
+          "actions": 8
+        },
+        {
+          "name": "Humberto de Campos",
+          "actions": 8
+        },
+        {
+          "name": "Imperatriz",
+          "actions": 8
+        },
+        {
+          "name": "João Lisboa",
+          "actions": 8
+        },
+        {
+          "name": "Matinha",
+          "actions": 8
+        },
+        {
+          "name": "Morros",
+          "actions": 8
+        },
+        {
+          "name": "Palmeirândia",
+          "actions": 8
+        },
+        {
+          "name": "Paço do Lumiar",
+          "actions": 8
+        },
+        {
+          "name": "Pirapemas",
+          "actions": 8
+        },
+        {
+          "name": "Presidente Dutra",
+          "actions": 8
+        },
+        {
+          "name": "Primeira Cruz",
+          "actions": 8
+        },
+        {
+          "name": "Raposa",
+          "actions": 8
+        },
+        {
+          "name": "Riachão",
+          "actions": 8
+        },
+        {
+          "name": "Rosário",
+          "actions": 8
+        },
+        {
+          "name": "Santa Inês",
+          "actions": 8
+        },
+        {
+          "name": "Senador La Rocque",
+          "actions": 8
+        },
+        {
+          "name": "São Domingos do Azeitão",
+          "actions": 8
+        },
+        {
+          "name": "São Domingos do Maranhão",
+          "actions": 8
+        },
+        {
+          "name": "São Francisco do Maranhão",
+          "actions": 8
+        },
+        {
+          "name": "São José de Ribamar",
+          "actions": 8
+        },
+        {
+          "name": "São José dos Basílios",
+          "actions": 8
+        },
+        {
+          "name": "São João dos Patos",
+          "actions": 8
+        },
+        {
+          "name": "São Luís",
+          "actions": 8
+        },
+        {
+          "name": "São Raimundo das Mangabeiras",
+          "actions": 8
+        },
+        {
+          "name": "Itapecuru Mirim",
+          "actions": 1
+        },
+        {
+          "name": "Nina Rodrigues",
+          "actions": 1
+        },
+        {
+          "name": "Santa Rita",
+          "actions": 1
+        },
+        {
+          "name": "Coroatá",
+          "actions": 1
+        },
+        {
+          "name": "Viana",
+          "actions": 1
+        },
+        {
+          "name": "Vitória do Mearim",
+          "actions": 1
+        },
+        {
+          "name": "Peri Mirim",
+          "actions": 1
+        },
+        {
+          "name": "Santa Helena",
+          "actions": 1
+        },
+        {
+          "name": "Arari",
+          "actions": 1
+        }
+      ]
+    }
+  }
+}

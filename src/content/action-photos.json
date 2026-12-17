@@ -1,0 +1,869 @@
+{
+  "educacao": [
+    {
+      "src": "/images/acoes/educacao/colonia-de-ferias-oficina-de-desenvolvimento-de-jogos-1VR4JjL6.webp",
+      "alt": "Turma acompanhando uma instrutora em laboratório com computadores e paredes decoradas com temas de tecnologia",
+      "caption": "Desenvolvimento de jogos · São Luís",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/11rrugnOEhn9_LBTIDOI9x0ug-L16CgPH",
+      "sourceRow": 12,
+      "sourceRows": [
+        12
+      ],
+      "sourceAxis": "educacao",
+      "actionTitle": "Colônia de férias: Oficina de Desenvolvimento de Jogos",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "src": "/images/acoes/educacao/oficina-de-impressao-e-modelagem-3d-1_AG_dRE.webp",
+      "alt": "Três estudantes mostrando pequenos objetos produzidos durante uma oficina em Estreito",
+      "caption": "Criação de protótipos · Estreito",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/1-QQyn-tdjbfDkFbhTsG8TgMg46UQRpiG",
+      "sourceRow": 4,
+      "sourceRows": [
+        4,
+        5
+      ],
+      "sourceAxis": "educacao",
+      "actionTitle": "Oficina de Impressão e Modelagem 3D",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "src": "/images/acoes/educacao/oficina-de-robotica-arduino-maker-sao-joao-1zi0E_uR.webp",
+      "alt": "Estudantes e instrutores reunidos entre as bancadas de um laboratório de tecnologia",
+      "caption": "Robótica Arduíno Maker São João · São Luís",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/10VFqHjUEt3b-0WY3XSluIgFnXWqC3g21?usp=sharing",
+      "sourceRow": 21,
+      "sourceRows": [
+        21,
+        22
+      ],
+      "sourceAxis": "educacao",
+      "actionTitle": "Oficina de Robótica Arduíno Maker São João",
+      "width": 2000,
+      "height": 1125
+    },
+    {
+      "src": "/images/acoes/educacao/colonia-de-ferias-oficina-de-introducao-a-programacao-para-mulher-1IFGhKAs.webp",
+      "alt": "Participantes e equipe reunidas durante a oficina de introdução à programação para mulheres",
+      "caption": "Introdução à programação para mulheres · São Luís",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/1oS7MkMSbdfssT_YyiiRccOFyV1xdFn64?usp=drive_link",
+      "sourceRow": 14,
+      "sourceRows": [
+        14
+      ],
+      "sourceAxis": "educacao",
+      "actionTitle": "Colônia de Férias: Oficina de Introdução a Programação para mulheres",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "src": "/images/acoes/educacao/oficina-de-robotica-basica-em-lego-para-professores-14zd9jhU.webp",
+      "alt": "Professores acompanhando uma formação em robótica com notebooks sobre as mesas",
+      "caption": "Robótica com LEGO para professores · Santa Luzia",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/file/d/14zd9jhU0Oa1Y_9OuwftiQ-4T8JaFG9o1/view?usp=sharing",
+      "sourceRow": 29,
+      "sourceRows": [
+        29
+      ],
+      "sourceAxis": "educacao",
+      "actionTitle": "Oficina de Robótica Básica em LEGO para professores",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/images/acoes/tocantina/oficinas-de-impressao-3d-e-robotica-1vvOgEEE.webp",
+      "alt": "Instrutores apresentando projetos em uma sala com computadores e equipamentos de prototipagem",
+      "caption": "Impressão 3D e robótica · Estreito",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/13ef5u0ObBmf2KROVtPa_QzmlPiYA7yZA?usp=drive_link",
+      "sourceRow": 12,
+      "sourceRows": [
+        12
+      ],
+      "sourceAxis": "tocantina",
+      "actionTitle": "Oficinas de Impressão 3D e Robótica",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/images/acoes/tocantina/oficina-professor-inovador-introducao-a-ferramentas-de-ia-na-educ-1gPhNu-Q.webp",
+      "alt": "Educadores reunidos após uma oficina em uma sala com materiais pedagógicos",
+      "caption": "Professor Inovador · Davinópolis",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/1OVMlwfWqJ9d5q7XqbfhupnyUbfHdulUn?usp=sharing",
+      "sourceRow": 9,
+      "sourceRows": [
+        9
+      ],
+      "sourceAxis": "tocantina",
+      "actionTitle": "Oficina \"Professor Inovador\" – introdução a ferramentas de IA na educação",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "src": "/images/acoes/tocantina/oficina-conecta-digital-oficina-de-ferramentas-essenciais-google--1pzKa9ZQ.webp",
+      "alt": "Estudantes e equipe reunidos em uma sala do IEMA durante a oficina Conecta Digital",
+      "caption": "Conecta Digital · IEMA Imperatriz",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/1txh2e2gW_zUwMxjVPwLGCcqjVcqvPN1y?usp=sharing",
+      "sourceRow": 8,
+      "sourceRows": [
+        8
+      ],
+      "sourceAxis": "tocantina",
+      "actionTitle": "Oficina \"Conecta Digital: Oficina de ferramentas essenciais\" (Google Docs, Canva, Gmail)",
+      "width": 1280,
+      "height": 960
+    }
+  ],
+  "inteligencia-artificial": [
+    {
+      "src": "/images/acoes/tocantina/oficinas-de-ia-para-docentes-acailandia-18bwaYZk.webp",
+      "alt": "Educadores reunidos em um ambiente escolar com notebooks sobre as mesas",
+      "caption": "IA para docentes · Açailândia",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/17cEjDOK1I-vS9V4aKqYACOoBBJNpi5Uk?usp=drive_link",
+      "sourceRow": 5,
+      "sourceRows": [
+        5
+      ],
+      "sourceAxis": "tocantina",
+      "actionTitle": "Oficinas de IA para Docentes (Açailândia)",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/images/acoes/tocantina/oficinas-de-ia-para-docentes-campestre-do-maranhao-14IYruCh.webp",
+      "alt": "Educadores utilizando notebooks em uma sala de formação com projetor",
+      "caption": "IA para docentes · Campestre do Maranhão",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/1yR8o0NYf3KmsUcNtPdt2kfHMfRFiyH6v?usp=drive_link",
+      "sourceRow": 7,
+      "sourceRows": [
+        7
+      ],
+      "sourceAxis": "tocantina",
+      "actionTitle": "Oficinas de IA para Docentes (Campestre do Maranhão)",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/images/acoes/tocantina/oficinas-de-ia-para-docentes-porto-franco-1x4ZClu9.webp",
+      "alt": "Instrutora apresentando uma formação com projeção para educadores sentados à mesa",
+      "caption": "IA para docentes · Porto Franco",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/15QU5DjFXTc9wNq_LI_HnsHtpTGFIvLgl?usp=drive_link",
+      "sourceRow": 6,
+      "sourceRows": [
+        6
+      ],
+      "sourceAxis": "tocantina",
+      "actionTitle": "Oficinas de IA para Docentes (Porto Franco)",
+      "width": 1500,
+      "height": 2000
+    },
+    {
+      "src": "/images/acoes/tocantina/oficina-de-inteligencia-artificial-para-saude-1o8kW7CM.webp",
+      "alt": "Participantes acompanhando uma oficina com notebook e projeção em uma sala da UFMA",
+      "caption": "Inteligência artificial para a saúde · UFMA Imperatriz",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/1tpl5-ik07fYq9FcvYNDyAUxCNs69usff?usp=sharing",
+      "sourceRow": 21,
+      "sourceRows": [
+        21,
+        22
+      ],
+      "sourceAxis": "tocantina",
+      "actionTitle": "Oficina de Inteligência Artificial para Saúde",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "src": "/images/acoes/tocantina/oficina-de-inteligencia-artificial-para-saude-173qZtqg.webp",
+      "alt": "Participantes e instrutores reunidos em uma sala após uma oficina sobre inteligência artificial para a saúde",
+      "caption": "Formação em IA para a saúde · Imperatriz",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/1tpl5-ik07fYq9FcvYNDyAUxCNs69usff?usp=sharing",
+      "sourceRow": 21,
+      "sourceRows": [
+        21,
+        22
+      ],
+      "sourceAxis": "tocantina",
+      "actionTitle": "Oficina de Inteligência Artificial para Saúde",
+      "width": 1600,
+      "height": 1200
+    }
+  ],
+  "universidades": [
+    {
+      "src": "/images/acoes/universidades/luminus-uema-1SXFKsTz.webp",
+      "alt": "Participantes trabalhando em grupos em mesas circulares durante um encontro do Luminus",
+      "caption": "Luminus · UEMA, São Luís",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/file/d/1SXFKsTzF9_pFS1tIbILd6k1yu9XJ80TT/view?usp=sharing",
+      "sourceRow": 47,
+      "sourceRows": [
+        47
+      ],
+      "sourceAxis": "universidades",
+      "actionTitle": "Luminus UEMA",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "src": "/images/acoes/universidades/imersao-gestao-de-projetos-em-ti-13EyGxs8.webp",
+      "alt": "Participantes de uma imersão reunidos em um ambiente de aprendizagem colaborativa",
+      "caption": "Imersão em Gestão de Projetos em TI · São Luís",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/1SkySYeNcCze9e93jpO6DVRsVuFBzj2cA?usp=sharing",
+      "sourceRow": 9,
+      "sourceRows": [
+        9
+      ],
+      "sourceAxis": "universidades",
+      "actionTitle": "Imersão Gestão de Projetos em TI",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/images/acoes/universidades/divulgacao-do-centelha-iii-presencial-santa-rita-prefeitura-1AoBXhhv.webp",
+      "alt": "Participantes da divulgação do Centelha III reunidos em um auditório de Santa Rita",
+      "caption": "Centelha III · Santa Rita",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/file/d/1AoBXhhvvtubFn86dDQnLGqO4Mwjn3SQN/view?usp=sharing",
+      "sourceRow": 20,
+      "sourceRows": [
+        20
+      ],
+      "sourceAxis": "universidades",
+      "actionTitle": "Divulgação do Centelha  III presencial Santa Rita Prefeitura",
+      "width": 2000,
+      "height": 1177
+    },
+    {
+      "src": "/images/acoes/universidades/divulgacao-do-centelha-iii-presencial-ifma-coroata-camara-municip-1rYQuNWa.webp",
+      "alt": "Público acompanhando uma apresentação com projeção durante a divulgação do Centelha III",
+      "caption": "Centelha III · Coroatá",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/file/d/1rYQuNWaK1YwCU9YP5iTwivvucW74Lvn7/view?usp=sharing",
+      "sourceRow": 21,
+      "sourceRows": [
+        21
+      ],
+      "sourceAxis": "universidades",
+      "actionTitle": "Divulgação do Centelha  III presencial IFMA Coroatá Camara Municipal",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/images/acoes/universidades/divulgacao-do-centelha-iii-presencial-escola-vitoria-do-mearim-1XgB9ewr.webp",
+      "alt": "Apresentador diante de estudantes em um auditório durante a divulgação do Centelha III",
+      "caption": "Centelha III · Vitória do Mearim",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/file/d/1XgB9ewrnRpslN9ZGkjSclebJ3zPZ0lzl/view?usp=sharing",
+      "sourceRow": 29,
+      "sourceRows": [
+        29
+      ],
+      "sourceAxis": "universidades",
+      "actionTitle": "Divulgação do Centelha  III presencial Escola Vitória do Mearim",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/images/acoes/universidades/divulgacao-do-centelha-iii-presencial-ufma-pinheiro-1owUvv_i.webp",
+      "alt": "Participantes acompanhando uma apresentação sobre o Centelha III em uma sala da UFMA",
+      "caption": "Centelha III · UFMA Pinheiro",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/file/d/1owUvv_iemlMti6uWmi7Yv-9B3BO6cbfA/view?usp=sharing",
+      "sourceRow": 36,
+      "sourceRows": [
+        36
+      ],
+      "sourceAxis": "universidades",
+      "actionTitle": "Divulgação do Centelha  III presencial UFMA Pinheiro",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/images/acoes/universidades/lancamento-centelha-iii-1WX2XObM.webp",
+      "alt": "Público reunido em auditório durante a cerimônia de lançamento do Centelha III",
+      "caption": "Lançamento do Centelha III",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/file/d/1WX2XObMm0mrWMFbrGfbON_b9SpunBk_k/view?usp=sharing",
+      "sourceRow": 38,
+      "sourceRows": [
+        38
+      ],
+      "sourceAxis": "universidades",
+      "actionTitle": "Lançamento Centelha III",
+      "width": 891,
+      "height": 493
+    }
+  ],
+  "social": [
+    {
+      "src": "/images/acoes/social/oficina-ii-caravana-quilombola-1MtfAfDd.webp",
+      "alt": "Instrutora conduzindo uma atividade com crianças reunidas em uma sala de aula",
+      "caption": "Caravana Quilombola · Quilombo Pedreiras",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/file/d/1MtfAfDdzHfu_YVRVrwLqhWxD8FkdRMBV/view?usp=sharing",
+      "sourceRow": 80,
+      "sourceRows": [
+        80
+      ],
+      "sourceAxis": "social",
+      "actionTitle": "Oficina II caravana Quilombola",
+      "width": 2000,
+      "height": 1125
+    },
+    {
+      "src": "/images/acoes/social/oficina-ii-caravana-quilombola-10ObXyQ1.webp",
+      "alt": "Participantes de diferentes idades reunidos em uma atividade ao ar livre à sombra de árvores",
+      "caption": "Caravana Quilombola · Quilombo Cereminha",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/file/d/10ObXyQ197LfK48Pk2A6iWIRn0gkoU_42/view?usp=sharing",
+      "sourceRow": 76,
+      "sourceRows": [
+        76
+      ],
+      "sourceAxis": "social",
+      "actionTitle": "Oficina II caravana Quilombola",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "src": "/images/acoes/social/oficina-de-letramento-digital-uniti-ufma-1oSKAgx5.webp",
+      "alt": "Participantes da Universidade Integrada da Terceira Idade reunidos após uma oficina de letramento digital",
+      "caption": "Letramento digital · UNITI, UFMA",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/file/d/1oSKAgx5oyqTHOgUKuqaQmfv7QL9C1_tA/view?usp=sharing",
+      "sourceRow": 2,
+      "sourceRows": [
+        2
+      ],
+      "sourceAxis": "social",
+      "actionTitle": "Oficina de Letramento Digital UNITI (UFMA)",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "src": "/images/acoes/social/oficina-de-robotica-1wJgGnLd.webp",
+      "alt": "Estudantes utilizando computadores em uma oficina de robótica com acompanhamento de um instrutor",
+      "caption": "Oficina de robótica · Bacabeira",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/file/d/1wJgGnLd7M5Cyav4mqAHGfoae2xkuWVai/view?usp=sharing",
+      "sourceRow": 31,
+      "sourceRows": [
+        31
+      ],
+      "sourceAxis": "social",
+      "actionTitle": "Oficina de Robótica ",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/images/acoes/social/oficina-de-ia-generativa-em-sao-jose-de-ribamar-1umvoRWY.webp",
+      "alt": "Participantes reunidos com notebooks e materiais de uma oficina de inteligência artificial generativa",
+      "caption": "IA generativa · São José de Ribamar",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/file/d/1umvoRWYXiux2-_ZRNS0J5bx_bNWEbRT7/view?usp=sharing",
+      "sourceRow": 90,
+      "sourceRows": [
+        90
+      ],
+      "sourceAxis": "social",
+      "actionTitle": "Oficina de IA Generativa em São José de Ribamar",
+      "width": 2000,
+      "height": 1125
+    },
+    {
+      "src": "/images/acoes/social/oficina-de-robotica-basica-1zzkZk-b.webp",
+      "alt": "Instrutora acompanhando participantes em um laboratório de informática com computadores sobre bancadas",
+      "caption": "Robótica básica · Cidelândia",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/file/d/1zzkZk-bSnQ7xWobGrGzDsnCA0OIOXR4k/view?usp=sharing",
+      "sourceRow": 105,
+      "sourceRows": [
+        105
+      ],
+      "sourceAxis": "social",
+      "actionTitle": "Oficina de Robótica básica",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/images/acoes/social/oficina-de-impressora-3d-e-modelagem-1nQr34ke.webp",
+      "alt": "Participantes observando uma impressora 3D e objetos produzidos durante uma oficina",
+      "caption": "Impressão 3D e modelagem · Cururupu",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/file/d/1nQr34kevyYngY_jlfMaRPZBAEomjgPj9/view?usp=sharing",
+      "sourceRow": 113,
+      "sourceRows": [
+        113
+      ],
+      "sourceAxis": "social",
+      "actionTitle": "Oficina de Impressora 3D e Modelagem",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/images/acoes/social/mulheres-que-transformam-empreendendo-do-zero-1x1Hw8JF.webp",
+      "alt": "Mulheres reunidas à mesa durante uma atividade sobre empreendedorismo na Estação Tech",
+      "caption": "Mulheres que Transformam · Cururupu",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/file/d/1x1Hw8JFl9dUhjwaTrMSxSNc12Jn8mtFm/view?usp=sharing",
+      "sourceRow": 114,
+      "sourceRows": [
+        114
+      ],
+      "sourceAxis": "social",
+      "actionTitle": "Mulheres que Transformam:empreendendo do zero",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "src": "/images/acoes/social/oficina-i-caravana-quilombola-1_fdU6G2.webp",
+      "alt": "Grande grupo de participantes reunido durante uma atividade da Caravana Quilombola",
+      "caption": "I Caravana Quilombola · Cururupu",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/file/d/1_fdU6G2lcrcQXkttUq5fu2-Ug7zHdijJ/view?usp=sharing",
+      "sourceRow": 110,
+      "sourceRows": [
+        110
+      ],
+      "sourceAxis": "social",
+      "actionTitle": "Oficina - I Caravana Quilombola",
+      "width": 2000,
+      "height": 1221
+    }
+  ],
+  "startups": [
+    {
+      "src": "/images/acoes/universidades/divulgacao-do-centelha-iii-presencial-em-arari-1mZOCXnB.webp",
+      "alt": "Participantes reunidos com material de divulgação do Centelha III em um encontro em Arari",
+      "caption": "Centelha III · Arari",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/file/d/1mZOCXnBH02Z613wJIPf0P6YOmlQcqlNr/view?usp=sharing",
+      "sourceRow": 32,
+      "sourceRows": [
+        32
+      ],
+      "sourceAxis": "universidades",
+      "actionTitle": "Divulgação do Centelha  III presencial em Arari",
+      "width": 2000,
+      "height": 1474
+    },
+    {
+      "src": "/images/acoes/universidades/divulgacao-do-centelha-iii-presencial-itapecuru-mirim-escola-1_C64hKW.webp",
+      "alt": "Estudantes e equipe reunidos em uma escola durante a apresentação do Centelha III",
+      "caption": "Centelha III · Itapecuru Mirim",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/file/d/1_C64hKWwq6aDDyEyEk0had6DRStZRPUj/view?usp=sharing",
+      "sourceRow": 18,
+      "sourceRows": [
+        18
+      ],
+      "sourceAxis": "universidades",
+      "actionTitle": "Divulgação do Centelha  III presencial Itapecuru Mirim Escola",
+      "width": 2000,
+      "height": 1267
+    },
+    {
+      "src": "/images/acoes/universidades/divulgacao-do-centelha-iii-presencial-prefeitura-peri-mirim-16q15Ez_.webp",
+      "alt": "Participantes e equipe reunidos em auditório durante a divulgação do Centelha III",
+      "caption": "Centelha III · Peri Mirim",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/file/d/16q15Ez_WRfgJ5DPBnMqMrDC1Sf2PQKKP/view?usp=sharing",
+      "sourceRow": 30,
+      "sourceRows": [
+        30
+      ],
+      "sourceAxis": "universidades",
+      "actionTitle": "Divulgação do Centelha  III presencial Prefeitura Peri Mirim",
+      "width": 2000,
+      "height": 1475
+    },
+    {
+      "src": "/images/acoes/universidades/divulgacao-do-centelha-iii-presencial-ifma-pinheiro-1Fi9qXDc.webp",
+      "alt": "Participantes reunidos ao redor de uma mesa durante a divulgação do Centelha III no IFMA Pinheiro",
+      "caption": "Centelha III · IFMA Pinheiro",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/file/d/1Fi9qXDcjvD_m9CMS4QaCgqbaxSP80wFL/view?usp=sharing",
+      "sourceRow": 37,
+      "sourceRows": [
+        37
+      ],
+      "sourceAxis": "universidades",
+      "actionTitle": "Divulgação do Centelha  III presencial IFMA Pinheiro",
+      "width": 2000,
+      "height": 1473
+    },
+    {
+      "src": "/images/acoes/universidades/divulgacao-do-centelha-iii-presencial-ufma-pinheiro-1owUvv_i.webp",
+      "alt": "Participantes acompanhando uma apresentação sobre o Centelha III em uma sala da UFMA",
+      "caption": "Centelha III · UFMA Pinheiro",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/file/d/1owUvv_iemlMti6uWmi7Yv-9B3BO6cbfA/view?usp=sharing",
+      "sourceRow": 36,
+      "sourceRows": [
+        36
+      ],
+      "sourceAxis": "universidades",
+      "actionTitle": "Divulgação do Centelha  III presencial UFMA Pinheiro",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/images/acoes/tocantina/participacao-do-startup-summit-1Hkwn5Ii.webp",
+      "alt": "Palestrante no palco do Startup Summit, com iluminação azul e roxa e público na plateia",
+      "caption": "Startup Summit · Florianópolis",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/1hyNCt0_jWaikMnMIzHYPuwUAU1959jmh?usp=sharing",
+      "sourceRow": 10,
+      "sourceRows": [
+        10
+      ],
+      "sourceAxis": "tocantina",
+      "actionTitle": "Participação do Startup Summit",
+      "width": 1500,
+      "height": 2000
+    }
+  ],
+  "ecossistema": [
+    {
+      "src": "/images/acoes/tocantina/reuniao-de-governanca-meca-17R82H6d.webp",
+      "alt": "Integrantes do ecossistema de inovação reunidos em frente à identificação da Fábrica de Inovação",
+      "caption": "Governança do MECA · Imperatriz",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/1SwMyPMIbNnRlzhQ528eC79FhVNeyKUeH?usp=sharing",
+      "sourceRow": 17,
+      "sourceRows": [
+        17
+      ],
+      "sourceAxis": "tocantina",
+      "actionTitle": "Reunião de governança MECA",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "src": "/images/acoes/tocantina/v-cafe-com-inovacao-meca-128pPn_z.webp",
+      "alt": "Participantes compartilhando experiências ao redor de uma mesa durante o Café com Inovação",
+      "caption": "V Café com Inovação · MECA, Imperatriz",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/1l65-Tdh-5b5cwn2faDwx1Q7ZJuGJeXb9?usp=sharing",
+      "sourceRow": 13,
+      "sourceRows": [
+        13
+      ],
+      "sourceAxis": "tocantina",
+      "actionTitle": "V Café com Inovação – MECA",
+      "width": 1599,
+      "height": 899
+    },
+    {
+      "src": "/images/acoes/tocantina/reuniao-mensal-de-governanca-meca-12IfgSfQ.webp",
+      "alt": "Integrantes do MECA conversando ao redor de mesas em uma reunião de governança",
+      "caption": "Encontro de governança do MECA · Imperatriz",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/1lGGiBWRZrLyN-Wo-UxBrqkyOk3KnP3Av?usp=sharing",
+      "sourceRow": 4,
+      "sourceRows": [
+        4
+      ],
+      "sourceAxis": "tocantina",
+      "actionTitle": "Reunião mensal de governança MECA",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "src": "/images/acoes/tocantina/reuniao-de-governanca-meca-1i_H5tAF.webp",
+      "alt": "Participantes de um encontro do MECA reunidos em uma sala com projeção",
+      "caption": "Conexões do MECA · Imperatriz",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/1oNKRupF3TBCL4NW5c9BP2SJqhPTBHbLU?usp=sharing",
+      "sourceRow": 23,
+      "sourceRows": [
+        23
+      ],
+      "sourceAxis": "tocantina",
+      "actionTitle": "Reunião de governança MECA",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "src": "/images/acoes/tocantina/reuniao-do-meca-com-o-secretario-da-secti-1iU_Jm4b.webp",
+      "alt": "Representantes de instituições reunidos à mesa em um encontro com o MECA e a SECTI",
+      "caption": "MECA e SECTI · Imperatriz",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/1-56TaIgDHbx6A-pYpAdZuBC0RTmjpO86?usp=sharing",
+      "sourceRow": 2,
+      "sourceRows": [
+        2
+      ],
+      "sourceAxis": "tocantina",
+      "actionTitle": "Reunião do MECA com o Secretário da SECTI",
+      "width": 1440,
+      "height": 1920
+    }
+  ],
+  "regiao-tocantina": [
+    {
+      "src": "/images/acoes/tocantina/hackathon-da-saude-de-imperatriz-1ERAQsvG.webp",
+      "alt": "Equipe premiada e organizadores reunidos com medalhas durante o Hackathon da Saúde de Imperatriz",
+      "caption": "Hackathon da Saúde · Imperatriz",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/16wl6-jb1eJSvgTnzs9pQKa22UWjMhoYt?usp=drive_link",
+      "sourceRow": 14,
+      "sourceRows": [
+        14
+      ],
+      "sourceAxis": "tocantina",
+      "actionTitle": "Hackathon da Saúde de Imperatriz",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/images/acoes/tocantina/oficinas-de-ia-para-docentes-acailandia-18bwaYZk.webp",
+      "alt": "Educadores reunidos em um ambiente escolar com notebooks sobre as mesas",
+      "caption": "IA para docentes · Açailândia",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/17cEjDOK1I-vS9V4aKqYACOoBBJNpi5Uk?usp=drive_link",
+      "sourceRow": 5,
+      "sourceRows": [
+        5
+      ],
+      "sourceAxis": "tocantina",
+      "actionTitle": "Oficinas de IA para Docentes (Açailândia)",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/images/acoes/tocantina/oficina-professor-inovador-introducao-a-ferramentas-de-ia-na-educ-1gPhNu-Q.webp",
+      "alt": "Educadores reunidos após uma oficina em uma sala com materiais pedagógicos",
+      "caption": "Professor Inovador · Davinópolis",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/1OVMlwfWqJ9d5q7XqbfhupnyUbfHdulUn?usp=sharing",
+      "sourceRow": 9,
+      "sourceRows": [
+        9
+      ],
+      "sourceAxis": "tocantina",
+      "actionTitle": "Oficina \"Professor Inovador\" – introdução a ferramentas de IA na educação",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "src": "/images/acoes/tocantina/oficina-conecta-digital-oficina-de-ferramentas-essenciais-google--1pzKa9ZQ.webp",
+      "alt": "Estudantes e equipe reunidos em uma sala do IEMA durante a oficina Conecta Digital",
+      "caption": "Conecta Digital · IEMA Imperatriz",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/1txh2e2gW_zUwMxjVPwLGCcqjVcqvPN1y?usp=sharing",
+      "sourceRow": 8,
+      "sourceRows": [
+        8
+      ],
+      "sourceAxis": "tocantina",
+      "actionTitle": "Oficina \"Conecta Digital: Oficina de ferramentas essenciais\" (Google Docs, Canva, Gmail)",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "src": "/images/acoes/tocantina/ideathon-de-estreito-1_N7l-AO.webp",
+      "alt": "Equipe apresentando uma proposta com projeção durante o Ideathon de Estreito",
+      "caption": "Ideathon · Estreito",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/141WKHgYge8ogu0L7V0CrbfIJ7aBCnwZd?usp=drive_link",
+      "sourceRow": 11,
+      "sourceRows": [
+        11
+      ],
+      "sourceAxis": "tocantina",
+      "actionTitle": "Ideathon de Estreito",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/images/acoes/tocantina/oficinas-de-impressao-3d-e-robotica-1vvOgEEE.webp",
+      "alt": "Instrutores apresentando projetos em uma sala com computadores e equipamentos de prototipagem",
+      "caption": "Impressão 3D e robótica · Estreito",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/13ef5u0ObBmf2KROVtPa_QzmlPiYA7yZA?usp=drive_link",
+      "sourceRow": 12,
+      "sourceRows": [
+        12
+      ],
+      "sourceAxis": "tocantina",
+      "actionTitle": "Oficinas de Impressão 3D e Robótica",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/images/acoes/tocantina/reuniao-de-governanca-meca-17R82H6d.webp",
+      "alt": "Integrantes do ecossistema de inovação reunidos em frente à identificação da Fábrica de Inovação",
+      "caption": "Governança do MECA · Imperatriz",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/1SwMyPMIbNnRlzhQ528eC79FhVNeyKUeH?usp=sharing",
+      "sourceRow": 17,
+      "sourceRows": [
+        17
+      ],
+      "sourceAxis": "tocantina",
+      "actionTitle": "Reunião de governança MECA",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "src": "/images/acoes/tocantina/v-cafe-com-inovacao-meca-128pPn_z.webp",
+      "alt": "Participantes compartilhando experiências ao redor de uma mesa durante o Café com Inovação",
+      "caption": "V Café com Inovação · MECA, Imperatriz",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/1l65-Tdh-5b5cwn2faDwx1Q7ZJuGJeXb9?usp=sharing",
+      "sourceRow": 13,
+      "sourceRows": [
+        13
+      ],
+      "sourceAxis": "tocantina",
+      "actionTitle": "V Café com Inovação – MECA",
+      "width": 1599,
+      "height": 899
+    },
+    {
+      "src": "/images/acoes/tocantina/oficinas-de-ia-para-docentes-porto-franco-1x4ZClu9.webp",
+      "alt": "Instrutora apresentando uma formação com projeção para educadores sentados à mesa",
+      "caption": "IA para docentes · Porto Franco",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/15QU5DjFXTc9wNq_LI_HnsHtpTGFIvLgl?usp=drive_link",
+      "sourceRow": 6,
+      "sourceRows": [
+        6
+      ],
+      "sourceAxis": "tocantina",
+      "actionTitle": "Oficinas de IA para Docentes (Porto Franco)",
+      "width": 1500,
+      "height": 2000
+    },
+    {
+      "src": "/images/acoes/tocantina/oficinas-de-ia-para-docentes-campestre-do-maranhao-14IYruCh.webp",
+      "alt": "Educadores utilizando notebooks em uma sala de formação com projetor",
+      "caption": "IA para docentes · Campestre do Maranhão",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/1yR8o0NYf3KmsUcNtPdt2kfHMfRFiyH6v?usp=drive_link",
+      "sourceRow": 7,
+      "sourceRows": [
+        7
+      ],
+      "sourceAxis": "tocantina",
+      "actionTitle": "Oficinas de IA para Docentes (Campestre do Maranhão)",
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/images/acoes/tocantina/participacao-do-startup-summit-1Hkwn5Ii.webp",
+      "alt": "Palestrante no palco do Startup Summit, com iluminação azul e roxa e público na plateia",
+      "caption": "Startup Summit · Florianópolis",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/1hyNCt0_jWaikMnMIzHYPuwUAU1959jmh?usp=sharing",
+      "sourceRow": 10,
+      "sourceRows": [
+        10
+      ],
+      "sourceAxis": "tocantina",
+      "actionTitle": "Participação do Startup Summit",
+      "width": 1500,
+      "height": 2000
+    },
+    {
+      "src": "/images/acoes/tocantina/oficina-de-inteligencia-artificial-para-saude-1o8kW7CM.webp",
+      "alt": "Participantes acompanhando uma oficina com notebook e projeção em uma sala da UFMA",
+      "caption": "Inteligência artificial para a saúde · UFMA Imperatriz",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/1tpl5-ik07fYq9FcvYNDyAUxCNs69usff?usp=sharing",
+      "sourceRow": 21,
+      "sourceRows": [
+        21,
+        22
+      ],
+      "sourceAxis": "tocantina",
+      "actionTitle": "Oficina de Inteligência Artificial para Saúde",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "src": "/images/acoes/tocantina/reuniao-de-governanca-meca-1i_H5tAF.webp",
+      "alt": "Participantes de um encontro do MECA reunidos em uma sala com projeção",
+      "caption": "Conexões do MECA · Imperatriz",
+      "position": "50% 45%",
+      "sourceLabel": "Acervo das ações do Inova Maranhão",
+      "sourceUrl": "https://drive.google.com/drive/folders/1oNKRupF3TBCL4NW5c9BP2SJqhPTBHbLU?usp=sharing",
+      "sourceRow": 23,
+      "sourceRows": [
+        23
+      ],
+      "sourceAxis": "tocantina",
+      "actionTitle": "Reunião de governança MECA",
+      "width": 1280,
+      "height": 960
+    }
+  ]
+}

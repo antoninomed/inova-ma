@@ -1,0 +1,733 @@
+.hub-page [id] {
+  scroll-margin-top: 0;
+}
+.hub-page .hub-hero {
+  color: var(--white);
+  background: var(--ink);
+  border-bottom-color: #ffffff1a;
+}
+.hub-page .hub-hero .section-label {
+  color: var(--ink);
+  background: var(--yellow);
+}
+.hub-page .hub-hero :focus-visible {
+  outline-color: var(--yellow);
+}
+.hub-page .hub-logo-title > img {
+  width: 250px;
+  height: auto;
+  filter: brightness(0) invert(1);
+}
+.hub-partners { padding-block: 20px 48px; }
+.hub-page .hub-hero-subtitle {
+  max-width: 470px;
+  color: var(--yellow);
+  font-size: clamp(20px, 2vw, 25px);
+}
+.hub-page .hub-hero-description {
+  color: #d4d4c9;
+  font-size: 14px;
+}
+.hub-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin-top: 28px;
+}
+.hub-hero-actions .text-link {
+  color: var(--white);
+  font-size: 13px;
+  gap: 8px;
+}
+.hub-park-connection {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 36px;
+  margin-top: 18px;
+  color: #ccccc2;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.hub-park-connection > svg {
+  flex-shrink: 0;
+}
+.hub-park-connection:hover {
+  color: var(--yellow);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.hub-impact,
+.hub-achievements {
+  padding-block: 72px;
+}
+.hub-section-intro {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: end;
+  gap: 56px;
+  margin-bottom: 32px;
+}
+.hub-section-intro h2 {
+  max-width: 600px;
+  margin-top: 18px;
+  font-size: clamp(30px, 3vw, 40px);
+}
+.hub-section-intro > p {
+  max-width: 380px;
+  justify-self: end;
+  color: var(--text);
+  font-size: 14px;
+}
+.hub-impact-summary {
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  color: var(--white);
+  background: var(--ink);
+}
+.hub-impact-summary dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  margin: 0;
+  padding: 36px 40px;
+}
+.hub-impact-summary dl > div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+.hub-impact-summary dl > div + div {
+  padding-left: 40px;
+  border-left: 1px solid #ffffff26;
+}
+.hub-impact-summary dt {
+  color: #e4e4d9;
+  font-size: 13px;
+}
+.hub-impact-summary dd {
+  order: -1;
+  margin: 0;
+  color: var(--yellow);
+  font-size: clamp(48px, 5.8vw, 76px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -3px;
+  font-variant-numeric: tabular-nums;
+}
+.hub-impact-summary dd > span {
+  margin-left: 3px;
+  font-size: 0.65em;
+  vertical-align: 0.12em;
+}
+.hub-impact-summary-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  padding: 14px 40px;
+  border-top: 1px solid #ffffff1a;
+  color: #ccccc2;
+}
+.hub-impact-summary-footer > span,
+.hub-impact-summary-footer > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 32px;
+  font-size: 11px;
+}
+.hub-impact-summary-footer > a:hover {
+  color: var(--white);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.hub-impact-summary :focus-visible {
+  outline-color: var(--yellow);
+}
+.hub-annual-heading,
+.hub-highlights-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  flex-wrap: wrap;
+  margin-block: 36px 22px;
+}
+.hub-annual-heading h3,
+.hub-highlights-heading h3 {
+  font-size: 20px;
+  letter-spacing: -0.6px;
+  font-weight: 700;
+}
+.hub-annual-heading > p,
+.hub-highlights-heading > p {
+  color: var(--muted);
+  font-size: 12px;
+}
+.hub-annual-layout {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 24px;
+}
+.hub-annual-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.hub-year-card {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+}
+.hub-year-card h4 {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  margin: 0 0 14px;
+  padding: 4px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--white);
+  color: var(--ink);
+  font-size: 11px;
+  font-weight: 700;
+}
+.hub-year-people {
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+  font-variant-numeric: tabular-nums;
+}
+.hub-year-label {
+  margin-top: 6px;
+  color: var(--text);
+  font-size: 11px;
+}
+.hub-year-bar {
+  height: 4px;
+  margin-block: 18px 14px;
+  overflow: hidden;
+  border-radius: var(--radius-pill);
+  background: #e6e5dc;
+}
+.hub-year-bar > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--yellow);
+}
+.hub-year-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  color: var(--text);
+  font-size: 10px;
+}
+.hub-year-actions > svg {
+  margin-right: 2px;
+  color: var(--muted);
+}
+.hub-year-actions > strong {
+  color: var(--ink);
+  font-weight: 750;
+}
+.hub-report-photo {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+}
+.hub-report-photo > div {
+  position: relative;
+  flex: 1;
+  min-height: 320px;
+}
+.hub-report-photo img {
+  object-fit: cover;
+  object-position: 52% center;
+}
+.hub-report-photo figcaption {
+  padding: 16px 20px;
+  color: var(--text);
+  font-size: 11px;
+  line-height: 1.6;
+}
+.hub-activity-highlights {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin: 0;
+}
+.hub-activity-highlights > div {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+.hub-activity-highlights dt {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 550;
+  line-height: 1.6;
+}
+.hub-activity-highlights dt > svg {
+  color: var(--muted);
+}
+.hub-activity-highlights dd {
+  margin: 14px 0 0;
+  color: var(--ink);
+  font-size: 40px;
+  font-weight: 650;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+}
+.hub-achievements {
+  border-block: 1px solid var(--border-soft);
+  background: var(--surface);
+}
+.hub-achievements-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  gap: 48px;
+}
+.hub-achievement-photo {
+  position: relative;
+  min-width: 0;
+  min-height: 480px;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  background: var(--border);
+}
+.hub-achievement-photo > img {
+  object-fit: cover;
+  object-position: 46% center;
+}
+.hub-achievement-photo::after {
+  content: "";
+  position: absolute;
+  inset: 60% 0 0;
+  background: linear-gradient(transparent, #11150fcc);
+}
+.hub-achievement-photo figcaption {
+  position: absolute;
+  z-index: 1;
+  right: 24px;
+  bottom: 22px;
+  left: 24px;
+  max-width: 330px;
+  color: var(--white);
+  font-size: 13px;
+  font-weight: 550;
+  line-height: 1.7;
+}
+.hub-achievement-list {
+  align-self: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.hub-achievement-list > li {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding-block: 22px;
+}
+.hub-achievement-list > li + li {
+  border-top: 1px solid var(--border);
+}
+.hub-achievement-list > li:first-child {
+  padding-top: 0;
+}
+.hub-achievement-list > li:last-child {
+  padding-bottom: 0;
+}
+.hub-achievement-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #e6ddba;
+  border-radius: 14px;
+  background: var(--brand-soft);
+  color: var(--ink);
+}
+.hub-achievement-list h3 {
+  margin-top: 2px;
+  font-size: 17px;
+  font-weight: 750;
+  letter-spacing: -0.4px;
+}
+.hub-achievement-list p {
+  margin-top: 6px;
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.75;
+}
+.hub-page .hub-spaces {
+  border-top: 0;
+}
+.hub-page .hub-spaces .hub-amenities {
+  margin: -6px 0 28px;
+}
+.hub-page .hub-space-content > p {
+  margin-bottom: 0;
+}
+.hub-visit-heading > p {
+  max-width: 340px;
+  margin-top: 20px;
+  color: #ccccc2;
+  font-size: 13px;
+}
+.hub-report {
+  padding-bottom: 32px;
+}
+.hub-report-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 28px 32px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+.hub-report-panel > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+.hub-report-panel > div > svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: var(--muted);
+}
+.hub-report-panel h2 {
+  font-size: 22px;
+  letter-spacing: -0.6px;
+}
+.hub-report-panel p {
+  max-width: 500px;
+  margin-top: 8px;
+  color: var(--text);
+  font-size: 12px;
+}
+.hub-report-panel > a {
+  flex-shrink: 0;
+  gap: 12px;
+  font-size: 12px;
+}
+.hub-institutional-marks {
+  display: grid;
+  grid-template-columns: 0.8fr 1fr 1.4fr 0.8fr;
+  align-items: center;
+  gap: 36px;
+  padding-block: 36px 8px;
+}
+.hub-network-mark {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  min-height: 84px;
+}
+.hub-network-mark > img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 70px;
+  object-fit: contain;
+}
+.hub-network-park {
+  width: 158px;
+  justify-self: start;
+  padding: 0;
+  background: transparent;
+}
+.hub-network-park > img {
+  max-height: 62px;
+  filter: brightness(0);
+}
+.hub-network-government > img {
+  max-height: 54px;
+}
+@media (max-width: 1100px) {
+  .hub-section-intro {
+    gap: 32px;
+  }
+  .hub-annual-layout {
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 20px;
+  }
+  .hub-year-card {
+    padding: 22px;
+  }
+  .hub-activity-highlights {
+    gap: 16px;
+  }
+  .hub-activity-highlights > div {
+    padding: 22px;
+  }
+  .hub-achievements-grid {
+    gap: 32px;
+  }
+  .hub-report-panel {
+    padding: 28px;
+  }
+  .hub-institutional-marks {
+    gap: 28px;
+  }
+}
+@media (max-width: 960px) {
+  .hub-page .hub-logo-title > img {
+    width: 220px;
+  }
+  .hub-hero-actions {
+    gap: 8px 16px;
+  }
+  .hub-hero-actions .button {
+    padding-inline: 18px;
+    font-size: 12px;
+    gap: 12px;
+  }
+  .hub-section-intro {
+    gap: 24px;
+  }
+  .hub-section-intro > p {
+    font-size: 13px;
+  }
+  .hub-annual-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .hub-annual-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .hub-year-card {
+    padding: 18px;
+  }
+  .hub-year-people {
+    font-size: 30px;
+  }
+  .hub-report-photo > div {
+    min-height: 0;
+    aspect-ratio: 2 / 1;
+  }
+  .hub-report-photo img {
+    object-position: center 55%;
+  }
+  .hub-activity-highlights > div {
+    padding: 20px;
+  }
+  .hub-achievements-grid {
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 28px;
+  }
+  .hub-achievement-photo {
+    min-height: 520px;
+  }
+  .hub-achievement-list > li {
+    gap: 12px;
+  }
+  .hub-achievement-list h3 {
+    font-size: 16px;
+  }
+  .hub-achievement-list p {
+    font-size: 12px;
+  }
+  .hub-report-panel {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .hub-institutional-marks {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 36px;
+  }
+  .hub-network-park {
+    justify-self: center;
+  }
+  .hub-network-mark > img {
+    max-width: 240px;
+  }
+}
+@media (max-width: 760px) {
+  .hub-page .hub-logo-title > img {
+    width: min(240px, 90%);
+  }
+  .hub-page .hub-hero-subtitle {
+    font-size: 22px;
+  }
+  .hub-impact,
+  .hub-achievements {
+    padding-block: 48px;
+  }
+  .hub-section-intro {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    margin-bottom: 28px;
+  }
+  .hub-section-intro > p {
+    max-width: 500px;
+    justify-self: start;
+  }
+  .hub-impact-summary dl {
+    gap: 20px;
+    padding: 28px;
+  }
+  .hub-impact-summary dl > div + div {
+    padding-left: 24px;
+  }
+  .hub-impact-summary dd {
+    font-size: clamp(39px, 7.5vw, 56px);
+    letter-spacing: -2px;
+  }
+  .hub-impact-summary dt {
+    font-size: 12px;
+  }
+  .hub-impact-summary-footer {
+    padding: 12px 28px;
+  }
+  .hub-impact-summary-footer > span,
+  .hub-impact-summary-footer > a {
+    font-size: 10px;
+  }
+  .hub-annual-heading,
+  .hub-highlights-heading {
+    margin-block: 28px 20px;
+  }
+  .hub-annual-heading h3,
+  .hub-highlights-heading h3 {
+    font-size: 18px;
+  }
+  .hub-annual-heading > p,
+  .hub-highlights-heading > p {
+    font-size: 11px;
+  }
+  .hub-annual-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .hub-year-card {
+    padding: 22px;
+  }
+  .hub-year-people {
+    font-size: 34px;
+  }
+  .hub-report-photo > div {
+    aspect-ratio: 4 / 3;
+  }
+  .hub-report-photo figcaption {
+    padding: 14px 18px;
+    font-size: 10px;
+  }
+  .hub-activity-highlights {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .hub-activity-highlights dt {
+    font-size: 12px;
+  }
+  .hub-activity-highlights dd {
+    font-size: 36px;
+  }
+  .hub-achievements-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+  .hub-achievement-photo {
+    min-height: 0;
+    aspect-ratio: 4 / 3;
+  }
+  .hub-achievement-photo figcaption {
+    right: 20px;
+    bottom: 18px;
+    left: 20px;
+    font-size: 12px;
+  }
+  .hub-achievement-list > li {
+    padding-block: 20px;
+  }
+  .hub-achievement-list h3 {
+    font-size: 17px;
+  }
+  .hub-achievement-list p {
+    font-size: 13px;
+  }
+  .hub-report {
+    padding-bottom: 24px;
+  }
+  .hub-report-panel {
+    padding: 24px;
+  }
+  .hub-report-panel > div {
+    gap: 12px;
+  }
+  .hub-report-panel h2 {
+    font-size: 21px;
+  }
+  .hub-report-panel p {
+    font-size: 11px;
+  }
+  .hub-report-panel > a {
+    width: 100%;
+  }
+  .hub-institutional-marks {
+    gap: 24px;
+    padding-top: 28px;
+  }
+  .hub-network-mark > img {
+    max-width: 100%;
+    max-height: 56px;
+  }
+  .hub-network-park {
+    width: 136px;
+    min-height: 76px;
+    padding: 10px 14px;
+  }
+}
+@media (max-width: 380px) {
+  .hub-impact-summary dl {
+    padding: 24px 20px;
+    gap: 16px;
+  }
+  .hub-impact-summary dl > div + div {
+    padding-left: 18px;
+  }
+  .hub-impact-summary dd {
+    font-size: 36px;
+  }
+  .hub-impact-summary dt {
+    font-size: 10px;
+  }
+  .hub-impact-summary-footer {
+    padding-inline: 20px;
+  }
+  .hub-year-card {
+    padding: 18px;
+  }
+  .hub-year-people {
+    font-size: 29px;
+  }
+  .hub-activity-highlights > div {
+    padding: 18px;
+  }
+  .hub-network-park {
+    width: 124px;
+  }
+}

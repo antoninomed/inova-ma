@@ -1,0 +1,20 @@
+{
+  "federal": [
+    "Cururupu", "Imperatriz", "Mirador", "Paço do Lumiar", "Primeira Cruz",
+    "Santa Luzia do Paruá", "São José de Ribamar", "São João Batista", "São Luís", "São Vicente Ferrer"
+  ],
+  "state": [
+    "Alto Parnaíba", "Anapurus", "Arari", "Axixá", "Açailândia", "Bacabeira", "Balsas", "Barra do Corda",
+    "Barão de Grajaú", "Belágua", "Bequimão", "Bom Jesus das Selvas", "Bom Lugar", "Buriti Bravo", "Buritirana",
+    "Campestre do Maranhão", "Carolina", "Cidelândia", "Colinas", "Davinópolis", "Estreito", "Formosa da Serra Negra",
+    "Fortaleza dos Nogueiras", "Gonçalves Dias", "Governador Archer", "Governador Edison Lobão", "Governador Luiz Rocha",
+    "Grajaú", "Itinga do Maranhão", "Jatobá", "Joselândia", "João Lisboa", "Lago da Pedra", "Lago do Junco",
+    "Lagoa do Mato", "Lajeado Novo", "Matinha", "Matões", "Montes Altos", "Nina Rodrigues", "Nova Olinda do Maranhão",
+    "Paraibano", "Parnarama", "Passagem Franca", "Pastos Bons", "Pedreiras", "Penalva", "Peri Mirim", "Peritoró",
+    "Pindaré-Mirim", "Poção de Pedras", "Presidente Sarney", "Riachão", "Ribamar Fiquene", "Rosário", "Sambaíba",
+    "Santa Quitéria do Maranhão", "Santa Rita", "Senador La Rocque", "São Benedito do Rio Preto", "São Bernardo",
+    "São Domingos do Maranhão", "São Francisco do Brejão", "São José dos Basílios", "São João do Paraíso",
+    "São Pedro da Água Branca", "São Raimundo das Mangabeiras", "Sítio Novo", "Timon", "Tufilândia", "Turilândia",
+    "Urbano Santos", "Vila Nova dos Martírios"
+  ]
+}

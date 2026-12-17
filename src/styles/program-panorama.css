@@ -1,0 +1,133 @@
+.program-panorama { padding-block: 64px; background: var(--surface); border-bottom: 1px solid var(--border-soft); }
+.program-panorama dd { margin: 0; }
+.panorama-heading { max-width: 780px; margin: 0 auto; text-align: center; }
+.panorama-heading h2 { margin-top: 18px; font-size: clamp(30px, 3.3vw, 44px); font-weight: 750; line-height: 1.15; letter-spacing: -1.3px; }
+.panorama-heading > p:not(.section-label) { margin-top: 16px; color: var(--text); font-size: 14px; line-height: 1.8; }
+.panorama-tabs { display: flex; align-items: center; justify-content: center; gap: 8px; width: fit-content; max-width: 100%; margin: 28px auto 32px; padding: 6px; border: 1px solid var(--border); border-radius: var(--radius-pill); background: var(--white); }
+.panorama-tabs > button { min-height: 44px; padding: 10px 22px; border: 0; border-radius: var(--radius-pill); background: none; color: var(--text); font: inherit; font-size: 13px; font-weight: 650; cursor: pointer; }
+.panorama-tabs > button[aria-selected="true"] { background: var(--ink); color: var(--white); }
+.panorama-tabs > button:hover:not([aria-selected="true"]) { background: var(--surface); color: var(--ink); }
+.panorama-panel { border-radius: var(--radius-lg); }
+.panorama-panel[hidden] { display: none; }
+.panorama-panel:focus-visible { outline: 2px solid var(--focus); outline-offset: 5px; }
+.panorama-reach { display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; border: 1px solid var(--border); background: var(--white); }
+.panorama-eyebrow { display: block; font-size: 10px; font-weight: 700; letter-spacing: 1.3px; line-height: 1.5; }
+.panorama-reach-feature { padding: 36px 40px; background: var(--ink); color: var(--white); }
+.panorama-reach-feature > svg { margin-bottom: 22px; color: var(--yellow); }
+.panorama-reach-feature > .panorama-eyebrow { color: #d0d0c8; }
+.panorama-reach-feature > strong { display: block; margin-top: 16px; color: var(--yellow); font-size: clamp(76px, 8vw, 104px); font-weight: 800; line-height: 1; letter-spacing: -5px; }
+.panorama-reach-feature h3 { margin-top: 12px; font-size: 24px; font-weight: 650; letter-spacing: -.7px; }
+.panorama-reach-feature > p { max-width: 420px; margin-top: 16px; color: #d0d0c8; font-size: 13px; line-height: 1.9; }
+.panorama-reach-feature > a { display: inline-flex; align-items: center; gap: 14px; min-height: 44px; margin-top: 18px; color: var(--white); font-size: 12px; font-weight: 700; }
+.panorama-reach-feature > a svg { color: var(--yellow); }
+.panorama-reach-details { display: flex; flex-direction: column; justify-content: center; padding: 36px 40px; }
+.panorama-coverage > .panorama-eyebrow { color: var(--muted); }
+.panorama-coverage > strong { display: block; margin-top: 16px; font-size: clamp(54px, 6.3vw, 76px); font-weight: 800; line-height: 1.1; letter-spacing: -3px; font-variant-numeric: tabular-nums; }
+.panorama-coverage > strong > span { margin-left: 4px; font-size: .6em; }
+.panorama-coverage h3 { margin-top: 8px; color: var(--text); font-size: 15px; font-weight: 550; }
+.panorama-progress { height: 10px; margin-top: 24px; overflow: hidden; border-radius: 10px; background: var(--border-soft); }
+.panorama-progress > span { display: block; height: 100%; border-radius: inherit; background: var(--yellow); }
+.panorama-coverage > p { margin-top: 10px; color: var(--text); font-size: 12px; }
+.panorama-reach-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--border); }
+.panorama-reach-facts > div { display: flex; flex-direction: column; gap: 12px; }
+.panorama-reach-facts dt { display: flex; align-items: center; gap: 8px; color: var(--text); font-size: 12px; }
+.panorama-reach-facts dt > svg { flex-shrink: 0; }
+.panorama-reach-facts dd { order: -1; font-size: 34px; font-weight: 800; letter-spacing: -1px; line-height: 1.2; }
+.panorama-evolution { display: grid; grid-template-columns: 1.5fr 1fr; gap: 24px; }
+.panorama-chart-card, .panorama-year-detail, .panorama-types { min-width: 0; padding: 30px; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--white); }
+.panorama-chart-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+.panorama-chart-heading h3 { font-size: 19px; letter-spacing: -.5px; }
+.panorama-measures { display: flex; gap: 3px; padding: 4px; border-radius: var(--radius-pill); background: var(--surface); }
+.panorama-measures button { min-height: 36px; padding: 6px 12px; border: 0; border-radius: var(--radius-pill); background: none; color: var(--text); font: inherit; font-size: 11px; cursor: pointer; }
+.panorama-measures button[aria-pressed="true"] { background: var(--brand-soft); color: var(--ink); font-weight: 750; }
+.panorama-annual-chart { margin-top: 24px; }
+.panorama-annual-chart figcaption { color: var(--muted); font-size: 12px; }
+.panorama-year-bars { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin-top: 40px; }
+.panorama-year-bars > button { min-width: 0; padding: 0; border: 0; border-radius: 8px; background: none; color: var(--text); font: inherit; cursor: pointer; }
+.panorama-bar-track { display: flex; align-items: flex-end; justify-content: center; height: 210px; border-bottom: 1px solid var(--border); }
+.panorama-year-bar { position: relative; display: block; width: min(76px, 100%); border-radius: 9px 9px 0 0; background: var(--yellow); transition: height .25s, background .15s; }
+.panorama-year-bar > span { position: absolute; top: -28px; left: 50%; transform: translateX(-50%); color: var(--ink); font-size: 13px; font-weight: 750; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.panorama-year-bars > button[aria-pressed="true"] .panorama-year-bar { background: var(--ink); }
+.panorama-year-bars > button:hover .panorama-year-bar { background: #b58a11; }
+.panorama-year-label { display: inline-block; margin-top: 12px; padding: 4px 8px; border-radius: 6px; font-size: 12px; }
+.panorama-year-bars > button[aria-pressed="true"] .panorama-year-label { background: var(--brand-soft); color: var(--ink); font-weight: 800; }
+.panorama-growth { display: flex; align-items: flex-start; gap: 12px; margin-top: 24px; padding-top: 22px; border-top: 1px solid var(--border); }
+.panorama-growth > svg { flex-shrink: 0; margin-top: 3px; }
+.panorama-growth p { color: var(--text); font-size: 12px; line-height: 1.8; }
+.panorama-growth strong { color: var(--ink); font-size: 16px; font-weight: 800; }
+.panorama-growth p > span { display: block; margin-top: 4px; }
+.panorama-year-detail { display: flex; flex-direction: column; }
+.panorama-year-detail > .panorama-eyebrow { color: var(--muted); }
+.panorama-year-detail > h3 { margin-top: 12px; font-size: 40px; font-weight: 800; letter-spacing: -2px; }
+.panorama-year-totals { display: grid; gap: 24px; margin-top: 24px; }
+.panorama-year-totals > div { display: flex; flex-direction: column; gap: 8px; }
+.panorama-year-totals dt { color: var(--text); font-size: 12px; }
+.panorama-year-totals dd { order: -1; font-size: clamp(32px, 3vw, 42px); font-weight: 800; line-height: 1.1; letter-spacing: -1.5px; font-variant-numeric: tabular-nums; }
+.panorama-cumulative { margin-top: auto; padding-top: 26px; }
+.panorama-cumulative h4 { padding-top: 22px; border-top: 1px solid var(--border); font-size: 12px; font-weight: 700; }
+.panorama-cumulative dl { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
+.panorama-cumulative dl > div { display: flex; flex-direction: column; gap: 7px; }
+.panorama-cumulative dt { color: var(--muted); font-size: 11px; }
+.panorama-cumulative dd { order: -1; font-size: 22px; font-weight: 750; letter-spacing: -.7px; font-variant-numeric: tabular-nums; }
+.panorama-activities { display: grid; grid-template-columns: 1.4fr 1fr; gap: 24px; }
+.panorama-types .panorama-chart-heading > span { color: var(--muted); font-size: 12px; }
+.panorama-types > dl { display: grid; gap: 13px; margin-top: 24px; }
+.panorama-types > dl > div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 18px; }
+.panorama-types dt { color: var(--text); font-size: 12px; line-height: 1.5; }
+.panorama-types dd { font-size: 13px; font-weight: 750; font-variant-numeric: tabular-nums; }
+.panorama-type-track { display: block; grid-column: 1 / -1; height: 5px; overflow: hidden; border-radius: 4px; background: var(--surface); }
+.panorama-type-track > span { display: block; height: 100%; min-width: 3px; border-radius: inherit; background: #85867d; }
+.panorama-type-track.is-training > span { background: var(--yellow); }
+.panorama-training { padding: 32px; border-radius: var(--radius-lg); background: var(--ink); color: var(--white); }
+.panorama-training > svg { color: var(--yellow); margin-bottom: 22px; }
+.panorama-training > .panorama-eyebrow { color: #d0d0c8; }
+.panorama-training > strong { display: block; margin-top: 16px; color: var(--yellow); font-size: 76px; font-weight: 800; line-height: 1; letter-spacing: -4px; }
+.panorama-training h3 { margin-top: 10px; font-size: 24px; font-weight: 650; letter-spacing: -.7px; }
+.panorama-training > p { margin-top: 16px; color: #d0d0c8; font-size: 13px; line-height: 1.9; }
+.panorama-training > dl { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 24px; }
+.panorama-training > dl > div { display: flex; flex-direction: column; gap: 8px; }
+.panorama-training dt { color: #d0d0c8; font-size: 11px; }
+.panorama-training dd { order: -1; font-size: 28px; font-weight: 750; letter-spacing: -1px; }
+.panorama-workshop-share { margin-top: 26px; padding-top: 22px; border-top: 1px solid #ffffff33; }
+.panorama-workshop-share > strong { color: var(--yellow); font-size: 30px; font-weight: 750; letter-spacing: -1px; }
+.panorama-workshop-share > p { margin-top: 5px; color: #d0d0c8; font-size: 12px; }
+.panorama-workshop-share > div { margin-top: 16px; height: 7px; overflow: hidden; border-radius: 7px; background: #ffffff33; }
+.panorama-workshop-share > div > span { display: block; height: 100%; border-radius: inherit; background: var(--yellow); }
+.panorama-workshop-share > span { display: block; margin-top: 10px; color: #d0d0c8; font-size: 11px; line-height: 1.6; }
+@media (max-width: 960px) {
+  .panorama-reach-feature, .panorama-reach-details { padding: 30px; }
+  .panorama-evolution, .panorama-activities { grid-template-columns: 1.2fr 1fr; gap: 18px; }
+  .panorama-chart-card, .panorama-year-detail, .panorama-types, .panorama-training { padding: 24px; }
+  .panorama-year-bars { gap: 14px; }
+  .panorama-year-bar > span { font-size: 12px; }
+}
+@media (max-width: 760px) {
+  .program-panorama { padding-block: 44px; }
+  .panorama-heading h2 { font-size: 32px; letter-spacing: -1px; }
+  .panorama-heading > p:not(.section-label) { font-size: 13px; }
+  .panorama-tabs { gap: 4px; width: 100%; padding: 5px; margin-top: 24px; border-radius: 16px; }
+  .panorama-tabs > button { flex: 1; padding: 10px 7px; border-radius: 12px; font-size: 11px; line-height: 1.5; }
+  .panorama-reach, .panorama-evolution, .panorama-activities { grid-template-columns: 1fr; }
+  .panorama-reach-feature, .panorama-reach-details { padding: 28px; }
+  .panorama-reach-feature > strong { font-size: 80px; }
+  .panorama-reach-feature h3 { font-size: 22px; }
+  .panorama-reach-facts { gap: 18px; }
+  .panorama-reach-facts dt { align-items: flex-start; font-size: 11px; }
+  .panorama-chart-card, .panorama-year-detail, .panorama-types, .panorama-training { padding: 24px; }
+  .panorama-chart-heading h3 { font-size: 18px; }
+  .panorama-bar-track { height: 180px; }
+  .panorama-year-detail > h3 { font-size: 34px; }
+  .panorama-year-totals { grid-template-columns: 1fr 1fr; gap: 18px; }
+  .panorama-year-totals dd { font-size: 30px; }
+  .panorama-types dt { font-size: 11px; }
+  .panorama-training > strong { font-size: 68px; }
+}
+@media (max-width: 380px) {
+  .panorama-chart-card, .panorama-year-detail, .panorama-types, .panorama-training { padding: 20px; }
+  .panorama-year-bars { gap: 12px; }
+  .panorama-year-bar > span { font-size: 10px; }
+  .panorama-reach-feature, .panorama-reach-details { padding: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .panorama-year-bar { transition: none; }
+}

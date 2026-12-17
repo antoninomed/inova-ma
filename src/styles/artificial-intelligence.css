@@ -1,0 +1,105 @@
+.ai-hero { padding-block: 48px 60px; border-bottom: 1px solid var(--border-soft); background: var(--surface); }
+.ai-hero-grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: 60px; align-items: center; }
+.ai-hero-copy { min-width: 0; }
+.ai-hero-topline { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.ai-official-icon { width: 36px; height: 46px; object-fit: contain; filter: brightness(0); }
+.ai-hero h1 { max-width: 520px; margin-top: 24px; font-size: clamp(44px, 4.8vw, 64px); font-weight: 800; line-height: 1.08; letter-spacing: -2px; text-wrap: balance; }
+.ai-hero-subtitle { max-width: 500px; margin-top: 24px; color: var(--text); font-size: clamp(21px, 2vw, 25px); line-height: 1.5; }
+.ai-hero-description { margin-top: 22px; color: var(--text); font-size: 14px; line-height: 1.9; }
+.ai-hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 16px 24px; margin-top: 28px; }
+.ai-hero-actions .button, .ai-hero-actions .text-link { gap: 14px; font-size: 12px; }
+.ai-hero-photo { position: relative; min-width: 0; min-height: 470px; align-self: stretch; overflow: hidden; border-radius: var(--radius-lg); }
+.ai-hero-photo > img { object-fit: cover; object-position: 40% center; }
+.ai-results, .ai-training, .ai-projects, .ai-hackathon, .ai-territory { padding-block: 64px; }
+.ai-section-heading { display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; margin-bottom: 30px; }
+.ai-section-heading > div { flex: 1; }
+.ai-section-heading h2, .ai-training h2, .ai-hackathon h2 { max-width: 660px; margin-top: 16px; font-size: clamp(30px, 3vw, 38px); }
+.ai-section-heading > p { max-width: 380px; font-size: 14px; color: var(--text); }
+.ai-metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); overflow: hidden; margin: 0; border-radius: var(--radius-lg); color: var(--white); background: var(--ink); }
+.ai-metrics > div { display: flex; flex-direction: column; padding: 28px 24px; min-width: 0; }
+.ai-metrics > div + div { border-left: 1px solid #ffffff26; }
+.ai-metrics dt { display: flex; align-items: flex-start; gap: 9px; font-size: 13px; font-weight: 650; line-height: 1.5; }
+.ai-metrics dt svg { flex-shrink: 0; margin-top: 1px; }
+.ai-metrics dd { order: -1; margin: 0 0 20px; color: var(--yellow); font-size: clamp(50px, 5vw, 64px); line-height: 1.2; font-weight: 800; letter-spacing: -3px; }
+.ai-metric-context { display: block; margin-top: 14px; color: #ccccc2; font-size: 12px; font-weight: 450; line-height: 1.7; }
+.ai-training { background: var(--surface); border-block: 1px solid var(--border-soft); }
+.ai-training-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 64px; align-items: center; }
+.ai-training-grid > div > p:not(.section-label) { max-width: 570px; margin-top: 22px; color: var(--text); font-size: 14px; line-height: 1.9; }
+.ai-training-locations { padding: 30px; border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--white); }
+.ai-training-label { display: flex; align-items: center; gap: 12px; }
+.ai-training-label > svg { flex-shrink: 0; }
+.ai-training-label h3 { font-size: 19px; line-height: 1.4; }
+.ai-training-grid .ai-training-locations > p { margin-top: 12px; font-size: 13px; }
+.ai-training-locations ul { display: grid; gap: 14px; padding: 20px 0 0; margin: 22px 0 0; border-top: 1px solid var(--border); list-style: none; }
+.ai-training-locations li { display: flex; align-items: center; gap: 10px; font-size: 14px; }
+.ai-training-locations li svg { flex-shrink: 0; }
+.ai-system-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.ai-system-grid > article { padding: 30px; border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--surface); }
+.ai-system-topline { display: flex; align-items: center; gap: 16px; }
+.ai-system-topline > svg { flex-shrink: 0; }
+.ai-system-topline > span { color: var(--muted); font-size: 10px; }
+.ai-system-grid h3 { margin-top: 26px; font-size: 25px; letter-spacing: -.6px; line-height: 1.3; }
+.ai-system-grid article > p { margin-top: 18px; color: var(--text); font-size: 14px; line-height: 1.9; }
+.ai-system-features { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0; padding: 0; list-style: none; }
+.ai-system-features li { padding: 7px 10px; border: 1px solid var(--border); border-radius: var(--radius-pill); background: var(--white); color: var(--text); font-size: 11px; }
+.ai-system-grid .text-link { margin-top: 18px; font-size: 12px; }
+.ai-hackathon { color: var(--white); background: var(--ink); }
+.ai-hackathon-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 64px; align-items: center; }
+.ai-hackathon h2 { margin-top: 24px; font-size: clamp(32px, 3.5vw, 44px); }
+.ai-hackathon-grid > div > p:not(.section-label) { margin-top: 24px; color: #d0d0c8; font-size: 14px; line-height: 1.9; }
+.ai-hackathon-theme { display: flex; align-items: center; gap: 12px; margin-top: 28px; color: var(--yellow); font-size: 13px; }
+.ai-hackathon-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin: 0; }
+.ai-hackathon-metrics > div { display: flex; flex-direction: column; padding: 26px; border: 1px solid #ffffff40; border-radius: var(--radius-md); }
+.ai-hackathon-metrics dt { display: flex; align-items: center; gap: 9px; font-size: 12px; line-height: 1.5; }
+.ai-hackathon-metrics dt > svg { flex-shrink: 0; }
+.ai-hackathon-metrics dd { order: -1; margin: 0 0 18px; color: var(--yellow); font-size: clamp(56px, 5vw, 72px); font-weight: 800; letter-spacing: -3px; line-height: 1.2; }
+.ai-territory-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.ai-territory-cities, .ai-annual-chart { padding: 30px; border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--surface); }
+.ai-territory-cities h3, .ai-annual-chart h3 { font-size: 23px; letter-spacing: -.5px; }
+.ai-territory-cities ul { display: grid; gap: 20px; margin: 26px 0 0; padding: 0; list-style: none; }
+.ai-territory-cities li { display: flex; align-items: flex-start; gap: 12px; }
+.ai-territory-cities li > svg { flex-shrink: 0; margin-top: 3px; }
+.ai-territory-cities h4 { margin: 0; font-size: 14px; font-weight: 650; }
+.ai-territory-cities li p { margin-top: 5px; color: var(--text); font-size: 12px; }
+.ai-annual-chart figcaption p { margin-top: 12px; color: var(--text); font-size: 13px; }
+.ai-annual-chart ol { display: grid; gap: 28px; list-style: none; margin: 38px 0 0; padding: 0; }
+.ai-annual-chart li { display: grid; grid-template-columns: 42px 1fr 32px; align-items: center; gap: 15px; }
+.ai-annual-year { color: var(--text); font-size: 13px; }
+.ai-annual-track { height: 22px; overflow: hidden; border-radius: 5px; background: var(--border-soft); }
+.ai-annual-track > span { display: block; height: 100%; border-radius: inherit; background: var(--yellow); }
+.ai-annual-chart li strong { font-size: 22px; text-align: right; }
+@media (max-width: 1100px) {
+  .ai-hero-grid { gap: 36px; }
+  .ai-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ai-metrics > div:nth-child(3) { border-left: 0; }
+  .ai-metrics > div:nth-child(n+3) { border-top: 1px solid #ffffff26; }
+  .ai-training-grid, .ai-hackathon-grid { gap: 36px; }
+  .ai-hackathon-metrics { gap: 14px; }
+  .ai-hackathon-metrics > div { padding: 22px; }
+}
+@media (max-width: 960px) {
+  .ai-section-heading { flex-direction: column; align-items: flex-start; gap: 18px; }
+  .ai-section-heading > p { max-width: 640px; }
+  .ai-hackathon-grid { grid-template-columns: 1fr; gap: 30px; }
+  .ai-hackathon-metrics { max-width: 620px; }
+}
+@media (max-width: 760px) {
+  .ai-hero { padding-block: 32px 48px; }
+  .ai-hero-grid { grid-template-columns: 1fr; gap: 30px; }
+  .ai-hero h1 { font-size: clamp(40px, 7vw, 50px); letter-spacing: -1.5px; }
+  .ai-hero-photo { min-height: 0; aspect-ratio: 4 / 3; }
+  .ai-results, .ai-training, .ai-projects, .ai-hackathon, .ai-territory { padding-block: 48px; }
+  .ai-training-grid, .ai-system-grid, .ai-territory-grid { grid-template-columns: 1fr; gap: 24px; }
+  .ai-training-locations, .ai-system-grid > article, .ai-territory-cities, .ai-annual-chart { padding: 24px; }
+  .ai-metrics > div { padding: 24px; }
+  .ai-metrics dd { margin-bottom: 14px; font-size: 54px; }
+  .ai-metric-context { font-size: 12px; }
+}
+@media (max-width: 520px) {
+  .ai-metrics { grid-template-columns: 1fr; }
+  .ai-metrics > div + div { border-left: 0; border-top: 1px solid #ffffff26; }
+  .ai-hackathon-metrics { gap: 12px; }
+  .ai-hackathon-metrics > div { padding: 20px 16px; }
+  .ai-hackathon-metrics dt { flex-direction: column; align-items: flex-start; gap: 8px; }
+  .ai-hackathon-metrics dd { font-size: 54px; }
+}

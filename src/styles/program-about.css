@@ -1,0 +1,30 @@
+.program-about { padding-block: 72px 64px; border-bottom: 1px solid var(--border-soft); background: var(--white); }
+.program-about-grid { display: grid; grid-template-columns: 1fr 1.05fr; align-items: center; gap: 64px; }
+.program-about-copy { min-width: 0; }
+.program-about-heading { display: flex; flex-direction: column; align-items: flex-start; }
+.program-about-heading h2 { max-width: 500px; margin-top: 18px; font-size: clamp(32px, 3.3vw, 44px); font-weight: 750; line-height: 1.15; letter-spacing: -1.3px; }
+.program-about-heading > p:not(.section-label) { margin-top: 18px; color: var(--ink); font-size: 17px; font-weight: 600; line-height: 1.65; text-wrap: pretty; }
+.program-about-description { margin-top: 24px; color: var(--text); font-size: 14px; line-height: 1.9; text-wrap: pretty; }
+.program-about-description p + p { margin-top: 18px; }
+.program-about-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; min-width: 0; }
+.program-about-photo { position: relative; min-width: 0; aspect-ratio: 5 / 4; overflow: hidden; border-radius: var(--radius-md); background: var(--surface); }
+.program-about-photo img { object-fit: cover; }
+.program-about-photo figcaption { position: absolute; inset: auto 0 0; padding: 44px 16px 16px; color: var(--white); background: linear-gradient(transparent, #10120fdb); font-size: 11px; font-weight: 600; line-height: 1.6; }
+@media (max-width: 1100px) {
+  .program-about-grid { gap: 36px; }
+  .program-about-photo { aspect-ratio: 1; }
+}
+@media (max-width: 960px) {
+  .program-about-grid { grid-template-columns: 1fr; gap: 32px; }
+  .program-about-copy { max-width: 760px; }
+  .program-about-heading h2 { max-width: none; }
+  .program-about-photo { aspect-ratio: 4 / 3; }
+}
+@media (max-width: 600px) {
+  .program-about { padding-block: 44px; }
+  .program-about-heading h2 { font-size: 32px; letter-spacing: -1px; }
+  .program-about-heading > p:not(.section-label) { font-size: 16px; }
+  .program-about-photos { gap: 12px; }
+  .program-about-photo { aspect-ratio: 4 / 5; border-radius: 12px; }
+  .program-about-photo figcaption { padding: 40px 12px 12px; font-size: 10px; }
+}
