@@ -2,7 +2,8 @@
 .innovation-environments.section-space { padding-block: 64px; }
 .environments-heading { margin-bottom: 32px; text-align: center; }
 .environments-heading h2 { max-width: 760px; margin-inline: auto; }
-.environments-heading > p { max-width: 560px; margin: 14px auto 0; color: var(--text); font-size: 15px; }
+.environments-heading h1 { max-width: 760px; margin-inline: auto; font-size: clamp(44px, 4.8vw, 64px); font-weight: 800; line-height: 1.08; letter-spacing: -2px; }
+.environments-heading > p { max-width: 560px; margin: 16px auto 0; color: var(--text); font-size: clamp(16px, 1.4vw, 19px); }
 .environments-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .environment-card { position: relative; isolation: isolate; display: flex; flex-direction: column; justify-content: space-between; gap: 100px; min-width: 0; min-height: 460px; padding: 28px; overflow: hidden; border-radius: var(--radius-md); color: var(--white); background: var(--ink); }
 .environment-cover { z-index: -2; object-fit: cover; transition: transform 400ms ease; }
@@ -15,16 +16,39 @@
 .environment-cta > svg { flex-shrink: 0; }
 .environment-card:hover .environment-cover, .environment-card:focus-visible .environment-cover { transform: scale(1.04); }
 .environment-card:hover .environment-cta, .environment-card:focus-visible .environment-cta { color: var(--ink); background: var(--yellow); border-color: var(--yellow); }
+.environments-intro { padding-block: 64px; border-top: 0; color: var(--white); background: var(--ink); }
+.environments-intro .environments-heading { margin-bottom: 0; }
+.environments-intro .environments-heading > p { color: var(--yellow); }
+.environment-about { background: var(--white); border-top: 1px solid var(--border-soft); }
+.environment-about.section-space { padding-block: 64px; }
+.environment-about-reverse { background: var(--surface); }
+.environment-about-grid { display: grid; grid-template-columns: .85fr 1.15fr; align-items: center; gap: 64px; }
+.environment-about-reverse .environment-about-grid { grid-template-columns: 1.15fr .85fr; }
+.environment-about-reverse .environment-about-photo { order: 2; }
+.environment-about-photo { position: relative; min-height: 340px; margin: 0; overflow: hidden; border-radius: var(--radius-lg); }
+.environment-about-photo img { object-fit: cover; }
+.environment-about-photo figcaption { position: absolute; inset: auto 0 0; padding: 50px 20px 18px; color: var(--white); background: linear-gradient(transparent, #23231fe6); font-size: 11px; }
+.environment-about h2 { max-width: 620px; margin-top: 16px; font-size: clamp(32px, 3.4vw, 44px); }
+.environment-about p:not(.section-label) { max-width: 640px; margin-top: 20px; color: var(--text); font-size: 14px; line-height: 1.9; }
+.environment-about-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 28px; }
+.environment-about-links .button { gap: 14px; }
 @media (max-width: 1100px) {
+  .environment-about-grid, .environment-about-reverse .environment-about-grid { gap: 40px; }
   .environments-grid { gap: 16px; }
   .environment-card { min-height: 440px; padding: 24px; }
   .environment-name { font-size: 22px; }
   .environment-content > p { font-size: 19px; }
 }
 @media (max-width: 760px) {
+  .environment-about-grid, .environment-about-reverse .environment-about-grid { grid-template-columns: 1fr; gap: 28px; }
+  .environment-about-reverse .environment-about-photo { order: 0; }
+  .environment-about-photo { min-height: 0; aspect-ratio: 4 / 3; }
+  .environment-about.section-space { padding-block: 48px; }
+  .environments-intro { padding-block: 48px; }
   .innovation-environments.section-space { padding-block: 48px; }
   .environments-heading { margin-bottom: 28px; }
   .environments-heading h2 { font-size: 32px; letter-spacing: -1px; }
+  .environments-heading h1 { font-size: 38px; letter-spacing: -1.4px; }
   .environments-heading > p { margin-top: 14px; font-size: 14px; }
   .environments-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .environment-card { min-height: 420px; padding: 26px; }

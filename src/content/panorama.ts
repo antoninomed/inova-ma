@@ -3,8 +3,7 @@ import { axes } from "./site";
 const stats = data.overall;
 const firstYear = stats.annual[0];
 const lastYear = stats.annual[stats.annual.length - 1];
-// DATASECTI tem prioridade sobre o catálogo. Conforme orientação do usuário,
-// o panorama soma os registros de todas as abas, incluindo ações compartilhadas.
+// DATASECTI tem prioridade sobre o catálogo. O panorama soma os registros de todas as abas, incluindo ações compartilhadas.
 export const panorama = {
   period: data.period,
   totals: { actions: stats.actions, directImpacts: stats.directImpacts, axes: axes.length, municipalities: stats.municipalities, interiorMunicipalities: stats.municipalities - 1, stateMunicipalities: 217 },

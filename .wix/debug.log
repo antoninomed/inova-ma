@@ -1,0 +1,9 @@
+----- CLI crash report at 2026-12-17T18:06:01.615Z
+Error Trace
+FailedToReadFile: FailedToReadFile
+    at readFile (C:\Users\Antonino Medeiros\Desktop\Workspace\inova-ma\node_modules\@wix\cli-fs\src\index.ts:89:11)
+    at async Object.read (C:\Users\Antonino Medeiros\Desktop\Workspace\inova-ma\node_modules\@wix\cli-astro-commands\src\files\client-files.ts:61:23)
+    at async <anonymous> (C:\Users\Antonino Medeiros\Desktop\Workspace\inova-ma\node_modules\@wix\cli-astro-commands\src\components\PreviewCommand\hooks\useDeployFiles.ts:113:33)
+caused by: Error: ENOENT: no such file or directory, open 'C:\Users\Antonino Medeiros\Desktop\Workspace\inova-ma\out\brand\official\universidades.png'
+Error Info
+{}

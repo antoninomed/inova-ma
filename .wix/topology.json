@@ -1,11 +1,20 @@
 {
   "production": {
-    "id": "bac1a407-5a65-4fe3-a174-d0a003dd1ded",
+    "id": "bf7de82f-6879-467f-a138-477f81de76d4",
     "site": {
-      "main": "https://wqqmq0-headless-tpoeiajjwaq-inovamaranhao-140d.wix-site-host.com"
+      "main": "https://nf9agg-headless-tpoeiajjwaq-inovamaranhao-140d.wix-site-host.com"
     },
     "dashboard": {
-      "main": "https://manage.wix.com/dashboard/e278fa17-a20f-4f66-9ee5-b2e48b595673?apps-override=bac1a407-5a65-4fe3-a174-d0a003dd1ded"
+      "main": "https://manage.wix.com/dashboard/e278fa17-a20f-4f66-9ee5-b2e48b595673?apps-override=bf7de82f-6879-467f-a138-477f81de76d4"
+    }
+  },
+  "preview": {
+    "id": "087c0b28-42f4-4ee5-b2da-5a083fc9e681",
+    "site": {
+      "main": "https://tv4txt-headless-tpoeiajjwaq-inovamaranhao-140d.wix-site-host.com"
+    },
+    "dashboard": {
+      "main": "https://manage.wix.com/dashboard/e278fa17-a20f-4f66-9ee5-b2e48b595673?apps-override=087c0b28-42f4-4ee5-b2da-5a083fc9e681"
     }
   }
 }

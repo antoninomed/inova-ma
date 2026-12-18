@@ -1,6 +1,7 @@
 ﻿"use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { heroSlides } from "@/content/site";
@@ -123,10 +124,10 @@ export function Hero() {
                 <div className="hero-body">
                   <p className="hero-description">{slide.description}</p>
                   <div className="hero-actions">
-                    <a href={slide.action.href} className="hero-cta">
+                    <Link href={slide.action.href} className="hero-cta">
                       {slide.action.label}
                       <ChevronRight aria-hidden="true" size={20} />
-                    </a>
+                    </Link>
                   </div>
                 </div>
               </div>

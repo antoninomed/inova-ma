@@ -1,35 +1,40 @@
 import Image from "next/image";
+import { AxisMark } from "./official-mark";
 import { ArrowDown, ArrowUpRight, MapPin } from "lucide-react";
 import data from "@/content/datasecti.json";
 import { axes } from "@/content/site";
 import { getActionPhotos } from "@/content/action-photos";
 import { galleries } from "@/content/galleries";
+import { tocantinaHighlights } from "@/content/tocantina";
 import { Footer } from "./footer";
 import { Header } from "./header";
 import { RegionalPanorama } from "./regional-results";
 import { SectionLabel } from "./ui";
 import { PhotoGallery } from "./photo-gallery";
+import { AxisPulse } from "./axis-pulse";
 import "@/styles/axis-results.css";
 import "@/styles/tocantina.css";
 
 const region = data.regions.imperatriz;
 const axis = axes.find(item => item.id === "regiao-tocantina")!;
 const number = new Intl.NumberFormat("pt-BR");
-const maximum = Math.max(...region.types.map(item => item.value));
 const photos = getActionPhotos("regiao-tocantina");
 const heroPhoto = photos[0];
+const { teacherTraining, hackathon } = tocantinaHighlights;
 
 export function TocantinaPage() {
   return (
     <>
       <Header />
-      <main id="conteudo" tabIndex={-1} className="tocantina-page">
-        <section className="data-axis-hero" aria-labelledby="page-title">
+      <main id="conteudo" tabIndex={-1} className="axis-page tocantina-page">
+        <section className="data-axis-hero axis-hero" aria-labelledby="page-title">
           <div className="container data-axis-hero-grid">
             <div>
-              <SectionLabel>EIXO REGIÃO TOCANTINA · INOVA MARANHÃO</SectionLabel>
-              <h1 id="page-title">Região Tocantina</h1>
-              <p className="data-axis-tagline">{axis.detail}</p>
+              <div className="data-axis-topline">
+                <SectionLabel>EIXO REGIÃO TOCANTINA · INOVA MARANHÃO</SectionLabel>
+              </div>
+              <h1 id="page-title" className="axis-hero-title"><AxisMark axisId="regiao-tocantina" className="axis-hero-icon" /><span>Região Tocantina</span></h1>
+              <p className="data-axis-tagline axis-hero-subtitle">{axis.detail}</p>
               <p>{axis.description[0]}</p>
               <div className="data-axis-actions">
                 <a className="button button-yellow" href="#resultados-regiao-tocantina">Conheça os resultados<ArrowDown size={18} aria-hidden="true" /></a>
@@ -53,41 +58,32 @@ export function TocantinaPage() {
           </div>
         </section>
 
-        <section className="data-axis-results" id="resultados-regiao-tocantina" aria-labelledby="tocantina-results-title">
+        <section className="tocantina-highlights" aria-labelledby="tocantina-highlights-title">
           <div className="container">
-            <SectionLabel>RESULTADOS · {region.period}</SectionLabel>
-            <h2 id="tocantina-results-title">Inovação com presença regional</h2>
-            <dl>{[
-              { label: "Ações realizadas", value: region.actions },
-              { label: "Participações registradas", value: region.directImpacts },
-              { label: "Municípios no Maranhão", value: region.municipalities },
-            ].map(item => <div key={item.label}><dt>{item.label}</dt><dd>{number.format(item.value)}</dd></div>)}</dl>
+            <div className="axis-data-heading">
+              <SectionLabel>DESTAQUES · 2026</SectionLabel>
+              <h2 id="tocantina-highlights-title">Tecnologia para a educação e a saúde</h2>
+              <p>Formação de educadores e soluções para o SUS em ações com os eixos do Inova Maranhão.</p>
+            </div>
+            <div className="tocantina-highlight-grid">
+              <article className="tocantina-highlight">
+                <span className="small-label">{teacherTraining.label}</span>
+                <h3>{teacherTraining.title}</h3>
+                <p>{teacherTraining.description}</p>
+                <p className="tocantina-highlight-value"><strong>{teacherTraining.value}</strong>{teacherTraining.unit}</p>
+                <ul aria-label="Municípios das oficinas">{teacherTraining.cities.map(city => <li key={city}><MapPin size={15} aria-hidden="true" />{city}</li>)}</ul>
+              </article>
+              <article className="tocantina-highlight tocantina-highlight-dark">
+                <span className="small-label">{hackathon.label}</span>
+                <h3>{hackathon.title}</h3>
+                <p>{hackathon.description}</p>
+                <dl>{hackathon.metrics.map(item => <div key={item.label}><dt>{item.label}</dt><dd>{item.value}</dd></div>)}</dl>
+              </article>
+            </div>
           </div>
         </section>
 
-        <section className="axis-data-section" aria-labelledby="tocantina-activities-title">
-          <div className="container">
-            <div className="axis-data-heading">
-              <SectionLabel>ATIVIDADES · {region.period}</SectionLabel>
-              <h2 id="tocantina-activities-title">Formação e conexões no território</h2>
-              <p>Oficinas, encontros e imersões aproximam pessoas, instituições e novas possibilidades.</p>
-            </div>
-            <div className="axis-data-grid">
-              <article className="axis-data-card">
-                <h3>Tipos de ação</h3>
-                <dl className="axis-data-types">{region.types.map(item => <div key={item.label}><dt>{item.label}</dt><dd>{item.value}</dd><span className="axis-data-track" aria-hidden="true"><span style={{ width: `${item.value / maximum * 100}%` }} /></span></div>)}</dl>
-              </article>
-              <article className="axis-data-card">
-                <h3>Presença no Maranhão</h3>
-                <p className="axis-data-cities-total"><strong>{region.municipalities}</strong> municípios com ações presenciais</p>
-                <table className="axis-data-cities">
-                  <thead><tr><th scope="col">Município</th><th scope="col">Ações</th></tr></thead>
-                  <tbody>{region.cities.map(city => <tr key={city.name}><th scope="row">{city.name}</th><td>{city.actions}</td></tr>)}</tbody>
-                </table>
-              </article>
-            </div>
-          </div>
-        </section>
+        <AxisPulse id="resultados-regiao-tocantina" axisName="Eixo Região Tocantina" stats={{ ...region, annual: region.annual.filter(year => year.actions > 0) }} period={region.period} />
 
         <PhotoGallery gallery={galleries["regiao-tocantina"]} id="galeria-regiao-tocantina" />
 

@@ -1,6 +1,7 @@
 @import "../styles/tokens.css";
 @import "../styles/hero.css";
 @import "../styles/axes.css";
+@import "../styles/axis-hero.css";
 @import "../styles/results.css";
 @import "../styles/institutional-page.css";
 @import "../styles/innovation-environments.css";
@@ -28,11 +29,11 @@ main:focus { outline: none; }
 .label-line, .label-number { display: none; }
 .section-label-light { color: var(--ink); background: var(--yellow); }
 .small-label { font-size: 11px; font-weight: 750; letter-spacing: .5px; line-height: 1.5; }
-.text-link { display: inline-flex; align-items: center; gap: 18px; min-height: 44px; padding-block: 8px; font-size: 14px; font-weight: 700; }
+.text-link { display: inline-flex; align-items: center; gap: 14px; min-height: 44px; padding-block: 8px; font-size: 12px; font-weight: 700; }
 .text-link svg, .button svg { flex-shrink: 0; transition: transform 180ms ease; }
 .text-link:hover svg, .button:hover svg { transform: translateX(3px); }
 .text-link:hover { text-decoration: underline; text-underline-offset: 5px; }
-.button { display: inline-flex; align-items: center; justify-content: center; gap: 22px; min-height: 52px; padding: 15px 24px; border: 1px solid transparent; border-radius: var(--radius-pill); font-size: 14px; font-weight: 750; line-height: 1.4; transition: background-color 180ms ease, border-color 180ms ease; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 14px; min-height: 52px; padding: 15px 24px; border: 1px solid transparent; border-radius: var(--radius-pill); font-size: 12px; font-weight: 750; line-height: 1.4; transition: background-color 180ms ease, border-color 180ms ease; }
 .button-yellow { color: var(--ink); background: var(--yellow); }
 .button-yellow:hover { background: var(--brand-hover); }
 .button-navy { color: var(--white); background: var(--ink); }
@@ -57,7 +58,13 @@ main:focus { outline: none; }
 .nav-dropdown-panel ul { margin: 7px 0 0; padding: 6px 0 0; border-top: 1px solid var(--border-soft); list-style: none; }
 .nav-dropdown-panel a { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 10px 13px; border-radius: 7px; font-size: 13px; font-weight: 550; line-height: 1.4; }
 .nav-axis-mark { display: grid; place-items: center; flex: 0 0 24px; width: 24px; height: 24px; }
-.nav-axis-mark > img { width: 22px; height: 22px; object-fit: contain; filter: brightness(0); }
+.nav-axis-mark > img, .nav-axis-mark > svg { width: 22px; height: 22px; object-fit: contain; filter: brightness(0); }
+/* Botões e links de ação nas páginas de eixo: mesmo tamanho do padrão Startups. */
+.axis-page .button, .axis-page .text-link { gap: 14px; font-size: 12px; }
+/* Identidade do eixo alinhada à esquerda do nome no título de cada página. */
+.axis-page .axis-hero-title { display: flex; align-items: center; gap: 16px; font-size: clamp(32px, 3.3vw, 44px); }
+.axis-hero-title > span { min-width: 0; }
+.axis-hero-icon { display: block; flex: none; width: 44px; height: 44px; object-fit: contain; color: var(--ink); filter: brightness(0); }
 .nav-dropdown-panel a:hover { color: var(--ink); background: var(--brand-soft); }
 .nav-dropdown-panel a[aria-current="page"] { font-weight: 750; background: var(--brand-soft); }
 .nav-dropdown-panel .nav-dropdown-overview { font-weight: 750; }
@@ -90,7 +97,7 @@ main:focus { outline: none; }
 @media (max-width: 960px) {
   :root { --header-height: 76px; }
   .container { width: calc(100% - 64px); }
-  .section-space { padding-block: 72px; }
+  .section-space { padding-block: 64px; }
   .brand > img { width: 138px; }
   .menu-toggle { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; min-width: 94px; padding: 8px 14px; color: var(--ink); background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-pill); font-size: 13px; }
   .primary-navigation { display: none; position: absolute; inset: 100% 0 auto; max-height: calc(100dvh - 120px); overflow-y: auto; overscroll-behavior: contain; padding: 18px 32px 28px; background: var(--white); border-bottom: 1px solid var(--border); box-shadow: 0 18px 30px #23231f0a; }
@@ -103,8 +110,10 @@ main:focus { outline: none; }
 }
 @media (max-width: 760px) {
   :root { --header-height: 72px; }
+  .axis-page .axis-hero-title { gap: 12px; font-size: clamp(30px, 8.6vw, 38px); letter-spacing: -1.2px; line-height: 1.12; }
+  .axis-hero-title .axis-hero-icon { width: 36px; height: 36px; }
   .container { width: calc(100% - 40px); }
-  .section-space { padding-block: 56px; }
+  .section-space { padding-block: 48px; }
   .brand > img { width: 128px; }
   h2 { font-size: 32px; letter-spacing: -1px; }
   .primary-navigation { padding-inline: 20px; }

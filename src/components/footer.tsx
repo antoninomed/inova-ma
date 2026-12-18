@@ -12,7 +12,6 @@ const socialLinks = [
 
 const footerNavigation = [
   ...navigation,
-  { label: "Ambientes de Inovação", href: "/#ambientes-de-inovacao" },
 ];
 
 export function Footer() {

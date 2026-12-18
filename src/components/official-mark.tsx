@@ -26,14 +26,15 @@ export function OfficialMark({
   );
 }
 
-export function AxisMark({ axisId }: { axisId: string }) {
-  if (axisId === "regiao-tocantina") return <MapPin className="axis-official-mark" aria-hidden="true" strokeWidth={1.6} />;
+// Ícone de eixo padronizado: mesmo arquivo no menu, na home e no topo de cada página de eixo.
+export function AxisMark({ axisId, className = "axis-official-mark" }: { axisId: string; className?: string }) {
+  if (axisId === "regiao-tocantina") return <MapPin className={className} aria-hidden="true" strokeWidth={1.6} />;
   const brand = getAxisBrand(axisId);
   return brand ? (
     <OfficialMark
       asset={brand.icon}
       decorative
-      className="axis-official-mark"
+      className={className}
     />
   ) : null;
 }

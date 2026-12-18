@@ -74,7 +74,7 @@ export const locomotivaHub = {
       description:
         "Wi-Fi, TV e cabo HDMI, quadro branco, pufes e cadeiras de praia.",
       image: "/images/locomotiva/espaco-multiuso.webp",
-      alt: "Espaço multiuso da Locomotiva HUB, com assentos e área de convivência",
+      alt: "Espaço multiuso da Locomotiva Hub, com assentos e área de convivência",
     },
     {
       id: "circle",
@@ -84,7 +84,7 @@ export const locomotivaHub = {
       capacityType: "people",
       description: "Wi-Fi e cadeiras.",
       image: "/images/locomotiva/mesa-circle.webp",
-      alt: "Mesa circular de coworking com cadeiras ao redor, na Locomotiva HUB",
+      alt: "Mesa circular de coworking com cadeiras ao redor, na Locomotiva Hub",
     },
     {
       id: "square",
@@ -94,7 +94,7 @@ export const locomotivaHub = {
       capacityType: "people",
       description: "Wi-Fi e cadeiras.",
       image: "/images/locomotiva/mesa-square.webp",
-      alt: "Mesa de coworking em formato quadrado com cadeiras, na Locomotiva HUB",
+      alt: "Mesa de coworking em formato quadrado com cadeiras, na Locomotiva Hub",
     },
     {
       id: "impressao-3d",
@@ -104,7 +104,7 @@ export const locomotivaHub = {
       capacityType: "equipment",
       description: "Protótipos, aulas de eletrônica e capacitação.",
       image: "/images/locomotiva/impressao-3d.webp",
-      alt: "Impressoras 3D no espaço maker da Locomotiva HUB",
+      alt: "Impressoras 3D no espaço maker da Locomotiva Hub",
     },
     {
       id: "laboratorio-maker",
@@ -114,7 +114,7 @@ export const locomotivaHub = {
       capacityType: "people",
       description: "Protótipos, aulas de eletrônica e capacitação.",
       image: "/images/locomotiva/laboratorio-maker.webp",
-      alt: "Bancada com ferramentas e equipamentos no laboratório maker da Locomotiva HUB",
+      alt: "Bancada com ferramentas e equipamentos no laboratório maker da Locomotiva Hub",
     },
   ],
 } as const;

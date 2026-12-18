@@ -4,7 +4,7 @@ import "./globals.css";
 import { site } from "@/content/site";
 
 export const metadata: Metadata = {
-  title: "Inova Maranhão | Resultados e ações",
+  title: "Inova Maranhão",
   description: site.description,
   applicationName: site.name,
   icons: { icon: { url: "/brand/refined/favicon.png", type: "image/png", sizes: "192x192" } },

@@ -1,0 +1,28 @@
+/* Casarão Tech: reutiliza a estrutura da Locomotiva HUB (hub-*) e os indicadores das Estações Tech. */
+.casarao-hero-photo > img { object-position: 65% center; }
+
+.casarao-highlights { padding-block: 64px; }
+.casarao-section-heading h2 { margin-top: 16px; font-size: clamp(30px, 3vw, 38px); }
+.casarao-section-heading > p:not(.section-label) { max-width: 640px; margin-top: 14px; color: var(--text); font-size: 14px; }
+.casarao-indicators { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 32px 0 0; border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; }
+.casarao-indicators > div { display: flex; flex-direction: column; padding: 30px; background: var(--surface); }
+.casarao-indicators > div + div { border-left: 1px solid var(--border); }
+.casarao-indicators dt { display: flex; align-items: center; gap: 12px; color: var(--text); font-size: 13px; }
+.casarao-indicators dt svg { flex-shrink: 0; color: var(--ink); }
+.casarao-indicators dd { order: -1; margin: 0 0 20px; font-size: clamp(48px, 5vw, 64px); font-weight: 800; line-height: 1.25; letter-spacing: -3px; }
+
+.casarao-spaces .hub-space-card,
+.casarao-spaces .hub-space-card:nth-last-child(-n+2) { grid-column: span 6; }
+
+.casarao-ods-link { display: flex; width: fit-content; }
+
+.casarao-marks { grid-template-columns: auto auto; justify-content: start; gap: 56px; }
+
+@media (max-width: 760px) {
+  .casarao-highlights { padding-block: 48px; }
+  .casarao-indicators { grid-template-columns: 1fr; }
+  .casarao-indicators > div + div { border-left: 0; border-top: 1px solid var(--border); }
+  .casarao-spaces .hub-space-card,
+  .casarao-spaces .hub-space-card:nth-last-child(-n+2) { grid-column: 1 / -1; }
+  .casarao-marks { gap: 32px; }
+}

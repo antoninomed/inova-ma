@@ -13,7 +13,7 @@ import { galleries } from "@/content/galleries";
 import "@/styles/estacoes-tech.css";
 
 export const metadata: Metadata = {
-  title: "Estação Tech | Inclusão digital e resultados | Inova Maranhão",
+  title: "Estações Tech | Inclusão digital e resultados | Inova Maranhão",
   description: "93 Estações Tech implantadas, 83 municípios alcançados e 4.377 pessoas capacitadas. Conheça a rede de inclusão digital do Maranhão e veja fotos das unidades.",
 };
 

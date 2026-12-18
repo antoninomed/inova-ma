@@ -37,8 +37,7 @@ export function InnovationEnvironments() {
                 id={`environment-title-${environment.id}`}
                 className={`environment-name${"brandTone" in environment && environment.brandTone === "white" ? " environment-name-white" : ""}`}
               >
-                <span className="sr-only">{environment.title}</span>
-                <OfficialMark asset={environment.brand} decorative />
+                {"brand" in environment ? <><span className="sr-only">{environment.title}</span><OfficialMark asset={environment.brand} decorative /></> : environment.title}
               </h3>
               <div className="environment-content">
                 <p id={`environment-description-${environment.id}`}>

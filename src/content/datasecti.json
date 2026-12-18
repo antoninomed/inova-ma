@@ -3,7 +3,7 @@
   "axes": {
     "educacao": {
       "actions": 212,
-      "directImpacts": 5067,
+      "directImpacts": 4427,
       "municipalities": 16,
       "unreportedQuantities": 4,
       "annual": [
@@ -15,7 +15,7 @@
         {
           "year": "2024",
           "actions": 56,
-          "directImpacts": 1454
+          "directImpacts": 814
         },
         {
           "year": "2025",
@@ -195,7 +195,7 @@
     },
     "universidades": {
       "actions": 46,
-      "directImpacts": 5661,
+      "directImpacts": 2661,
       "municipalities": 59,
       "unreportedQuantities": 0,
       "annual": [
@@ -217,7 +217,7 @@
         {
           "year": "2026",
           "actions": 16,
-          "directImpacts": 3530
+          "directImpacts": 530
         }
       ],
       "types": [
@@ -490,10 +490,10 @@
       ]
     },
     "social": {
-      "actions": 206,
-      "directImpacts": 10491,
-      "municipalities": 35,
-      "unreportedQuantities": 2,
+      "actions": 209,
+      "directImpacts": 7348,
+      "municipalities": 38,
+      "unreportedQuantities": 5,
       "annual": [
         {
           "year": "2023",
@@ -513,7 +513,7 @@
         {
           "year": "2026",
           "actions": 130,
-          "directImpacts": 6766
+          "directImpacts": 3623
         }
       ],
       "types": [
@@ -543,7 +543,7 @@
         },
         {
           "label": "Inauguração Estação TECH",
-          "value": 6
+          "value": 9
         },
         {
           "label": "Visita Técnica",
@@ -722,12 +722,25 @@
         {
           "name": "Primeira Cruz",
           "actions": 1
+        },
+        {
+          "name": "Centro do Guilherme",
+          "actions": 1
+        },
+        {
+          "name": "Tasso Fragoso",
+          "actions": 1
+        },
+        {
+          "name": "Senador Alexandre Costa",
+          "actions": 1
         }
-      ]
+      ],
+      "undatedActions": 3
     },
     "startups": {
-      "actions": 185,
-      "directImpacts": 34082,
+      "actions": 165,
+      "directImpacts": 11137,
       "municipalities": 209,
       "unreportedQuantities": 0,
       "annual": [
@@ -739,24 +752,20 @@
         {
           "year": "2024",
           "actions": 36,
-          "directImpacts": 17167
+          "directImpacts": 3377
         },
         {
           "year": "2025",
-          "actions": 99,
-          "directImpacts": 11813
+          "actions": 79,
+          "directImpacts": 5950
         },
         {
           "year": "2026",
           "actions": 47,
-          "directImpacts": 4972
+          "directImpacts": 1680
         }
       ],
       "types": [
-        {
-          "label": "Divulgação",
-          "value": 44
-        },
         {
           "label": "Oficina",
           "value": 40
@@ -768,6 +777,10 @@
         {
           "label": "Oficina/Aula",
           "value": 29
+        },
+        {
+          "label": "Divulgação",
+          "value": 24
         },
         {
           "label": "Evento",
@@ -793,43 +806,11 @@
         },
         {
           "name": "Caxias",
-          "actions": 40
-        },
-        {
-          "name": "Pinheiro",
-          "actions": 39
-        },
-        {
-          "name": "Vitória do Mearim",
-          "actions": 37
-        },
-        {
-          "name": "Timon",
           "actions": 36
         },
         {
-          "name": "Itapecuru Mirim",
-          "actions": 35
-        },
-        {
-          "name": "Santa Rita",
-          "actions": 35
-        },
-        {
-          "name": "Coroatá",
-          "actions": 35
-        },
-        {
-          "name": "Codó",
-          "actions": 35
-        },
-        {
-          "name": "Viana",
-          "actions": 35
-        },
-        {
-          "name": "Arari",
-          "actions": 35
+          "name": "Vitória do Mearim",
+          "actions": 36
         },
         {
           "name": "Colinas",
@@ -880,6 +861,10 @@
           "actions": 35
         },
         {
+          "name": "Timon",
+          "actions": 35
+        },
+        {
           "name": "Zé Doca",
           "actions": 35
         },
@@ -905,6 +890,10 @@
         },
         {
           "name": "Arame",
+          "actions": 34
+        },
+        {
+          "name": "Arari",
           "actions": 34
         },
         {
@@ -972,6 +961,14 @@
           "actions": 34
         },
         {
+          "name": "Codó",
+          "actions": 34
+        },
+        {
+          "name": "Coroatá",
+          "actions": 34
+        },
+        {
           "name": "Cururupu",
           "actions": 34
         },
@@ -1005,6 +1002,10 @@
         },
         {
           "name": "Icatu",
+          "actions": 34
+        },
+        {
+          "name": "Itapecuru Mirim",
           "actions": 34
         },
         {
@@ -1080,6 +1081,10 @@
           "actions": 34
         },
         {
+          "name": "Pinheiro",
+          "actions": 34
+        },
+        {
           "name": "Pio XII",
           "actions": 34
         },
@@ -1121,6 +1126,10 @@
         },
         {
           "name": "Santa Inês",
+          "actions": 34
+        },
+        {
+          "name": "Santa Rita",
           "actions": 34
         },
         {
@@ -1192,6 +1201,10 @@
           "actions": 34
         },
         {
+          "name": "Viana",
+          "actions": 34
+        },
+        {
           "name": "Vitorino Freire",
           "actions": 34
         },
@@ -1202,18 +1215,6 @@
         {
           "name": "Vila Nova dos Martírios",
           "actions": 33
-        },
-        {
-          "name": "Nina Rodrigues",
-          "actions": 3
-        },
-        {
-          "name": "Peri Mirim",
-          "actions": 3
-        },
-        {
-          "name": "Santa Helena",
-          "actions": 3
         },
         {
           "name": "Afonso Cunha",
@@ -1420,6 +1421,10 @@
           "actions": 2
         },
         {
+          "name": "Nina Rodrigues",
+          "actions": 2
+        },
+        {
           "name": "Nova Colinas",
           "actions": 2
         },
@@ -1448,6 +1453,10 @@
           "actions": 2
         },
         {
+          "name": "Peri Mirim",
+          "actions": 2
+        },
+        {
           "name": "Peritoró",
           "actions": 2
         },
@@ -1461,6 +1470,10 @@
         },
         {
           "name": "Riachão",
+          "actions": 2
+        },
+        {
+          "name": "Santa Helena",
           "actions": 2
         },
         {
@@ -1627,7 +1640,7 @@
     },
     "ecossistema": {
       "actions": 56,
-      "directImpacts": 3043,
+      "directImpacts": 3031,
       "municipalities": 7,
       "unreportedQuantities": 1,
       "annual": [
@@ -1639,7 +1652,7 @@
         {
           "year": "2024",
           "actions": 32,
-          "directImpacts": 712
+          "directImpacts": 700
         },
         {
           "year": "2025",
@@ -2304,38 +2317,38 @@
     }
   },
   "overall": {
-    "actions": 748,
-    "directImpacts": 60186,
-    "municipalities": 211,
-    "unreportedQuantities": 8,
+    "actions": 731,
+    "directImpacts": 28806,
+    "municipalities": 214,
+    "unreportedQuantities": 11,
     "annual": [
       {
         "year": "2023",
         "actions": 70,
-        "directImpacts": 3605,
+        "directImpacts": 3405,
         "cumulativeActions": 70,
-        "cumulativeImpacts": 3605
+        "cumulativeImpacts": 3405
       },
       {
         "year": "2024",
         "actions": 139,
-        "directImpacts": 20197,
+        "directImpacts": 5615,
         "cumulativeActions": 209,
-        "cumulativeImpacts": 23802
+        "cumulativeImpacts": 9020
       },
       {
         "year": "2025",
-        "actions": 277,
-        "directImpacts": 18690,
-        "cumulativeActions": 486,
-        "cumulativeImpacts": 42492
+        "actions": 257,
+        "directImpacts": 11809,
+        "cumulativeActions": 466,
+        "cumulativeImpacts": 20829
       },
       {
         "year": "2026",
         "actions": 262,
-        "directImpacts": 17694,
-        "cumulativeActions": 748,
-        "cumulativeImpacts": 60186
+        "directImpacts": 7977,
+        "cumulativeActions": 728,
+        "cumulativeImpacts": 28806
       }
     ],
     "types": [
@@ -2345,7 +2358,7 @@
       },
       {
         "label": "Divulgação",
-        "value": 70
+        "value": 50
       },
       {
         "label": "Minicurso",
@@ -2384,6 +2397,10 @@
         "value": 14
       },
       {
+        "label": "Inauguração Estação TECH",
+        "value": 9
+      },
+      {
         "label": "Visita Técnica",
         "value": 7
       },
@@ -2397,10 +2414,6 @@
       },
       {
         "label": "Ideathon",
-        "value": 6
-      },
-      {
-        "label": "Inauguração Estação TECH",
         "value": 6
       },
       {
@@ -2443,849 +2456,1718 @@
     "cities": [
       {
         "name": "São Luís",
-        "actions": 492
+        "actions": 492,
+        "municipalParticipations": 16340,
+        "reportedParticipationActions": 442,
+        "sharedAudienceActions": 50,
+        "unreportedQuantities": 0
       },
       {
         "name": "Imperatriz",
-        "actions": 88
+        "actions": 88,
+        "municipalParticipations": 2280,
+        "reportedParticipationActions": 37,
+        "sharedAudienceActions": 51,
+        "unreportedQuantities": 0
       },
       {
         "name": "São José de Ribamar",
-        "actions": 66
-      },
-      {
-        "name": "Caxias",
-        "actions": 62
-      },
-      {
-        "name": "Pinheiro",
-        "actions": 60
+        "actions": 66,
+        "municipalParticipations": 369,
+        "reportedParticipationActions": 16,
+        "sharedAudienceActions": 50,
+        "unreportedQuantities": 0
       },
       {
         "name": "Balsas",
-        "actions": 59
+        "actions": 59,
+        "municipalParticipations": 281,
+        "reportedParticipationActions": 9,
+        "sharedAudienceActions": 50,
+        "unreportedQuantities": 0
       },
       {
-        "name": "Timon",
-        "actions": 57
+        "name": "Caxias",
+        "actions": 58,
+        "municipalParticipations": 203,
+        "reportedParticipationActions": 8,
+        "sharedAudienceActions": 50,
+        "unreportedQuantities": 0
       },
       {
         "name": "Paço do Lumiar",
-        "actions": 56
+        "actions": 56,
+        "municipalParticipations": 131,
+        "reportedParticipationActions": 6,
+        "sharedAudienceActions": 50,
+        "unreportedQuantities": 0
+      },
+      {
+        "name": "Timon",
+        "actions": 56,
+        "municipalParticipations": 781,
+        "reportedParticipationActions": 6,
+        "sharedAudienceActions": 50,
+        "unreportedQuantities": 0
+      },
+      {
+        "name": "Pinheiro",
+        "actions": 55,
+        "municipalParticipations": 190,
+        "reportedParticipationActions": 5,
+        "sharedAudienceActions": 50,
+        "unreportedQuantities": 0
       },
       {
         "name": "Codó",
-        "actions": 55
+        "actions": 54,
+        "municipalParticipations": 244,
+        "reportedParticipationActions": 4,
+        "sharedAudienceActions": 50,
+        "unreportedQuantities": 0
       },
       {
         "name": "Barra do Corda",
-        "actions": 51
+        "actions": 51,
+        "municipalParticipations": 24,
+        "reportedParticipationActions": 1,
+        "sharedAudienceActions": 50,
+        "unreportedQuantities": 0
       },
       {
         "name": "Coelho Neto",
-        "actions": 51
+        "actions": 51,
+        "municipalParticipations": 46,
+        "reportedParticipationActions": 1,
+        "sharedAudienceActions": 50,
+        "unreportedQuantities": 0
       },
       {
         "name": "Bacabal",
-        "actions": 50
+        "actions": 50,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 50,
+        "unreportedQuantities": 0
       },
       {
         "name": "Brejo",
-        "actions": 50
+        "actions": 50,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 50,
+        "unreportedQuantities": 0
       },
       {
         "name": "Chapadinha",
-        "actions": 50
+        "actions": 50,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 50,
+        "unreportedQuantities": 0
       },
       {
         "name": "Palmeirândia",
-        "actions": 50
+        "actions": 50,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 50,
+        "unreportedQuantities": 0
       },
       {
         "name": "Rosário",
-        "actions": 50
+        "actions": 50,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 50,
+        "unreportedQuantities": 0
       },
       {
         "name": "Santa Inês",
-        "actions": 50
+        "actions": 50,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 50,
+        "unreportedQuantities": 0
       },
       {
         "name": "Cururupu",
-        "actions": 48
-      },
-      {
-        "name": "Itapecuru Mirim",
-        "actions": 47
+        "actions": 48,
+        "municipalParticipations": 217,
+        "reportedParticipationActions": 13,
+        "sharedAudienceActions": 35,
+        "unreportedQuantities": 0
       },
       {
         "name": "Açailândia",
-        "actions": 47
+        "actions": 47,
+        "municipalParticipations": 169,
+        "reportedParticipationActions": 5,
+        "sharedAudienceActions": 42,
+        "unreportedQuantities": 0
       },
       {
         "name": "Santa Luzia",
-        "actions": 46
+        "actions": 46,
+        "municipalParticipations": 373,
+        "reportedParticipationActions": 9,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 3
       },
       {
-        "name": "Vitória do Mearim",
-        "actions": 46
+        "name": "Itapecuru Mirim",
+        "actions": 46,
+        "municipalParticipations": 82,
+        "reportedParticipationActions": 3,
+        "sharedAudienceActions": 42,
+        "unreportedQuantities": 1
       },
       {
         "name": "Presidente Dutra",
-        "actions": 45
+        "actions": 45,
+        "municipalParticipations": 102,
+        "reportedParticipationActions": 2,
+        "sharedAudienceActions": 42,
+        "unreportedQuantities": 1
       },
       {
-        "name": "Santa Rita",
-        "actions": 44
+        "name": "Vitória do Mearim",
+        "actions": 45,
+        "municipalParticipations": 115,
+        "reportedParticipationActions": 3,
+        "sharedAudienceActions": 42,
+        "unreportedQuantities": 0
       },
       {
         "name": "Bacabeira",
-        "actions": 44
+        "actions": 44,
+        "municipalParticipations": 79,
+        "reportedParticipationActions": 2,
+        "sharedAudienceActions": 42,
+        "unreportedQuantities": 0
       },
       {
-        "name": "Viana",
-        "actions": 44
+        "name": "Santa Rita",
+        "actions": 43,
+        "municipalParticipations": 463,
+        "reportedParticipationActions": 9,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "São João dos Patos",
-        "actions": 43
+        "actions": 43,
+        "municipalParticipations": 67,
+        "reportedParticipationActions": 1,
+        "sharedAudienceActions": 42,
+        "unreportedQuantities": 0
       },
       {
         "name": "Carutapera",
-        "actions": 43
+        "actions": 43,
+        "municipalParticipations": 150,
+        "reportedParticipationActions": 1,
+        "sharedAudienceActions": 42,
+        "unreportedQuantities": 0
+      },
+      {
+        "name": "Viana",
+        "actions": 43,
+        "municipalParticipations": 150,
+        "reportedParticipationActions": 1,
+        "sharedAudienceActions": 42,
+        "unreportedQuantities": 0
       },
       {
         "name": "Anapurus",
-        "actions": 43
+        "actions": 43,
+        "municipalParticipations": 15,
+        "reportedParticipationActions": 1,
+        "sharedAudienceActions": 42,
+        "unreportedQuantities": 0
       },
       {
         "name": "Barão de Grajaú",
-        "actions": 42
+        "actions": 42,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 42,
+        "unreportedQuantities": 0
       },
       {
         "name": "Grajaú",
-        "actions": 42
+        "actions": 42,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 42,
+        "unreportedQuantities": 0
       },
       {
         "name": "Tuntum",
-        "actions": 42
+        "actions": 42,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 42,
+        "unreportedQuantities": 0
       },
       {
         "name": "Governador Archer",
-        "actions": 42
+        "actions": 42,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 42,
+        "unreportedQuantities": 0
       },
       {
         "name": "Humberto de Campos",
-        "actions": 42
+        "actions": 42,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 42,
+        "unreportedQuantities": 0
       },
       {
         "name": "João Lisboa",
-        "actions": 42
+        "actions": 42,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 42,
+        "unreportedQuantities": 0
       },
       {
         "name": "Morros",
-        "actions": 42
+        "actions": 42,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 42,
+        "unreportedQuantities": 0
       },
       {
         "name": "Pirapemas",
-        "actions": 42
+        "actions": 42,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 42,
+        "unreportedQuantities": 0
       },
       {
         "name": "Raposa",
-        "actions": 42
+        "actions": 42,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 42,
+        "unreportedQuantities": 0
       },
       {
         "name": "Senador La Rocque",
-        "actions": 42
+        "actions": 42,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 42,
+        "unreportedQuantities": 0
       },
       {
         "name": "São Domingos do Maranhão",
-        "actions": 42
+        "actions": 42,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 42,
+        "unreportedQuantities": 0
       },
       {
         "name": "São Francisco do Maranhão",
-        "actions": 42
+        "actions": 42,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 42,
+        "unreportedQuantities": 0
       },
       {
         "name": "São Raimundo das Mangabeiras",
-        "actions": 42
+        "actions": 42,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 42,
+        "unreportedQuantities": 0
       },
       {
         "name": "Santa Luzia do Paruá",
-        "actions": 40
+        "actions": 40,
+        "municipalParticipations": 123,
+        "reportedParticipationActions": 5,
+        "sharedAudienceActions": 35,
+        "unreportedQuantities": 0
       },
       {
         "name": "Nova Olinda do Maranhão",
-        "actions": 40
+        "actions": 40,
+        "municipalParticipations": 45,
+        "reportedParticipationActions": 5,
+        "sharedAudienceActions": 35,
+        "unreportedQuantities": 0
       },
       {
         "name": "Estreito",
-        "actions": 39
+        "actions": 39,
+        "municipalParticipations": 273,
+        "reportedParticipationActions": 5,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Gonçalves Dias",
-        "actions": 38
+        "actions": 38,
+        "municipalParticipations": 170,
+        "reportedParticipationActions": 4,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "São João Batista",
-        "actions": 38
+        "actions": 38,
+        "municipalParticipations": 7,
+        "reportedParticipationActions": 1,
+        "sharedAudienceActions": 37,
+        "unreportedQuantities": 0
       },
       {
         "name": "Colinas",
-        "actions": 37
-      },
-      {
-        "name": "Arari",
-        "actions": 37
+        "actions": 37,
+        "municipalParticipations": 90,
+        "reportedParticipationActions": 3,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "São Vicente Ferrer",
-        "actions": 37
+        "actions": 37,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 37,
+        "unreportedQuantities": 0
       },
       {
         "name": "Campestre do Maranhão",
-        "actions": 36
+        "actions": 36,
+        "municipalParticipations": 102,
+        "reportedParticipationActions": 2,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Porto Franco",
-        "actions": 36
+        "actions": 36,
+        "municipalParticipations": 81,
+        "reportedParticipationActions": 2,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
-        "name": "Coroatá",
-        "actions": 36
+        "name": "Arari",
+        "actions": 36,
+        "municipalParticipations": 60,
+        "reportedParticipationActions": 2,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Miranda do Norte",
-        "actions": 36
+        "actions": 36,
+        "municipalParticipations": 11,
+        "reportedParticipationActions": 1,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 1
       },
       {
         "name": "Mirador",
-        "actions": 36
+        "actions": 36,
+        "municipalParticipations": 43,
+        "reportedParticipationActions": 2,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
+      },
+      {
+        "name": "Coroatá",
+        "actions": 35,
+        "municipalParticipations": 25,
+        "reportedParticipationActions": 1,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Urbano Santos",
-        "actions": 35
+        "actions": 35,
+        "municipalParticipations": 50,
+        "reportedParticipationActions": 1,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Araguanã",
-        "actions": 35
+        "actions": 35,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 35,
+        "unreportedQuantities": 0
       },
       {
         "name": "São Mateus do Maranhão",
-        "actions": 35
+        "actions": 35,
+        "municipalParticipations": 50,
+        "reportedParticipationActions": 1,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Zé Doca",
-        "actions": 35
+        "actions": 35,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 35,
+        "unreportedQuantities": 0
       },
       {
         "name": "Aldeias Altas",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Alto Alegre do Pindaré",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Amarante do Maranhão",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Anajatuba",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Apicum-Açu",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Arame",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Axixá",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Barreirinhas",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Bom Jardim",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Buriti",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Buriti Bravo",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Buriticupu",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Central do Maranhão",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Governador Eugênio Barros",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Graça Aranha",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Icatu",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Itinga do Maranhão",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Lago Verde",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Lago do Junco",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Lago dos Rodrigues",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Maracaçumé",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Montes Altos",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Olho d'Água das Cunhãs",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Olinda Nova do Maranhão",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Paraibano",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Parnarama",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Pedreiras",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Penalva",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Pindaré-Mirim",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Pio XII",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Presidente Juscelino",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Presidente Médici",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Ribeirãozinho do Maranhão",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Santa Filomena do Maranhão",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Santo Antônio dos Lopes",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Sucupira do Riachão",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "São Bernardo",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "São Francisco do Brejão",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "São Luís Gonzaga do Maranhão",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "São Roberto",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Timbiras",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Vargem Grande",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Vitorino Freire",
-        "actions": 34
+        "actions": 34,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 34,
+        "unreportedQuantities": 0
       },
       {
         "name": "Marajá do Sena",
-        "actions": 33
+        "actions": 33,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 33,
+        "unreportedQuantities": 0
       },
       {
         "name": "Vila Nova dos Martírios",
-        "actions": 33
+        "actions": 33,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 33,
+        "unreportedQuantities": 0
       },
       {
         "name": "Primeira Cruz",
-        "actions": 11
+        "actions": 11,
+        "municipalParticipations": 47,
+        "reportedParticipationActions": 1,
+        "sharedAudienceActions": 10,
+        "unreportedQuantities": 0
       },
       {
         "name": "Davinópolis",
-        "actions": 11
+        "actions": 11,
+        "municipalParticipations": 17,
+        "reportedParticipationActions": 1,
+        "sharedAudienceActions": 10,
+        "unreportedQuantities": 0
       },
       {
         "name": "Poção de Pedras",
-        "actions": 10
+        "actions": 10,
+        "municipalParticipations": 30,
+        "reportedParticipationActions": 1,
+        "sharedAudienceActions": 9,
+        "unreportedQuantities": 0
       },
       {
         "name": "Santa Quitéria do Maranhão",
-        "actions": 10
+        "actions": 10,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 10,
+        "unreportedQuantities": 0
       },
       {
         "name": "Tutóia",
-        "actions": 10
+        "actions": 10,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 10,
+        "unreportedQuantities": 0
       },
       {
         "name": "Araioses",
-        "actions": 10
+        "actions": 10,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 10,
+        "unreportedQuantities": 0
       },
       {
         "name": "Carolina",
-        "actions": 10
+        "actions": 10,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 10,
+        "unreportedQuantities": 0
       },
       {
         "name": "Dom Pedro",
-        "actions": 10
+        "actions": 10,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 10,
+        "unreportedQuantities": 0
       },
       {
         "name": "Guimarães",
-        "actions": 10
+        "actions": 10,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 10,
+        "unreportedQuantities": 0
       },
       {
         "name": "Matinha",
-        "actions": 10
+        "actions": 10,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 10,
+        "unreportedQuantities": 0
       },
       {
         "name": "Riachão",
-        "actions": 10
+        "actions": 10,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 10,
+        "unreportedQuantities": 0
       },
       {
         "name": "São José dos Basílios",
-        "actions": 10
+        "actions": 10,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 10,
+        "unreportedQuantities": 0
       },
       {
         "name": "Santana do Maranhão",
-        "actions": 9
+        "actions": 9,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 9,
+        "unreportedQuantities": 0
       },
       {
         "name": "São Domingos do Azeitão",
-        "actions": 8
+        "actions": 8,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 8,
+        "unreportedQuantities": 0
       },
       {
         "name": "Nina Rodrigues",
-        "actions": 7
+        "actions": 6,
+        "municipalParticipations": 142,
+        "reportedParticipationActions": 4,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Cidelândia",
-        "actions": 5
-      },
-      {
-        "name": "Peri Mirim",
-        "actions": 4
-      },
-      {
-        "name": "Santa Helena",
-        "actions": 4
+        "actions": 5,
+        "municipalParticipations": 25,
+        "reportedParticipationActions": 3,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Esperantinópolis",
-        "actions": 3
+        "actions": 3,
+        "municipalParticipations": 128,
+        "reportedParticipationActions": 1,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
+      },
+      {
+        "name": "Peri Mirim",
+        "actions": 3,
+        "municipalParticipations": 30,
+        "reportedParticipationActions": 1,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
+      },
+      {
+        "name": "Santa Helena",
+        "actions": 3,
+        "municipalParticipations": 10,
+        "reportedParticipationActions": 1,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Lajeado Novo",
-        "actions": 3
+        "actions": 3,
+        "municipalParticipations": 34,
+        "reportedParticipationActions": 2,
+        "sharedAudienceActions": 1,
+        "unreportedQuantities": 0
       },
       {
         "name": "Joselândia",
-        "actions": 3
+        "actions": 3,
+        "municipalParticipations": 100,
+        "reportedParticipationActions": 1,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Alcântara",
-        "actions": 3
+        "actions": 3,
+        "municipalParticipations": 15,
+        "reportedParticipationActions": 1,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Bom Jesus das Selvas",
-        "actions": 3
+        "actions": 3,
+        "municipalParticipations": 30,
+        "reportedParticipationActions": 2,
+        "sharedAudienceActions": 1,
+        "unreportedQuantities": 0
       },
       {
         "name": "Sítio Novo",
-        "actions": 3
+        "actions": 3,
+        "municipalParticipations": 70,
+        "reportedParticipationActions": 1,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Bequimão",
-        "actions": 3
+        "actions": 3,
+        "municipalParticipations": 12,
+        "reportedParticipationActions": 1,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Alto Parnaíba",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 100,
+        "reportedParticipationActions": 1,
+        "sharedAudienceActions": 1,
+        "unreportedQuantities": 0
       },
       {
         "name": "Belágua",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 100,
+        "reportedParticipationActions": 1,
+        "sharedAudienceActions": 1,
+        "unreportedQuantities": 0
       },
       {
         "name": "Tufilândia",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 100,
+        "reportedParticipationActions": 1,
+        "sharedAudienceActions": 1,
+        "unreportedQuantities": 0
       },
       {
         "name": "Governador Luiz Rocha",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 300,
+        "reportedParticipationActions": 1,
+        "sharedAudienceActions": 1,
+        "unreportedQuantities": 0
       },
       {
         "name": "Afonso Cunha",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Alto Alegre do Maranhão",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Amapá do Maranhão",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Bacuri",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Bela Vista do Maranhão",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Benedito Leite",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Bernardo do Mearim",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Bom Lugar",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Brejo de Areia",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Buritirana",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Cachoeira Grande",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Cajari",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Cantanhede",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Capinzal do Norte",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Cedral",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Centro Novo do Maranhão",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Conceição do Lago-Açu",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Cândido Mendes",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Duque Bacelar",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Fernando Falcão",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Fortaleza dos Nogueiras",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Godofredo Viana",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Governador Newton Bello",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Governador Nunes Freire",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Igarapé Grande",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Igarapé do Meio",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Jatobá",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Lago da Pedra",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Lagoa do Mato",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Lima Campos",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Loreto",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Luís Domingues",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Magalhães de Almeida",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Maranhãozinho",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Mata Roma",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Matões",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Matões do Norte",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Milagres do Maranhão",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Mirinzal",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Monção",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Nova Colinas",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Nova Iorque",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Passagem Franca",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Pastos Bons",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Paulino Neves",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Paulo Ramos",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Pedro do Rosário",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Peritoró",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Porto Rico do Maranhão",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Presidente Vargas",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Santo Amaro do Maranhão",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Satubinha",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Sucupira do Norte",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "São Benedito do Rio Preto",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "São Bento",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "São João do Paraíso",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "São João do Soter",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Trizidela do Vale",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Turiaçu",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Turilândia",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Água Doce do Maranhão",
-        "actions": 2
+        "actions": 2,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 2,
+        "unreportedQuantities": 0
       },
       {
         "name": "Ribamar Fiquene",
-        "actions": 1
+        "actions": 1,
+        "municipalParticipations": 24,
+        "reportedParticipationActions": 1,
+        "sharedAudienceActions": 0,
+        "unreportedQuantities": 0
       },
       {
         "name": "Altamira do Maranhão",
-        "actions": 1
+        "actions": 1,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 1,
+        "unreportedQuantities": 0
       },
       {
         "name": "Boa Vista do Gurupi",
-        "actions": 1
+        "actions": 1,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 1,
+        "unreportedQuantities": 0
       },
       {
         "name": "Feira Nova do Maranhão",
-        "actions": 1
+        "actions": 1,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 1,
+        "unreportedQuantities": 0
       },
       {
         "name": "Formosa da Serra Negra",
-        "actions": 1
+        "actions": 1,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 1,
+        "unreportedQuantities": 0
       },
       {
         "name": "Itaipava do Grajaú",
-        "actions": 1
+        "actions": 1,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 1,
+        "unreportedQuantities": 0
       },
       {
         "name": "Jenipapo dos Vieiras",
-        "actions": 1
+        "actions": 1,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 1,
+        "unreportedQuantities": 0
       },
       {
         "name": "Presidente Sarney",
-        "actions": 1
+        "actions": 1,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 1,
+        "unreportedQuantities": 0
       },
       {
         "name": "Sambaíba",
-        "actions": 1
+        "actions": 1,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 1,
+        "unreportedQuantities": 0
       },
       {
         "name": "Serrano do Maranhão",
-        "actions": 1
+        "actions": 1,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 1,
+        "unreportedQuantities": 0
       },
       {
         "name": "São João do Carú",
-        "actions": 1
+        "actions": 1,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 1,
+        "unreportedQuantities": 0
       },
       {
         "name": "São Pedro da Água Branca",
-        "actions": 1
+        "actions": 1,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 1,
+        "unreportedQuantities": 0
       },
       {
         "name": "São Raimundo do Doca Bezerra",
-        "actions": 1
+        "actions": 1,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 1,
+        "unreportedQuantities": 0
       },
       {
         "name": "Cajapió",
-        "actions": 1
+        "actions": 1,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 1,
+        "unreportedQuantities": 0
       },
       {
         "name": "Fortuna",
-        "actions": 1
+        "actions": 1,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 1,
+        "unreportedQuantities": 0
       },
       {
         "name": "Lagoa Grande do Maranhão",
-        "actions": 1
+        "actions": 1,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 1,
+        "unreportedQuantities": 0
       },
       {
         "name": "São Pedro dos Crentes",
-        "actions": 1
+        "actions": 1,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 1,
+        "unreportedQuantities": 0
+      },
+      {
+        "name": "Centro do Guilherme",
+        "actions": 1,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 0,
+        "unreportedQuantities": 1
+      },
+      {
+        "name": "Tasso Fragoso",
+        "actions": 1,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 0,
+        "unreportedQuantities": 1
+      },
+      {
+        "name": "Senador Alexandre Costa",
+        "actions": 1,
+        "municipalParticipations": 0,
+        "reportedParticipationActions": 0,
+        "sharedAudienceActions": 0,
+        "unreportedQuantities": 1
       }
     ],
+    "undatedActions": 3,
     "actionTypes": [
       {
         "label": "Oficinas e aulas",
@@ -3304,7 +4186,7 @@
       },
       {
         "label": "Divulgação",
-        "value": 70,
+        "value": 50,
         "training": false
       },
       {
@@ -3334,7 +4216,7 @@
       },
       {
         "label": "Implantação de Estação Tech",
-        "value": 8,
+        "value": 11,
         "training": false
       },
       {
@@ -3353,7 +4235,7 @@
   "educationGroups": {
     "robotics": {
       "actions": 119,
-      "directImpacts": 2771,
+      "directImpacts": 2131,
       "municipalities": 11,
       "unreportedQuantities": 2,
       "annual": [
@@ -3365,7 +4247,7 @@
         {
           "year": "2024",
           "actions": 49,
-          "directImpacts": 1261
+          "directImpacts": 621
         },
         {
           "year": "2025",

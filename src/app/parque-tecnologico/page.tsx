@@ -9,12 +9,12 @@ import {
   Handshake,
   Landmark,
   MapPin,
-  Network,
   Rocket,
 } from "lucide-react";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
 import { ParqueTimeline } from "@/components/parque-timeline";
+import { ParkResidents } from "@/components/park-residents";
 import { SectionLabel } from "@/components/ui";
 import { parqueTecnologico as park } from "@/content/parque";
 import { PhotoGallery } from "@/components/photo-gallery";
@@ -62,8 +62,8 @@ export default function ParqueTecnologicoPage() {
                     Explore a trajetória
                     <ArrowDown size={17} aria-hidden="true" />
                   </a>
-                  <a className="text-link" href="#projeto">
-                    Conheça o projeto
+                  <a className="text-link" href="#ambientes-parque">
+                    Conheça os ambientes
                     <ArrowUpRight size={17} aria-hidden="true" />
                   </a>
                 </div>
@@ -77,13 +77,7 @@ export default function ParqueTecnologicoPage() {
                   preload
                 />
                 <figcaption>
-                  <span className="ptra-photo-mark">
-                    <Network size={22} aria-hidden="true" />
-                  </span>
-                  <span>
-                    Ciência que conecta.
-                    <strong>Inovação que transforma.</strong>
-                  </span>
+                  Ciência que conecta. Inovação que transforma.
                 </figcaption>
               </figure>
             </div>
@@ -97,6 +91,8 @@ export default function ParqueTecnologicoPage() {
           </div>
         </section>
 
+        <ParkResidents />
+
         <section
           className="ptra-trajectory"
           id="trajetoria"
@@ -106,7 +102,7 @@ export default function ParqueTecnologicoPage() {
             <div className="ptra-section-heading">
               <div>
                 <SectionLabel>NOSSA TRAJETÓRIA</SectionLabel>
-                <h2 id="ptra-trajectory-title">Cada marco, um novo avanço.</h2>
+                <h2 id="ptra-trajectory-title">Cada marco, um novo avanço</h2>
               </div>
               <p>
                 Da criação do Parque à execução do convênio FINEP. Explore os
@@ -127,7 +123,7 @@ export default function ParqueTecnologicoPage() {
             <div className="ptra-section-heading">
               <div>
                 <SectionLabel>ESTRUTURA DE FINANCIAMENTO</SectionLabel>
-                <h2 id="ptra-project-title">Investimento para ir além.</h2>
+                <h2 id="ptra-project-title">Investimento para ir além</h2>
               </div>
               <p>
                 Recursos do FNDCT/Finep e do Governo do Maranhão para fortalecer
@@ -199,7 +195,7 @@ export default function ParqueTecnologicoPage() {
             <div className="ptra-section-heading">
               <div>
                 <SectionLabel>HORIZONTE 2026–2030</SectionLabel>
-                <h2 id="ptra-goals-title">O futuro que queremos construir.</h2>
+                <h2 id="ptra-goals-title">O futuro que queremos construir</h2>
               </div>
               <p>
                 Metas estratégicas para ampliar oportunidades, atrair negócios e
@@ -228,33 +224,16 @@ export default function ParqueTecnologicoPage() {
             <div className="ptra-ecosystem-grid">
               <div className="ptra-ecosystem-copy">
                 <SectionLabel>ECOSSISTEMA DE INOVAÇÃO</SectionLabel>
-                <h2 id="ptra-ecosystem-title">Conexões que ocupam a cidade.</h2>
+                <h2 id="ptra-ecosystem-title">Conexões que ocupam a cidade</h2>
                 <p>
                   O Centro Histórico de São Luís reúne ambientes de pesquisa,
                   educação, empreendedorismo e inovação. Conheça as instituições
                   e os espaços apresentados no mapa do Parque.
                 </p>
-                <ul
-                  className="ptra-partners"
-                  aria-label="Instituições e ambientes apresentados no ecossistema"
-                >
-                  {park.partners.map((partner) => (
-                    <li key={partner}>
-                      {partner === "Locomotiva Hub" ? (
-                        <Link href="/locomotiva-hub">
-                          {partner}
-                          <ArrowUpRight size={13} aria-hidden="true" />
-                        </Link>
-                      ) : (
-                        <span>{partner}</span>
-                      )}
-                    </li>
-                  ))}
-                </ul>
-                <Link href="/locomotiva-hub" className="text-link">
-                  Conheça a Locomotiva Hub
-                  <ArrowUpRight size={17} aria-hidden="true" />
-                </Link>
+                <div className="ptra-ecosystem-links">
+                  <Link href="#ambientes-parque" className="text-link">Ambientes do Parque<ArrowUpRight size={17} aria-hidden="true" /></Link>
+                  <Link href="#residentes-parque" className="text-link">Empresas e instituições residentes<ArrowUpRight size={17} aria-hidden="true" /></Link>
+                </div>
               </div>
               <figure className="ptra-map">
                 <div className="ptra-map-image">

@@ -27,7 +27,7 @@ import { galleries } from "@/content/galleries";
 import "@/styles/locomotiva-impact.css";
 
 export const metadata: Metadata = {
-  title: "Locomotiva HUB | Resultados e impacto | Inova Maranhão",
+  title: "Locomotiva Hub | Resultados e impacto | Inova Maranhão",
   description:
     "Entre 2023 e 2026, a Locomotiva Hub alcançou 16.200 pessoas e realizou mais de 630 ações. Conheça resultados anuais, oficinas, conquistas e espaços gratuitos de inovação em São Luís.",
 };
@@ -50,7 +50,7 @@ export default function LocomotivaHubPage() {
               <div className="hub-hero-copy">
                 <SectionLabel>INOVA MARANHÃO · SÃO LUÍS</SectionLabel>
                 <h1 id="page-title" className="hub-logo-title">
-                  <span className="sr-only">Locomotiva HUB</span>
+                  <span className="sr-only">Locomotiva Hub</span>
                   <OfficialMark
                     asset={officialBrands.locomotiva}
                     decorative
@@ -203,7 +203,7 @@ export default function LocomotivaHubPage() {
                       className="hub-contact-link"
                       target="_blank"
                       rel="noopener noreferrer"
-                      aria-label="Como chegar à Locomotiva HUB (abre em nova aba)"
+                      aria-label="Como chegar à Locomotiva Hub (abre em nova aba)"
                     >
                       Como chegar
                       <ArrowUpRight aria-hidden="true" size={15} />

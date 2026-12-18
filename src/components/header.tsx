@@ -68,6 +68,7 @@ export function Header() {
   function isCurrent(href: string) {
     if (href === "/#inicio") return pathname === "/" && !hash.startsWith("#eixo");
     if (href === "/#eixos") return pathname?.startsWith("/eixos/") || (pathname === "/" && hash.startsWith("#eixo"));
+    if (href === "/ambientes-de-inovacao") return ["/ambientes-de-inovacao", "/estacoes-tech", "/locomotiva-hub", "/casarao-tech"].includes(pathname);
     return pathname === href;
   }
 

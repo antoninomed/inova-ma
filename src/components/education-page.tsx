@@ -1,69 +1,115 @@
+import type React from "react";
 import Image from "next/image";
 import {
   ArrowDown,
   ArrowUpRight,
-  BookOpen,
-  CalendarDays,
-  MapPin,
-  ShieldCheck,
 } from "lucide-react";
 import { education } from "@/content/educacao";
 import { officialBrands } from "@/content/brands";
 import { EducationActivities } from "./education-activities";
 import { Footer } from "./footer";
 import { Header } from "./header";
-import { OfficialMark } from "./official-mark";
+import { AxisMark, OfficialMark } from "./official-mark";
 import { SectionLabel } from "./ui";
 import { PhotoGallery } from "./photo-gallery";
-import { RegionalAxisContribution } from "./regional-results";
 import { galleries } from "@/content/galleries";
 import { getActionPhotos } from "@/content/action-photos";
+import { AxisPulse } from "./axis-pulse";
+import datasecti from "@/content/datasecti.json";
 import "@/styles/education-page.css";
 
-const number = new Intl.NumberFormat("pt-BR");
 const heroPhoto = getActionPhotos("educacao")[0];
-const annualMaximum = Math.max(...education.annual.map((year) => year.actions));
-const programMaximum = Math.max(
-  ...education.actionBreakdown.map((program) => program.value),
-);
-const metrics = [
-  {
-    value: education.totals.people,
-    label: "Participações nas ações",
-  },
-  {
-    value: education.totals.actions,
-    label: "Ações executadas",
-  },
-  {
-    value: education.totals.municipalities,
-    label: "Municípios",
-  },
-  {
-    value: education.totals.workshops,
-    label: "Oficinas realizadas",
-  },
+const groups = datasecti.educationGroups;
+// Mosaico por programa: o restante das ações do eixo entra em "Outras ações".
+const programMix = [
+  { label: "Robótica e protótipos", value: groups.robotics.actions },
+  { label: "Jogos e impressão 3D", value: groups.games3d.actions },
+  { label: "Projetos nas escolas", value: groups.maratoninha.actions + groups.inovaGalera.actions },
 ];
+programMix.push({
+  label: "Outras ações",
+  value: education.totals.actions - programMix.reduce((sum, item) => sum + item.value, 0),
+});
+programMix.sort((a, b) => b.value - a.value);
+const { maratoninha, galera } = education.programZones;
+const findProject = (id: string) => education.projects.find((project) => project.id === id)!;
+const maratoninhaProject = findProject("maratoninha-maker") as Extract<(typeof education.projects)[number], { levels: readonly string[] }>;
+const galeraProject = findProject("inova-galera");
+
+type ProgramPanelData = {
+  headline: { value: string; label: string };
+  facts: readonly { value: string; label: string }[];
+  trackTitle: string;
+  track: readonly string[];
+  timelineTitle: string;
+  actions: readonly { date: string; kind: string; title: string; place: string; audience: string; people: number }[];
+  note?: string;
+};
+
+const months = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
+const integer = new Intl.NumberFormat("pt-BR");
+
+/** Painel do programa: resumo com trilha e linha do tempo das ações, com barras proporcionais ao público. */
+function ProgramPanel({ panel, id }: { panel: ProgramPanelData; id: string }) {
+  const peak = Math.max(...panel.actions.map((action) => action.people));
+  const total = panel.actions.reduce((sum, action) => sum + action.people, 0);
+  return (
+    <div className="edu-panel">
+      <div className="edu-panel-summary">
+        <p className="edu-panel-big"><strong>{panel.headline.value}</strong><span>{panel.headline.label}</span></p>
+        <dl className="edu-panel-facts">
+          {panel.facts.map((fact) => <div key={fact.label}><dt>{fact.label}</dt><dd>{fact.value}</dd></div>)}
+        </dl>
+        <div className={`edu-panel-track${panel.track.length <= 3 ? " is-vertical" : ""}`}>
+          <h3 id={`${id}-track`}>{panel.trackTitle}</h3>
+          <ol aria-labelledby={`${id}-track`} style={{ "--steps": panel.track.length } as React.CSSProperties}>
+            {panel.track.map((step, index) => <li key={step}><span aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>{step}</li>)}
+          </ol>
+        </div>
+      </div>
+      <div className="edu-panel-timeline">
+        <div className="edu-panel-head">
+          <h3 id={`${id}-timeline`}>{panel.timelineTitle}</h3>
+          <span>{panel.actions.length} ações · {integer.format(total)} participações</span>
+        </div>
+        <ol aria-labelledby={`${id}-timeline`}>
+          {panel.actions.map((action) => {
+            const [year, month, day] = action.date.split("-");
+            return (
+              <li key={action.date + action.title}>
+                <time dateTime={action.date}><b>{day}</b><span>{months[Number(month) - 1]} {year}</span></time>
+                <div className="edu-panel-info">
+                  <span className="edu-panel-tags"><span>{action.kind}</span><span>{action.audience}</span></span>
+                  <strong>{action.title}</strong>
+                  <span className="edu-panel-place">{action.place}</span>
+                </div>
+                <div className="edu-panel-value">
+                  <p><strong>{action.people}</strong> participações</p>
+                  <span className="edu-panel-bar" aria-hidden="true"><span style={{ width: `${action.people / peak * 100}%` }} /></span>
+                </div>
+              </li>
+            );
+          })}
+        </ol>
+        {panel.note && <p className="edu-panel-note">{panel.note}</p>}
+      </div>
+    </div>
+  );
+}
 
 export function EducationPage() {
   return (
     <>
       <Header />
-      <main id="conteudo" tabIndex={-1} className="edu-page">
-        <section className="edu-hero" aria-labelledby="page-title">
+      <main id="conteudo" tabIndex={-1} className="axis-page edu-page">
+        <section className="edu-hero axis-hero" aria-labelledby="page-title">
           <div className="container edu-hero-grid">
             <div className="edu-hero-copy">
-              <SectionLabel>EIXO EDUCAÇÃO · INOVA MARANHÃO</SectionLabel>
-              <OfficialMark
-                asset={officialBrands.educacaoCatalogo}
-                className="edu-hero-mark"
-                decorative
-                preload
-              />
-              <h1 id="page-title">
-                <span className="sr-only">Eixo Educação: </span>Aprender, criar
-                e transformar
-              </h1>
+              <div className="edu-hero-topline">
+                <SectionLabel>EIXO EDUCAÇÃO · INOVA MARANHÃO</SectionLabel>
+              </div>
+              <h1 id="page-title" className="axis-hero-title"><AxisMark axisId="educacao" className="axis-hero-icon" /><span>Educação</span></h1>
+              <p className="edu-hero-subtitle axis-hero-subtitle">Aprender, criar e transformar.</p>
               <div className="edu-hero-description">
                 {education.about.map((paragraph) => (
                   <p key={paragraph}>{paragraph}</p>
@@ -75,7 +121,7 @@ export function EducationPage() {
                   <ArrowDown size={18} aria-hidden="true" />
                 </a>
                 <a className="text-link" href="#projetos-educacao">
-                  Explore os projetos
+                  Conheça os programas
                   <ArrowUpRight size={17} aria-hidden="true" />
                 </a>
               </div>
@@ -90,170 +136,96 @@ export function EducationPage() {
                 preload
               />
               <figcaption>
-                <BookOpen size={15} aria-hidden="true" />
                 {heroPhoto.caption}
               </figcaption>
             </figure>
           </div>
         </section>
 
-        <section
-          id="resultados-educacao"
-          className="edu-results"
-          aria-labelledby="edu-results-title"
-        >
+        <nav className="edu-switch" id="projetos-educacao" aria-label="Programas do Eixo Educação">
           <div className="container">
-            <div className="edu-section-heading">
-              <div>
-                <SectionLabel>RESULTADOS · {education.period}</SectionLabel>
-                <h2 id="edu-results-title">
-                  Tecnologia com alcance e propósito
-                </h2>
-              </div>
-              <p>
-                O balanço do eixo reúne ações nas escolas, experiências de
-                criação e formação para estudantes e educadores.
-              </p>
+            <p className="edu-switch-title">Dois programas nas escolas, caminhos complementares</p>
+            <div className="edu-switch-grid">
+              <a href="#maratoninha-maker" className="edu-switch-card edu-zone-maratoninha">
+                <span className="edu-switch-index">{maratoninha.index} · {maratoninha.tagline}</span>
+                <OfficialMark asset={officialBrands.maratoninhaMaker} className="edu-switch-logo" />
+                <span className="edu-switch-text">{maratoninha.switchText}</span>
+                <span className="edu-switch-cta">Conheça a Maratoninha<ArrowDown size={16} aria-hidden="true" /></span>
+              </a>
+              <a href="#inova-galera" className="edu-switch-card edu-zone-galera">
+                <span className="edu-switch-index">{galera.index} · {galera.tagline}</span>
+                <OfficialMark asset={officialBrands.inovaGalera} className="edu-switch-logo" />
+                <span className="edu-switch-text">{galera.switchText}</span>
+                <span className="edu-switch-cta">Conheça o Inova, Galera!<ArrowDown size={16} aria-hidden="true" /></span>
+              </a>
             </div>
-            <div className="edu-metrics-panel">
-              <dl>
-                {metrics.map((metric) => (
-                  <div className="edu-metric" key={metric.label}>
-                    <dt>
-                      {metric.label}
+          </div>
+        </nav>
 
-                    </dt>
-                    <dd>{number.format(metric.value)}</dd>
+        <div className="edu-zone edu-zone-maratoninha">
+          <section id="maratoninha-maker" aria-labelledby="edu-maratoninha-title">
+            <div className="edu-zone-banner">
+              <div className="container">
+                <div className="edu-cover">
+                  <div className="edu-cover-meta"><span>{maratoninha.index}</span><span>{maratoninha.tagline}</span></div>
+                  <OfficialMark asset={officialBrands.maratoninhaMaker} className="edu-cover-logo" />
+                  <p className="edu-cover-fullname">{maratoninha.fullName}</p>
+                </div>
+                <div className="edu-zone-intro">
+                  <div className="edu-zone-copy">
+                    <SectionLabel>MARATONINHA MAKER · {maratoninhaProject.category.toLocaleUpperCase("pt-BR")}</SectionLabel>
+                    <h2 id="edu-maratoninha-title">{maratoninha.title}</h2>
+                    <p>{maratoninhaProject.description}</p>
                   </div>
-                ))}
-              </dl>
-
+                  <figure className="edu-zone-photo">
+                    <Image src={maratoninha.photo.src} alt={maratoninha.photo.alt} fill sizes="(max-width: 960px) calc(100vw - 40px), 560px" />
+                    <figcaption>{maratoninha.photo.caption}</figcaption>
+                  </figure>
+                </div>
+              </div>
             </div>
-            <div className="edu-breakdown-layout">
-              <figure className="edu-program-chart">
-                <figcaption>
-                  <h3>Ações por tipo</h3>
-
-                </figcaption>
-                <ol>
-                  {education.actionBreakdown.map((program) => (
-                    <li key={program.label}>
-                      <div className="edu-bar-label">
-                        <span>{program.label}</span>
-                        <strong>
-                          {program.value}
-                          <small>{program.unit}</small>
-                        </strong>
-                      </div>
-                      <div className="edu-horizontal-bar" aria-hidden="true">
-                        <span
-                          style={{
-                            width: `${(program.value / programMaximum) * 100}%`,
-                          }}
-                        />
-                      </div>
-                    </li>
+            <div className="edu-zone-body">
+              <div className="container">
+                <ProgramPanel panel={maratoninha.panel} id="edu-maratoninha" />
+                <ul className="edu-zone-gallery">
+                  {maratoninha.gallery.map((photo) => (
+                    <li key={photo.src}><Image src={photo.src} alt={photo.alt} fill sizes="(max-width: 760px) 50vw, 280px" /></li>
                   ))}
-                </ol>
-              </figure>
-              <div
-                className="edu-impact-groups"
-                aria-label="Alcance por conjunto de iniciativas"
-              >
-                {education.impactGroups.map((group) => (
-                  <article key={group.title}>
-                    <p className="edu-group-value">
-                      {number.format(group.value)}
-                      <span>{group.unit}</span>
-                    </p>
-                    <div>
-                      <h3>{group.title}</h3>
-                      <p>{group.description}</p>
-                    </div>
-                  </article>
-                ))}
+                </ul>
               </div>
             </div>
+          </section>
+        </div>
 
-          </div>
-        </section>
-
-        <section
-          id="projetos-educacao"
-          className="edu-projects"
-          aria-labelledby="edu-projects-title"
-        >
-          <div className="container">
-            <div className="edu-section-heading">
-              <div>
-                <SectionLabel>PROJETOS NAS ESCOLAS</SectionLabel>
-                <h2 id="edu-projects-title">Da ideia ao primeiro protótipo</h2>
+        <div className="edu-zone edu-zone-galera">
+          <section id="inova-galera" aria-labelledby="edu-galera-title">
+            <div className="edu-zone-banner">
+              <div className="container">
+                <div className="edu-cover">
+                  <div className="edu-cover-meta"><span>{galera.index}</span><span>{galera.tagline}</span></div>
+                  <OfficialMark asset={officialBrands.inovaGalera} className="edu-cover-logo" />
+                  <p className="edu-cover-fullname">{galera.fullName}</p>
+                </div>
+                <div className="edu-zone-intro">
+                  <div className="edu-zone-copy">
+                    <SectionLabel>INOVA, GALERA! · {galeraProject.category.toLocaleUpperCase("pt-BR")}</SectionLabel>
+                    <h2 id="edu-galera-title">{galera.title}</h2>
+                    <p>{galeraProject.description}</p>
+                  </div>
+                  <figure className="edu-zone-photo">
+                    <Image src={galera.photo.src} alt={galera.photo.alt} fill sizes="(max-width: 960px) calc(100vw - 40px), 560px" />
+                    <figcaption>{galera.photo.caption}</figcaption>
+                  </figure>
+                </div>
               </div>
-              <p>
-                Desafios de criação, competições estudantis e orientação sobre
-                autoria levam a inovação para a sala de aula.
-              </p>
             </div>
-            <div className="edu-project-grid">
-              {education.projects.map((project) => (
-                <article
-                  className="edu-project-card"
-                  key={project.id}
-                  aria-labelledby={`edu-project-${project.id}`}
-                >
-                  <div className="edu-project-logo">
-                    {project.brand ? (
-                      <OfficialMark
-                        asset={officialBrands[project.brand]}
-                        decorative
-                      />
-                    ) : (
-                      <span>PI nas Escolas</span>
-                    )}
-                  </div>
-                  {project.image ? (
-                    <div className="edu-project-image">
-                      <Image
-                        src={project.image}
-                        alt={project.alt}
-                        fill
-                        sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1100px) 50vw, 400px"
-                      />
-                    </div>
-                  ) : (
-                    <div className="edu-project-editorial">
-                      <ShieldCheck
-                        size={40}
-                        strokeWidth={1.3}
-                        aria-hidden="true"
-                      />
-                      <p>
-                        Reconhecer a autoria.
-                        <br />
-                        Proteger as criações.
-                      </p>
-                    </div>
-                  )}
-                  <div className="edu-project-body">
-                    <span className="small-label">{project.category}</span>
-                    <h3 id={`edu-project-${project.id}`}>{project.title}</h3>
-                    <p>{project.description}</p>
-                    {project.metrics.length > 0 && <dl className="edu-project-metrics">
-                      {project.metrics.map((metric) => (
-                        <div key={metric.label}>
-                          <dt>{metric.label}</dt>
-                          <dd>{metric.value}</dd>
-                        </div>
-                      ))}
-                    </dl>}
-
-                  </div>
-                </article>
-              ))}
+            <div className="edu-zone-body">
+              <div className="container">
+                <ProgramPanel panel={galera.panel} id="edu-galera" />
+              </div>
             </div>
-
-          </div>
-        </section>
+          </section>
+        </div>
 
         <section
           id="atividades-educacao"
@@ -266,126 +238,53 @@ export function EducationPage() {
                 <SectionLabel>APRENDIZAGEM NA PRÁTICA</SectionLabel>
                 <h2 id="edu-activities-title">O que acontece nas oficinas</h2>
               </div>
-              <p>
-                Da montagem de robôs à inteligência artificial na educação:
-                conheça as experiências de aprendizagem nas oficinas.
-              </p>
             </div>
             <EducationActivities />
-
-          </div>
-        </section>
-
-        <section
-          id="territorio-educacao"
-          className="edu-territory"
-          aria-labelledby="edu-territory-title"
-        >
-          <div className="container">
-            <div className="edu-section-heading">
-              <div>
-                <SectionLabel>EDUCAÇÃO NO MARANHÃO</SectionLabel>
-                <h2 id="edu-territory-title">Presença nos municípios</h2>
-              </div>
-              <p>
-                Entre 2023 e 2026, as atividades chegaram a {education.totals.municipalities} municípios. Conheça o alcance das ações em diferentes regiões do Maranhão.
-              </p>
-            </div>
-            <div className="edu-territory-grid">
-              <div className="edu-municipalities-panel">
-                <div className="edu-territory-stat">
-                  <MapPin size={21} aria-hidden="true" />
-                  <p>
-                    <strong>{education.totals.municipalities}</strong>municípios
-                    alcançados
-                  </p>
-                </div>
-                <h3>Ações nos municípios</h3>
-                <table>
-                  <thead>
-                    <tr>
-                      <th scope="col">Município</th>
-                      <th scope="col">Ações</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {education.municipalities.map((city) => (
-                      <tr key={city.name}>
-                        <th scope="row">{city.name}</th>
-                        <td>{city.actions}</td>
-                      </tr>
+            <div className="edu-featured-workshops">
+              {education.featuredWorkshops.map((workshop) => (
+                <article
+                  key={workshop.id}
+                  className="edu-featured-workshop"
+                  aria-labelledby={`edu-workshop-${workshop.id}`}
+                >
+                  <div className="edu-featured-copy">
+                    <span className="small-label">Oficina em destaque</span>
+                    <h3 id={`edu-workshop-${workshop.id}`}>{workshop.title}</h3>
+                    <p>{workshop.description}</p>
+                  </div>
+                  <ol className="edu-featured-steps">
+                    {workshop.steps.map((step, index) => (
+                      <li key={step.label}>
+                        <figure>
+                          <Image
+                            src={step.image}
+                            alt={step.alt}
+                            fill
+                            sizes="(max-width: 760px) 50vw, 260px"
+                          />
+                        </figure>
+                        <span>
+                          <b>{String(index + 1).padStart(2, "0")}</b>
+                          {step.label}
+                        </span>
+                      </li>
                     ))}
-                  </tbody>
-                </table>
-              </div>
-              <figure className="edu-annual-chart">
-                <figcaption>
-                  <h3>Ações por ano</h3>
-                  <p>{education.period} · Série anual do Eixo Educação</p>
-                </figcaption>
-                <ol>
-                  {education.annual.map((year) => (
-                    <li key={year.year}>
-                      <span className="edu-annual-value">
-                        {year.actions}
-                        <span className="sr-only"> ações em {year.year}</span>
-                      </span>
-                      <div className="edu-annual-track" aria-hidden="true">
-                        <span
-                          className={
-                            year.actions === annualMaximum
-                              ? "is-peak"
-                              : undefined
-                          }
-                          style={{
-                            height: `${(year.actions / annualMaximum) * 100}%`,
-                          }}
-                        />
-                      </div>
-                      <span className="edu-annual-year">{year.year}</span>
-                    </li>
-                  ))}
-                </ol>
-              </figure>
+                  </ol>
+                </article>
+              ))}
             </div>
 
           </div>
         </section>
 
-        <section className="edu-school-story" aria-labelledby="edu-story-title">
-          <div className="container edu-story-grid">
-            <div>
-              <SectionLabel>EM SALA DE AULA · SANTA LUZIA</SectionLabel>
-              <h2 id="edu-story-title">Do desafio de criação à robótica</h2>
-              <p className="edu-story-intro">
-                Em dois dias, duas escolas de Santa Luzia receberam atividades
-                do Inova Maranhão.
-              </p>
-              <div className="edu-ribamar-note">
-                <span className="small-label">SÃO JOSÉ DE RIBAMAR</span>
-                <p>A criação de jogos também faz parte das oficinas realizadas no município.</p>
-              </div>
-            </div>
-            <div>
-              <ol className="edu-story-timeline">
-                {education.schoolStory.map((event) => (
-                  <li key={event.dateTime}>
-                    <time dateTime={event.dateTime}>
-                      <CalendarDays size={15} aria-hidden="true" />
-                      {event.date}
-                    </time>
-                    <h3>{event.title}</h3>
-                    <p className="edu-story-school">{event.school}</p>
-                    <p>{event.description}</p>
-                  </li>
-                ))}
-              </ol>
+        <AxisPulse
+          id="resultados-educacao"
+          axisName="Eixo Educação"
+          stats={datasecti.axes.educacao}
+          period={datasecti.period}
+          formats={{ title: "Ações por programa", items: programMix }}
+        />
 
-            </div>
-          </div>
-        </section>
-
-        <div className="container"><RegionalAxisContribution axisId="educacao" /></div>
         <PhotoGallery gallery={galleries.educacao} id="galeria-educacao" />
 
       </main>

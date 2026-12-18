@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 124" role="img" aria-labelledby="t"><title id="t">Papo Tech Podcast</title>
+<path d="M150 14H30a12 12 0 0 0-12 12v58a12 12 0 0 0 12 12h4v14l16-14h10" fill="none" stroke="#e8642a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#e8642a"><circle cx="163" cy="14" r="4.5"/><circle cx="177" cy="14" r="4.5"/><circle cx="191" cy="14" r="4.5"/></g>
+<g fill="none" stroke="#ffffff" stroke-width="9" stroke-linejoin="miter">
+<path d="M36 82V34h26v24H36"/>
+<path d="M79 82V34h26v48M79 58h26"/>
+<path d="M122 82V34h26v24h-26"/>
+<path d="M165 34h26v44h-26Z"/>
+</g>
+<g fill="none" stroke="#e8642a" stroke-width="9" stroke-linejoin="miter">
+<path d="M212 34h26M225 34v48"/>
+<path d="M281 34h-26v44h26M255 56h20"/>
+<path d="M324 34h-26v44h26"/>
+<path d="M341 29.5v52.5M367 29.5v52.5M341 56h26"/>
+</g>
+<text x="371" y="108" text-anchor="end" fill="#e8642a" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="2">PODCAST</text>
+</svg>

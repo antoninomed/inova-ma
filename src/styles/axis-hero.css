@@ -1,0 +1,38 @@
+.axis-page .axis-hero {
+  --text: #d4d4c9;
+  color: var(--white);
+  background: var(--ink);
+  border-bottom-color: #ffffff1a;
+}
+.axis-hero .section-label {
+  color: var(--ink);
+  background: var(--yellow);
+}
+.axis-hero :focus-visible {
+  outline-color: var(--yellow);
+}
+.axis-hero .axis-hero-icon {
+  color: var(--white);
+  filter: none;
+}
+.axis-hero img.axis-hero-icon {
+  filter: brightness(0) invert(1);
+}
+.axis-page .axis-hero .axis-hero-subtitle {
+  color: var(--yellow);
+}
+.axis-hero figure > figcaption,
+.ptra-hero figure > figcaption {
+  position: absolute;
+  z-index: 1;
+  inset: auto 0 0;
+  display: block;
+  padding: 70px 24px 22px;
+  border-radius: 0;
+  color: var(--white);
+  background: linear-gradient(transparent, #14170fe0);
+  font-size: 12px;
+  font-weight: 650;
+  line-height: 1.6;
+  text-align: left;
+}

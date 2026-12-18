@@ -116,3 +116,33 @@ export const parqueTecnologico = {
     "Casarão Tech",
   ],
 } as const;
+
+// Composição e endereços do Parque Tecnológico Renato Archer.
+export const parkEnvironments = [
+  {
+    id: "locomotiva-hub",
+    name: "Locomotiva Hub",
+    description: "Coworking, formação e encontros para conectar pessoas à tecnologia e ao empreendedorismo.",
+    href: "/locomotiva-hub",
+    address: "Parque 15 de Novembro, 253 · Centro",
+    image: "/images/environments/locomotiva-hub.jpg",
+    alt: "Ambiente de coworking da Locomotiva Hub",
+  },
+  {
+    id: "casarao-tech",
+    name: "Casarão Tech Renato Archer",
+    description: "Hub público de inovação com laboratórios maker e kids, coworking e apoio a empreendedores.",
+    href: "/casarao-tech",
+    address: "Rua da Estrela · Centro",
+    image: "/images/casarao-tech/identidade.webp",
+    alt: "Painéis institucionais no interior do Casarão Tech Renato Archer",
+  },
+] as const;
+
+export const parkResidents = [
+  { name: "Agência Marandu", logo: "/brand/park-residents/marandu.png", address: "Largo do Carmo, 432 · Centro" },
+  { name: "Escola de Governo do Maranhão", logo: "/brand/park-residents/egma.png", address: "Rua da Estrela, 540 · Centro" },
+  { name: "Instituto de Estudos Sociais e Terapias Integrativas", logo: "/brand/park-residents/iesti.png", address: "Rua da Palma, 322 · Centro" },
+  { name: "EQT Lab", logo: "/brand/park-residents/eqt-lab.png", address: "Rua do Giz, 139 · Centro" },
+  { name: "Casarão SESI", logo: "/brand/park-residents/casarao-sesi.png", address: "Praça João Lisboa, 328 · Centro" },
+] as const;

@@ -23,19 +23,9 @@
 .regional-partner-card > strong { display: block; margin-top: 15px; font-size: 30px; font-weight: 800; line-height: 1.1; letter-spacing: -1px; }
 .regional-partner-card > strong > span { display: block; margin-top: 8px; color: var(--text); font-size: 11px; font-weight: 500; letter-spacing: 0; line-height: 1.6; }
 .regional-partner-card > p { margin-top: 8px; color: var(--text); font-size: 11px; line-height: 1.6; }
-.regional-axis-contribution { display: flex; align-items: center; justify-content: space-between; gap: 32px; padding: 28px 30px; margin-block: 28px; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--white); }
-.regional-axis-contribution .regional-eyebrow { color: var(--muted); }
-.regional-axis-contribution h3 { margin-top: 12px; font-size: 22px; letter-spacing: -.6px; }
-.regional-axis-contribution p { margin-top: 12px; color: var(--text); font-size: 12px; line-height: 1.8; }
-.regional-axis-contribution > dl { display: flex; flex-shrink: 0; gap: 30px; }
-.regional-axis-contribution > dl > div { display: flex; flex-direction: column; gap: 10px; }
-.regional-axis-contribution dt { color: var(--text); font-size: 11px; }
-.regional-axis-contribution dd { order: -1; margin: 0; font-size: 34px; font-weight: 800; line-height: 1.1; letter-spacing: -1px; }
-@media (max-width: 960px) { .regional-overview, .regional-partners { padding: 26px; } .regional-partners > div { gap: 10px; } .regional-partner-card { padding: 14px; } .regional-axis-contribution { gap: 24px; } .regional-axis-contribution > dl { gap: 22px; } }
+@media (max-width: 960px) { .regional-overview, .regional-partners { padding: 26px; } .regional-partners > div { gap: 10px; } .regional-partner-card { padding: 14px; } }
 @media (max-width: 760px) {
   .regional-panorama { grid-template-columns: 1fr; }
   .regional-overview, .regional-partners { padding: 24px; }
-  .regional-axis-contribution { align-items: flex-start; flex-direction: column; padding: 24px; gap: 24px; }
-  .regional-axis-contribution > dl { flex-wrap: wrap; }
 }
 @media (max-width: 380px) { .regional-overview, .regional-partners { padding: 20px; } .regional-partners > div { grid-template-columns: 1fr; } .regional-partner-card h4 { min-height: 0; } }

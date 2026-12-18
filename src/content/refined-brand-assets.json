@@ -117,6 +117,12 @@
     "src": "/brand/refined/startupsIcon.png",
     "width": 140,
     "height": 160,
-    "alt": "Ícone do eixo Startup"
+    "alt": "Ícone do eixo Startups"
+  },
+  "ecossistemaIcon": {
+    "src": "/brand/refined/ecossistemaIcon.svg",
+    "width": 348,
+    "height": 454,
+    "alt": "Ícone do eixo Ecossistema"
   }
 }

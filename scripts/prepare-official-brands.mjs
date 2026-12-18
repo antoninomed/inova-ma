@@ -1,7 +1,7 @@
 import sharp from "sharp";
 import { mkdir, writeFile } from "node:fs/promises";
 
-// Recortes da faixa oficial enviada pelo usuário. Não há geração, vetorização
+// Recortes da faixa oficial de marcas. Não há geração, vetorização
 // ou redesenho: apenas recorte e remoção do fundo azul uniforme.
 const directory = "public/brand/official";
 const source = `${directory}/source-marks.png`;
@@ -110,7 +110,7 @@ await writeFile(
   `${directory}/provenance.json`,
   JSON.stringify(
     {
-      source: "Faixa de marcas oficiais fornecida pelo usuário em 16/12/2026",
+      source: "Faixa de marcas oficiais da SECTI",
       sourceFile: "source-marks.png",
       background,
       operations: [

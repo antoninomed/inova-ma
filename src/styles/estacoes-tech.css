@@ -1,4 +1,4 @@
-.stations-hero { padding-block: 58px 64px; color: var(--white); background: var(--ink); }
+.stations-hero { padding-block: 48px 60px; color: var(--white); background: var(--ink); }
 .stations-hero .section-label { color: var(--ink); background: var(--yellow); }
 .stations-hero :focus-visible { outline-color: var(--yellow); }
 .stations-hero .text-link { color: var(--white); }
@@ -51,7 +51,7 @@
 .stations-document-panel > div > svg { flex-shrink: 0; }
 .stations-document-panel h2 { font-size: 18px; }
 .stations-document-panel p { margin-top: 10px; color: var(--text); font-size: 12px; }
-.stations-document-panel .button { flex-shrink: 0; gap: 18px; font-size: 12px; }
+.stations-document-panel .button { flex-shrink: 0; gap: 14px; font-size: 12px; }
 @media (max-width: 960px) {
   .stations-hero-grid { gap: 32px; }
   .stations-hero-photo { min-height: 480px; }

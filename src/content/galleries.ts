@@ -1,5 +1,6 @@
 import type { GalleryCollection, GalleryPhoto } from "./gallery-types";
 import { actionPhotos } from "./action-photos";
+import { startupsGalleryPhotos } from "./startups";
 
 const educationSource = "/documents/catalogo-secti-eixo-educacao-2023-2026.pdf";
 const hubSource = "/documents/acoes-secti-locomotiva-dez-2026.pdf";
@@ -22,7 +23,12 @@ export const galleries: Record<string, GalleryCollection> = {
   ecossistema: {
     title: "Conexões e espaços da rede",
     description: "Encontros e ambientes para compartilhar conhecimento e aproximar pessoas da inovação.",
-    photos: [hubTraining, hubCoworking,
+    photos: [
+      { src: "/images/ecossistema/papotech-marandu-1.webp", alt: "Convidado sorri durante gravação do Papotech, com painel do Eixo Ecossistema e marca da Marandu ao fundo", caption: "Papotech: Eixo Ecossistema", sourceLabel: "Acervo SECTI", sourceUrl: "/eixos/ecossistema" },
+      { src: "/images/ecossistema/papotech-marandu-2.webp", alt: "Dois participantes conversam no estúdio do Papotech, ao lado de painel com os parceiros UEMA e Marandu", caption: "Papotech com a Marandu, Agência UEMA de Inovação", sourceLabel: "Acervo SECTI", sourceUrl: "/eixos/ecossistema" },
+      { src: "/images/ecossistema/encontro-arquibancada.webp", alt: "Facilitadora conversa com jovens sentados em uma arquibancada de madeira durante encontro do ecossistema", caption: "Encontro com a comunidade de inovação", sourceLabel: "Acervo SECTI", sourceUrl: "/eixos/ecossistema" },
+      { src: "/images/ecossistema/oficina-ideacao.webp", alt: "Facilitadora apresenta atividade de ideação para uma sala cheia de participantes", caption: "Oficina de ideação", sourceLabel: "Acervo SECTI", sourceUrl: "/eixos/ecossistema" },
+      hubTraining, hubCoworking,
       { src: "/images/locomotiva/espaco-multiuso.webp", alt: "Espaço multiuso da Locomotiva Hub", caption: "Espaço Multiuso da Locomotiva Hub", sourceLabel: "Inova Maranhão", sourceUrl: hubWebsite },
     ],
   },
@@ -32,6 +38,10 @@ export const galleries: Record<string, GalleryCollection> = {
     photos: [
       { src: "/images/educacao/inova-galera.webp", alt: "Estudantes e equipe reunidos em uma escola durante o Inova, Galera!", caption: "Inova, Galera!: projetos nas escolas", sourceLabel: "Catálogo SECTI", sourceUrl: `${educationSource}#page=3` },
       { src: "/images/educacao/maratoninha-oficina.webp", alt: "Estudantes montando circuitos e acompanhando um projeto no computador", caption: "Maratoninha Maker: criação de protótipos", sourceLabel: "Catálogo SECTI", sourceUrl: `${educationSource}#page=3` },
+      { src: "/images/educacao/estudio-jogos-locomotiva.webp", alt: "Palestrante apresenta um estúdio de jogos maranhense na Locomotiva Hub", caption: "Estúdio de jogos maranhense na Locomotiva Hub", sourceLabel: "Catálogo SECTI 2023–2026", sourceUrl: `${educationSource}#page=1` },
+      { src: "/images/educacao/maratoninha-certificados.webp", alt: "Estudantes de uma escola pública exibem certificados da Maratoninha Maker", caption: "Maratoninha Maker: turma certificada", sourceLabel: "Catálogo SECTI 2023–2026", sourceUrl: `${educationSource}#page=7` },
+      { src: "/images/educacao/maratoninha-turma.webp", alt: "Estudantes e equipe da Maratoninha Maker reunidos em torno de uma mesa", caption: "Maratoninha Maker: encontro com estudantes", sourceLabel: "Catálogo SECTI 2023–2026", sourceUrl: `${educationSource}#page=7` },
+      { src: "/images/educacao/maratoninha-encontro.webp", alt: "Participantes da Maratoninha Maker reunidos para foto em um espaço de inovação", caption: "Maratoninha Maker: turma reunida", sourceLabel: "Catálogo SECTI 2023–2026", sourceUrl: `${educationSource}#page=7` },
       { src: "/images/educacao/maratoninha-acervo.webp", alt: "Dois participantes acompanhando uma atividade da Maratoninha Maker no notebook", caption: "Maratoninha Maker: fotografia de arquivo", sourceLabel: "Acervo SECTI", sourceUrl: `${educationSource}#page=1` },
     ],
   },
@@ -46,28 +56,33 @@ export const galleries: Record<string, GalleryCollection> = {
     description: "Capacitações, mentorias e encontros do Centelha e do Luminus no Maranhão.",
     photos: [
       { src: "/images/ecossistema/luminus-encontro-1.webp", alt: "Participantes de um encontro do Projeto Luminus reunidos em uma instituição de ensino", caption: "Luminus UEMASUL: encontro de participantes", sourceLabel: "Inova Maranhão · Acervo Luminus", sourceUrl: luminusSource },
-      { src: "/images/ecossistema/luminus-encontro-2.webp", alt: "Mesa de apresentação de uma atividade do Luminus, com participantes e projeção sobre inovação", caption: "Luminus UEMASUL: apresentação do programa", sourceLabel: "Inova Maranhão · Acervo Luminus", sourceUrl: luminusSource },
       { src: "/images/ecossistema/centelha-capacitacao.webp", alt: "Participantes em uma capacitação da primeira edição do Centelha no Maranhão", caption: "Centelha 1: capacitação", sourceLabel: "Inova Maranhão", sourceUrl: centelhaSource },
-      { src: "/images/ecossistema/centelha-agrobalsas.webp", alt: "Representantes de startups na AgroBalsas em registro da primeira edição do Centelha", caption: "Centelha 1: startups na AgroBalsas", sourceLabel: "Inova Maranhão", sourceUrl: centelhaSource },
       { src: "/images/ecossistema/centelha-mentoria.webp", alt: "Empreendedores reunidos com notebooks em uma mentoria coletiva do Centelha 1", caption: "Centelha 1: mentoria coletiva", sourceLabel: "Inova Maranhão", sourceUrl: centelhaSource },
       { src: "/images/universidades/centelha2-bacabal.webp", alt: "Participantes em uma apresentação do Centelha 2 no IFMA em Bacabal", caption: "Centelha 2: divulgação no IFMA Bacabal", sourceLabel: "Inova Maranhão", sourceUrl: "https://www.inova.ma.gov.br/centelha-2" },
       { src: "/images/universidades/centelha2-undb.webp", alt: "Participantes em auditório da UNDB durante a divulgação do Centelha 2", caption: "Centelha 2: encontro na UNDB", sourceLabel: "Inova Maranhão", sourceUrl: "https://www.inova.ma.gov.br/centelha-2" },
       { src: "/images/universidades/centelha2-acailandia.webp", alt: "Apresentação do Centelha 2 na UEMASUL em Açailândia", caption: "Centelha 2: UEMASUL Açailândia", sourceLabel: "Inova Maranhão", sourceUrl: "https://www.inova.ma.gov.br/centelha-2" },
     ],
   },
+  // Eixo Startups: apenas fotos do catálogo do eixo, sem as fotos de ações do DATASECTI.
   startups: {
-    title: "Startups em movimento",
-    description: "Capacitação, mentoria e conexões do Programa Centelha 1.",
-    photos: [
-      { src: "/images/ecossistema/centelha-capacitacao.webp", alt: "Participantes acompanhando uma apresentação durante uma capacitação do Centelha 1", caption: "Capacitação do Centelha 1", sourceLabel: "Inova Maranhão · Acervo Centelha", sourceUrl: centelhaSource },
-      { src: "/images/ecossistema/centelha-agrobalsas.webp", alt: "Representantes de startups participantes da AgroBalsas, em registro do Centelha 1", caption: "Startups na AgroBalsas", sourceLabel: "Inova Maranhão · Acervo Centelha", sourceUrl: centelhaSource },
-      { src: "/images/ecossistema/centelha-mentoria.webp", alt: "Participantes reunidos com notebooks em uma mentoria coletiva presencial", caption: "Mentoria coletiva presencial do Centelha 1", sourceLabel: "Inova Maranhão · Acervo Centelha", sourceUrl: centelhaSource },
-    ],
+    title: "Trilhas, PISIM e hackathons",
+    description: "Formação, incubação e desafios de inovação que aproximam jovens e empreendedores do mercado.",
+    photos: startupsGalleryPhotos,
   },
   social: {
     title: "Inclusão digital em imagens",
     description: "A rede Estação Tech aproxima as comunidades da tecnologia e do conhecimento.",
-    photos: [stationFacade, stationLab, bequimao, passagem],
+    photos: [
+      ...[
+        { src: "/images/social/caravana-equipe.webp", alt: "Equipe da SECTI em frente ao banner da Caravana Maranhão Quilombola", caption: "Caravana Maranhão Quilombola" },
+        { src: "/images/social/caravana-ideathon-santa-rita.webp", alt: "Facilitadores conduzem ideathon com estudantes em sala de aula de Santa Rita", caption: "Ideathon da Caravana em Santa Rita" },
+        { src: "/images/social/caravana-trancas-santa-rita.webp", alt: "Roda de conversa sobre tranças, identidade e empreendedorismo feminino com estudantes", caption: "Tranças, identidade e empreendedorismo feminino" },
+        { src: "/images/social/melhor-idade-uniti.webp", alt: "Turma de idosos reunida com a equipe em frente à UNITI", caption: "Melhor Idade Digital" },
+        { src: "/images/social/oficina-ia-turma.webp", alt: "Turma da oficina de inteligência artificial com certificados", caption: "Oficina de inteligência artificial" },
+        { src: "/images/social/estacao-tech-impressao-3d.webp", alt: "Estudantes em sala maker de Estação Tech com impressoras 3D", caption: "Sala maker de uma Estação Tech" },
+      ].map((photo) => ({ ...photo, sourceLabel: "Catálogo SECTI 2023–2026", sourceUrl: photo.src })),
+      stationFacade, stationLab, bequimao, passagem,
+    ],
   },
   "locomotiva-hub": {
     title: "Vivências e espaços da Locomotiva",
@@ -113,17 +128,14 @@ export const galleries: Record<string, GalleryCollection> = {
 
 const actionGalleryCopy: Record<string, { title: string; description: string }> = {
   educacao: { title: "Educação em imagens", description: "Programação, robótica, impressão 3D e formação de educadores nas ações do eixo." },
-  "inteligencia-artificial": { title: "Inteligência artificial na prática", description: "Oficinas para docentes e aplicações na saúde, em ações com a Região Tocantina." },
   universidades: { title: "Pesquisa, formação e empreendedorismo", description: "Imersões, mentorias e encontros do Luminus e do Centelha conectam pessoas e instituições." },
   social: { title: "Tecnologia junto às comunidades", description: "Inclusão digital, formação e participação nas Estações Tech e nas caravanas quilombolas." },
-  startups: { title: "Conexões para empreender", description: "Participação no Startup Summit e atividades que aproximam ideias, negócios e oportunidades." },
-  ecossistema: { title: "Encontros que fortalecem a rede", description: "Governança do MECA e Café com Inovação em ações com a Região Tocantina." },
   "regiao-tocantina": { title: "Região Tocantina em imagens", description: "Formação, encontros e desafios de inovação em Imperatriz e na região." },
 };
 
 for (const [axisId, photos] of Object.entries(actionPhotos)) {
   const archived = galleries[axisId];
-  const preserveArchive = ["educacao", "universidades", "startups"].includes(axisId);
+  const preserveArchive = ["educacao", "universidades", "social"].includes(axisId);
   galleries[axisId] = {
     ...actionGalleryCopy[axisId],
     photos: [...photos, ...(preserveArchive ? archived?.photos ?? [] : [])],

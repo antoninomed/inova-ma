@@ -1,7 +1,7 @@
 .station-map-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; margin-bottom: 32px; }
 .station-map-heading > div { max-width: 680px; }
 .stations-coverage .station-map-heading p:not(.section-label) { margin-top: 16px; max-width: 610px; }
-.stations-coverage .station-map-heading > .text-link { display: inline-flex; align-items: center; flex-shrink: 0; gap: 12px; margin: 0 0 5px; font-size: 13px; }
+.stations-coverage .station-map-heading > .text-link { display: inline-flex; align-items: center; flex-shrink: 0; gap: 14px; margin: 0 0 5px; font-size: 12px; }
 .station-map-card { overflow: hidden; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--white); }
 .station-map-toolbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 18px; padding: 20px 24px; border-bottom: 1px solid var(--border); }
 .station-map-filters { display: flex; flex-wrap: wrap; gap: 8px; }

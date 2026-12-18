@@ -3,6 +3,9 @@
   "appId": "e8c6aca1-66fd-406e-99e4-f7ac555b7ec7",
   "siteId": "e278fa17-a20f-4f66-9ee5-b2e48b595673",
   "site": {
-    "outputDirectory": "./out"
+    "outputDirectory": {
+      "client": "./out",
+      "server": "./server"
+    }
   }
 }

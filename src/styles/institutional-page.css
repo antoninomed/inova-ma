@@ -17,5 +17,5 @@
   .institutional-page-intro > .container > p:not(.section-label) { font-size: 15px; }
   .institutional-page-content { flex-direction: column; min-height: 0; padding-block: 46px 60px; gap: 24px; }
   .institutional-page-content h2 { font-size: 24px; }
-  .institutional-page-content .text-link { font-size: 13px; }
+  .institutional-page-content .text-link { font-size: 12px; }
 }

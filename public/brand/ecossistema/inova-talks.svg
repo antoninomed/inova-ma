@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240" role="img" aria-labelledby="t"><title id="t">Inova Talks</title>
+<rect x="6" y="6" width="288" height="228" rx="26" fill="#63308a"/>
+<path d="M22 136C104 120 196 110 278 114V206a12 12 0 0 1-12 12H34a12 12 0 0 1-12-12Z" fill="#fff"/>
+<g fill="#fff">
+<rect x="60" y="30" width="14" height="74"/>
+<path d="M82 30h14l20 74h-14Z"/><rect x="82" y="30" width="14" height="74"/><rect x="102" y="30" width="14" height="74"/>
+<path d="M162 30h14l4 50 4-50h14l-11 74h-14Z"/>
+<path d="M204 104l12-74h12l12 74h-13l-2-14h-6l-2 14Zm16-26h4l-2-26Z" fill-rule="evenodd"/>
+</g>
+<g>
+<path d="M139 28c-10 0-17 8-17 19 0 10 6 15 8 23 1 4 1 7 1 10h16c0-3 0-6 1-10 2-8 8-13 8-23 0-11-7-19-17-19Z" fill="#eaa800"/>
+<path d="M134 60l5 8 5-8M139 68v12" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="131" y="83" width="16" height="5" rx="2" fill="#eaa800"/><rect x="132" y="91" width="14" height="5" rx="2" fill="#eaa800"/><rect x="135" y="99" width="8" height="5" rx="2" fill="#eaa800"/>
+</g>
+<g fill="#63308a">
+<rect x="50" y="136" width="36" height="14"/><rect x="61" y="136" width="14" height="66"/>
+<path d="M94 202l12-66h12l12 66h-13l-2-13h-6l-2 13Zm16-25h4l-2-24Z" fill-rule="evenodd"/>
+<rect x="138" y="136" width="14" height="66"/><rect x="138" y="188" width="30" height="14"/>
+<rect x="176" y="136" width="14" height="66"/><path d="M190 164l7-28h13l-9 33 10 33h-14l-7-24Z"/>
+</g>
+<path d="M247 143h-18a4 4 0 0 0-4 4v14a4 4 0 0 0 4 4h10a4 4 0 0 1 4 4v19a4 4 0 0 1-4 4h-19" fill="none" stroke="#63308a" stroke-width="14" stroke-linejoin="round"/>
+</svg>

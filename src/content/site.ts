@@ -4,6 +4,8 @@ import { artificialIntelligence } from "./ia";
 import { universities } from "./universidades";
 import datasecti from "./datasecti.json";
 import { getActionPhotos } from "./action-photos";
+import { casaraoTech } from "./casarao";
+import { startupsGalleryPhotos } from "./startups";
 const dataNumber = new Intl.NumberFormat("pt-BR");
 const tocantina = datasecti.regions.imperatriz;
 const educationTrainingPhoto = getActionPhotos("educacao").find(photo => photo.actionTitle === "Oficina de Robótica Básica em LEGO para professores")!;
@@ -26,9 +28,14 @@ export const site = {
     ],
     photos: [
       getActionPhotos("educacao")[1],
-      getActionPhotos("startups")[0],
+      startupsGalleryPhotos[0],
       getActionPhotos("social")[1],
-      getActionPhotos("regiao-tocantina")[0],
+      {
+        src: "/images/snct/equipe-secti-22-snct.webp",
+        alt: "Equipe da SECTI reunida no palco da 22ª Semana Nacional de Ciência e Tecnologia",
+        caption: "Equipe da SECTI · 22ª SNCT",
+        position: "50% 55%",
+      },
     ],
   },
   socialLinks: {
@@ -42,16 +49,14 @@ export const navigation = [
   { label: "Início", href: "/#inicio" },
   { label: "Eixos", href: "/#eixos" },
   { label: "Parque Tecnológico", href: "/parque-tecnologico" },
-  { label: "Locomotiva HUB", href: "/locomotiva-hub" },
-  { label: "Estação Tech", href: "/estacoes-tech" },
+  { label: "Ambientes de Inovação", href: "/ambientes-de-inovacao" },
   { label: "SNCT", href: "/snct" },
-  { label: "Equipe", href: "/equipe" },
 ];
 
 export const innovationEnvironments = [
   {
     id: "locomotiva-hub",
-    title: "Locomotiva HUB",
+    title: "Locomotiva Hub",
     brand: officialBrands.locomotiva,
     brandTone: "white",
     description:
@@ -59,24 +64,20 @@ export const innovationEnvironments = [
     href: "/locomotiva-hub",
     image: {
       src: "/images/environments/locomotiva-hub.jpg",
-      alt: "Ambiente de coworking da Locomotiva HUB, com mesas e iluminação azul",
+      alt: "Ambiente de coworking da Locomotiva Hub, com mesas e iluminação azul",
       position: "50% center",
       source: "https://www.inova.ma.gov.br/locomotivahub",
     },
   },
   {
-    id: "parque-tecnologico",
-    title: "Parque Tecnológico",
-    brand: officialBrands.parque,
-    description:
-      "Pesquisa e empreendedorismo conectados ao desenvolvimento do Maranhão.",
-    href: "/parque-tecnologico",
+    id: "casarao-tech",
+    title: "Casarão Tech",
+    description: casaraoTech.description,
+    href: "/casarao-tech",
     image: {
-      src: "/images/environments/parque-tecnologico.jpg",
-      alt: "Pesquisador utilizando microscópio em laboratório, em foto publicada pela FAPEMA",
-      position: "40% center",
-      source:
-        "https://www.fapema.br/maranhao-conquista-r-14-milhoes-em-edital-da-finep-para-estruturar-parque-tecnologico-renato-archer/",
+      ...casaraoTech.cover,
+      position: "65% center",
+      source: casaraoTech.sources.secti,
     },
   },
   {
@@ -103,7 +104,7 @@ const trilhasHighlight = {
   title: ["Trilhas 2026:", "a maior edição", "da nossa história"],
   description:
     "Um marco para a tecnologia no Maranhão! Em 2026, o Trilhas reuniu 1.200 alunos de 127 municípios em sua maior edição. São 8 trilhas de formação para desenvolver talentos e abrir caminhos para o futuro.",
-  action: { label: "Conheça nossas ações", href: "#eixos" },
+  action: { label: "Conheça o Trilhas", href: "/eixos/startups/#trilhas" },
   image: {
     src: "/images/hero/trilhas-2026.png",
     alt: "Alunos reunidos em um auditório durante uma atividade do Programa Trilhas 2026, com apresentação no palco",
@@ -122,7 +123,7 @@ export const heroSlides = [
     label: "Estação Tech: balanço de dezembro de 2026",
     title: ["Tecnologia perto de você:", "93 estações", "pelo Maranhão"],
     description: "83 municípios alcançados e 4.377 pessoas capacitadas. As Estações Tech aproximam as comunidades da inclusão digital, da formação e de novas possibilidades de criação.",
-    action: { label: "Explore a rede", href: "/estacoes-tech/#resultados-estacoes" },
+    action: { label: "Conheça as Estações Tech", href: "/estacoes-tech/" },
     image: { src: "/images/estacoes/goncalves-dias-fachada.webp", alt: "Fachada da Estação Tech de Gonçalves Dias, no Maranhão" },
   },
   {
@@ -134,8 +135,8 @@ export const heroSlides = [
     description:
       "212 ações em 16 municípios entre 2023 e 2026. Robótica, jogos, impressão 3D e formação de educadores levam a tecnologia às escolas públicas e às comunidades do Maranhão.",
     action: {
-      label: "Conheça os resultados",
-      href: "/eixos/educacao/#resultados-educacao",
+      label: "Conheça o Eixo Educação",
+      href: "/eixos/educacao/",
     },
     image: {
       src: educationTrainingPhoto.src,
@@ -151,8 +152,8 @@ export const heroSlides = [
     description:
       "Mais de 630 ações entre 2023 e 2026. Oficinas, visitas técnicas e imersões conectam pessoas à tecnologia e ao empreendedorismo no Parque Tecnológico Renato Archer.",
     action: {
-      label: "Conheça os resultados",
-      href: "/locomotiva-hub/#impacto",
+      label: "Conheça o Locomotiva Hub",
+      href: "/locomotiva-hub/",
     },
     image: {
       src: "/images/locomotiva/imersao-secti.webp",
@@ -199,6 +200,9 @@ const axisCities = {
   chapadinha: { city: "Chapadinha", position: [284.0, 144.9] },
   balsas: { city: "Balsas", position: [159.5, 321.8] },
   acailandia: { city: "Açailândia", position: [91.7, 201.2] },
+  saoJoseDeRibamar: { city: "São José de Ribamar", position: [247.6, 85.8] },
+  cururupu: { city: "Cururupu", position: [216.8, 36.6] },
+  saoJoaoDosPatos: { city: "São João dos Patos", position: [269.5, 287.3] },
 } as const;
 
 // Estrutura de navegação proposta, sujeita à validação oficial.
@@ -221,8 +225,8 @@ export const axes: readonly Axis[] = [
         activity: "148 ações do Eixo Educação · 2023–2026",
       },
       {
-        ...axisCities.imperatriz,
-        activity: "12 ações do Eixo Educação · 2023–2026",
+        ...axisCities.saoJoseDeRibamar,
+        activity: "14 ações do Eixo Educação · 2023–2026",
       },
     ],
     photos: [
@@ -250,17 +254,20 @@ export const axes: readonly Axis[] = [
       "Formação para estudantes, professores e servidores, sistemas para a gestão pública e soluções para os desafios da saúde.",
     description: [
       artificialIntelligence.about,
-      `Desde 2025, o eixo reúne ${datasecti.axes["inteligencia-artificial"].actions} ações e ${dataNumber.format(artificialIntelligence.totals.people)} participações em ${artificialIntelligence.totals.municipalities} municípios. Em 2026, as oficinas para docentes na Região Tocantina somaram 207 participações. DATASECTI e a gestão da Locomotiva Hub ampliam o uso da tecnologia nos serviços públicos.`,
+      `Desde 2025, o eixo reúne ${datasecti.axes["inteligencia-artificial"].actions} ações e ${dataNumber.format(artificialIntelligence.totals.people)} participações em ${artificialIntelligence.totals.municipalities} municípios. DATASECTI e a gestão da Locomotiva Hub ampliam o uso da tecnologia nos serviços públicos.`,
     ],
     themes: ["Formação em IA", "Gestão pública", "Soluções digitais"],
     locations: [
       {
-        ...axisCities.acailandia,
-        activity: "Oficinas de IA para docentes · Agosto de 2026",
+        ...axisCities.saoLuis,
+        activity: "13 ações do Eixo IA · 2025–2026",
+      },
+      {
+        ...axisCities.saoJoaoDosPatos,
+        activity: "Ideathon do Eixo IA",
       },
     ],
     photos: [
-      { ...getActionPhotos("inteligencia-artificial")[0], illustrative: false },
       { src: "/images/locomotiva/imersao-secti.webp", alt: "Participantes do Eixo IA em uma imersão com notebooks na Locomotiva Hub", caption: "Imersão do Eixo IA", illustrative: false },
     ],
   },
@@ -305,7 +312,7 @@ export const axes: readonly Axis[] = [
         ...axisCities.saoLuis,
         activity: "117 ações do Eixo Social · 2023–2026",
       },
-      { ...axisCities.imperatriz, activity: "4 ações do Eixo Social · 2023–2026" },
+      { ...axisCities.cururupu, activity: "10 ações do Eixo Social · 2023–2026" },
       { ...axisCities.balsas, activity: "Ação do Eixo Social · 2023–2026" },
     ],
     photos: [
@@ -332,29 +339,26 @@ export const axes: readonly Axis[] = [
       },
       { ...axisCities.balsas, activity: "34 ações presenciais ou remotas · 2023–2026" },
       {
-        ...axisCities.acailandia,
-        activity: "35 ações presenciais ou remotas · 2023–2026",
+        ...axisCities.caxias,
+        activity: "36 ações presenciais ou remotas · 2023–2026",
       },
     ],
-    photos: [
-      { src: "/images/ecossistema/centelha-mentoria.webp", alt: "Participantes de uma mentoria coletiva do Centelha 1", caption: "Centelha 1 · Mentoria coletiva", illustrative: false },
-      { src: "/images/ecossistema/centelha-capacitacao.webp", alt: "Capacitação de participantes do Centelha 1", caption: "Centelha 1 · Capacitação", illustrative: false },
-    ],
+    photos: startupsGalleryPhotos.slice(0, 2).map(photo => ({ ...photo, illustrative: false })),
   },
   {
     id: "ecossistema",
     title: "Ecossistema",
-    summary: "355 agentes mapeados pelo MAPI.",
+    summary: "Comunidades que fortalecem a inovação no Maranhão.",
     icon: "university",
     detail: "Mentorias, encontros e conexões que fortalecem a rede de inovação do Maranhão.",
     description: [
-      "Conheça o mapeamento da rede de inovação do Maranhão: 118 startups, 46 mentores e 25 empreendedores digitais, além de comunidades e espaços de conexão. Explore os perfis, a distribuição regional e os caminhos para participar.",
+      "Conheça as comunidades de inovação do Maranhão, acompanhe suas iniciativas e encontre novas oportunidades de colaboração.",
       `${datasecti.axes.ecossistema.actions} ações e ${dataNumber.format(datasecti.axes.ecossistema.directImpacts)} participações entre 2023 e 2026, em ${datasecti.axes.ecossistema.municipalities} municípios do Maranhão.`,
     ],
     themes: ["Mapeamento", "Mentorias", "Rede de inovação"],
     locations: [
       { ...axisCities.saoLuis, activity: "42 ações do Eixo Ecossistema · 2023–2026" },
-      { ...axisCities.imperatriz, activity: "6 ações do Eixo Ecossistema · 2023–2026" },
+      { ...axisCities.timon, activity: "3 ações do Eixo Ecossistema · 2023–2026" },
       { ...axisCities.balsas, activity: "2 ações do Eixo Ecossistema · 2023–2026" },
     ],
     photos: [

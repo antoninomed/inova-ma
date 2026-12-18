@@ -22,7 +22,7 @@
 .hub-page .hub-hero-subtitle {
   max-width: 470px;
   color: var(--yellow);
-  font-size: clamp(20px, 2vw, 25px);
+  font-size: clamp(21px, 2vw, 25px);
 }
 .hub-page .hub-hero-description {
   color: #d4d4c9;
@@ -37,8 +37,8 @@
 }
 .hub-hero-actions .text-link {
   color: var(--white);
-  font-size: 13px;
-  gap: 8px;
+  font-size: 12px;
+  gap: 14px;
 }
 .hub-park-connection {
   display: inline-flex;
@@ -60,7 +60,7 @@
 }
 .hub-impact,
 .hub-achievements {
-  padding-block: 72px;
+  padding-block: 64px;
 }
 .hub-section-intro {
   display: grid;
@@ -70,9 +70,9 @@
   margin-bottom: 32px;
 }
 .hub-section-intro h2 {
-  max-width: 600px;
-  margin-top: 18px;
-  font-size: clamp(30px, 3vw, 40px);
+  max-width: 660px;
+  margin-top: 16px;
+  font-size: clamp(30px, 3vw, 38px);
 }
 .hub-section-intro > p {
   max-width: 380px;
@@ -504,7 +504,7 @@
   .hub-hero-actions .button {
     padding-inline: 18px;
     font-size: 12px;
-    gap: 12px;
+    gap: 14px;
   }
   .hub-section-intro {
     gap: 24px;

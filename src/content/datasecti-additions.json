@@ -1,0 +1,35 @@
+[
+  {
+    "id": "estacao-tech-centro-do-guilherme",
+    "axis": "social",
+    "title": "Inauguração de Estação Tech em Centro do Guilherme",
+    "type": "Inauguração Estação TECH",
+    "municipality": "Centro do Guilherme",
+    "year": null,
+    "date": null,
+    "quantity": null,
+    "source": "Levantamento da SECTI: implantação de Estação Tech documentada, registrada como inauguração. Data e público não informados."
+  },
+  {
+    "id": "estacao-tech-tasso-fragoso",
+    "axis": "social",
+    "title": "Inauguração de Estação Tech em Tasso Fragoso",
+    "type": "Inauguração Estação TECH",
+    "municipality": "Tasso Fragoso",
+    "year": null,
+    "date": null,
+    "quantity": null,
+    "source": "Levantamento da SECTI: implantação de Estação Tech documentada, registrada como inauguração. Data e público não informados."
+  },
+  {
+    "id": "estacao-tech-senador-alexandre-costa",
+    "axis": "social",
+    "title": "Inauguração de Estação Tech em Senador Alexandre Costa",
+    "type": "Inauguração Estação TECH",
+    "municipality": "Senador Alexandre Costa",
+    "year": null,
+    "date": null,
+    "quantity": null,
+    "source": "Levantamento da SECTI: implantação de Estação Tech documentada, registrada como inauguração. Data e público não informados."
+  }
+]

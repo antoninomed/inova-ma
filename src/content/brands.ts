@@ -4,7 +4,7 @@ import educationAssets from "./education-brand-assets.json";
 import stationAssets from "./station-brand-assets.json";
 import refinedAssets from "./refined-brand-assets.json";
 
-// Marcas oficiais da faixa e dos documentos fornecidos pelo usuário.
+// Marcas oficiais da faixa e dos documentos da SECTI.
 // Refinamento de transparência e aplicação: scripts/refine-brand-assets.mjs.
 export const officialBrands = {
   ...assets,
@@ -24,7 +24,7 @@ const axisBrands: Record<
   universidades: { logo: officialBrands.universidades, icon: officialBrands.universidadesIcon },
   social: { logo: officialBrands.social, icon: officialBrands.socialIcon },
   startups: { logo: officialBrands.startups, icon: officialBrands.startupsIcon },
-  ecossistema: { logo: officialBrands.ecossistema, icon: officialBrands.ecossistema },
+  ecossistema: { logo: officialBrands.ecossistema, icon: officialBrands.ecossistemaIcon },
 };
 
 export function getAxisBrand(id: string) {
